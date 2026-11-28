@@ -1,10 +1,10 @@
 {
- "found_before_age_filter": 27,
- "generated_at_utc": "2026-11-28T13:45:23+00:00",
+ "found_before_age_filter": 30,
+ "generated_at_utc": "2026-11-28T21:59:02+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
  "total": 2,
- "with_email": 1,
+ "with_email": 2,
  "search_log": [
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -14,75 +14,77 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring data analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring data analyst dubai",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring data analyst dubai",
+   "engine": "yahoo",
    "results": 7,
    "posts": 1
   },
   {
-   "query": "linkedin.com/posts hiring data analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring data analyst dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring data analyst dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "duckduckgo",
    "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring BI analyst dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring power bi dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring power bi dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring power bi dubai",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 7
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
    "results": 7,
-   "posts": 7
+   "posts": 3
+  },
+  {
+   "query": "linkedin.com/posts hiring BI analyst dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring power bi dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring power bi dubai",
+   "engine": "bing",
+   "results": 7,
+   "posts": 3
+  },
+  {
+   "query": "linkedin.com/posts hiring power bi dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring MIS executive dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring MIS executive dubai",
+   "engine": "bing",
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 6
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -98,7 +100,8 @@
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring odoo dubai",
@@ -109,13 +112,12 @@
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "bing",
    "results": 7,
-   "posts": 7
+   "posts": 6
   },
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 7
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
@@ -131,7 +133,8 @@
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
@@ -146,8 +149,7 @@
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -162,8 +164,7 @@
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
@@ -174,12 +175,13 @@
    "query": "linkedin.com/posts business analyst UAE send CV email",
    "engine": "bing",
    "results": 7,
-   "posts": 0
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
@@ -190,13 +192,13 @@
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "bing",
    "results": 7,
-   "posts": 1
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "yahoo",
    "results": 7,
-   "posts": 1
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -206,13 +208,13 @@
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
@@ -222,13 +224,14 @@
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "yahoo",
    "results": 7,
-   "posts": 1
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
@@ -244,8 +247,7 @@
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 1
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -255,14 +257,12 @@
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
@@ -318,34 +318,36 @@
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   }
  ],
  "posts": [
   {
-   "linkedinUrl": "https://www.linkedin.com/posts/deepali-naidu-67747519a_hiringdubai-dubairealestatejobs-salesmanager-share-7531635374482419712-Io_V",
-   "search_title": "#hiringdubai #dubairealestatejobs #salesmanager # ... - LinkedIn",
-   "snippet": "🚀 WE'RE HIRING | SALES MANAGER & EXECUTIVE ASSISTANT 📍 Dubai | Real Estate GR8 Real Estate is expanding, and we are looking for two driven professionals who understand the Dubai real estate ...",
-   "query": "linkedin.com/posts hiring MIS executive dubai",
+   "linkedinUrl": "https://www.linkedin.com/posts/taomar_were-hiring-investment-analyst-dubai-share-7531365614322364417-Zizc",
+   "search_title": "We're hiring: Investment Analyst – Dubai ... - LinkedIn",
+   "snippet": "🚨 We're hiring: Investment Analyst – Dubai, UAE 💼 Role: Investment Analyst 📍 Location: Dubai, UAE 💰 Salary: AED 9,500 to 12,500 per month 🎓 Experience: 2+ years ⏰ Last date to ...",
+   "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
    "page_status": 200,
-   "postedAt": "2026-11-26T08:30:04.690Z",
-   "author": "Deepali Naidu",
-   "content": "🚀 WE'RE HIRING | SALES MANAGER & EXECUTIVE ASSISTANT\n📍 Dubai | Real Estate\n\nGR8 Real Estate is expanding, and we are looking for two driven professionals who understand the Dubai real estate market and are passionate about performance, client relationships and results.\n\n1. SALES MANAGER | Target-Based + Commission\n\nWe are looking for a hands-on Sales Manager who can take complete ownership of the sales team and drive business performance.\n\nKey Responsibilities:\n- Lead, manage and develop the entire sales team.\n- Conduct sales training, coaching and performance reviews.\n- Personally attend client meetings and play an active role in closing deals.\n- Monitor agents' leads, pipelines and conversion ratios.\n- Ensure consistent follow-ups with agents on active clients and prospects.\n- Coordinate and schedule developer briefings and project presentations.\n- Drive sales targets, accountability and overall team performance.\n- Report directly to the CEO on sales progress and results.\n\nWhat we expect: Strong leadership, excellent closing skills, market knowledge and a results-driven mindset.\n\n2. EXECUTIVE ASSISTANT – REAL ESTATE | Target-Based- Dubai EXP mandatory \n\nWe are looking for a young, energetic and well-spoken professional with 2–3 years of Dubai real estate experience.\n\nKey Responsibilities:\n- Make outbound calls and engage potential clients.\n- Schedule and coordinate client meetings for agents.\n- Understand the Dubai property market, developers and ongoing projects.\n- Manage and monitor agents' CRM activities and lead updates.\n- Ensure timely follow-ups and maintain an organised client pipeline.\n- Coordinate with the sales team to ensure smooth daily operations.\n\nWhat we expect: Excellent communication skills, confidence on calls, market knowledge, CRM understanding and a proactive personality.\n\nCompensation: AED 4,000–8,000 + Commission (performance/target-based).\n\n📩 Interested candidates: Send your updated CV via LinkedIn DM \n\nDead line 30th November 2026 \n\nIf you know someone who fits these profiles, tag them or share this opportunity.\n\n#HiringDubai #DubaiRealEstateJobs #SalesManager #ExecutiveAssistant #RealEstateCareers #DubaiJobs #GR8RealEstate",
-   "emails": []
+   "postedAt": "2026-11-25T14:38:08.990Z",
+   "author": "Tamer Omar, MBA, PMP",
+   "content": "🚨 We're hiring: Investment Analyst – Dubai, UAE\n\n💼 Role: Investment Analyst\n📍 Location: Dubai, UAE\n💰 Salary: AED 9,500 to 12,500 per month\n🎓 Experience: 2+ years\n⏰ Last date to apply: 11 December 2026\n\n📝 Hiring now: an Investment Analyst in Dubai, UAE. If you are organised and reliable, this role is for you.\n\n📌 What you will do:\n• Analyse financial and commercial information\n• Monitor portfolio and transaction updates\n• Support due diligence activities\n• Research investment opportunities and markets\n• Follow company policies and procedures\n\n🎓 What we are looking for:\n• 2+ years of relevant experience\n• Bachelor’s degree in Finance or Business (CA, CMA, ACCA or CPA is a plus)\n• Good knowledge of financial analysis\n• Practical understanding of valuation fundamentals\n• Good time management\n• Team player with a positive attitude\n• Fluent English communication\n\n🌟 A stable, long-term opportunity.\n\n📧 Interested? Send your CV to job@financeinme.com.\n\n♻️ Know someone who would be a great fit? Please repost to help them see it.\n\nPlease never pay money to get a job.\n\n#Hiring #InvestmentAnalyst #UAEJobs #FinanceJobs #AccountingJobs",
+   "emails": [
+    "job@financeinme.com"
+   ]
   },
   {
    "linkedinUrl": "https://www.linkedin.com/posts/sandra-serag_hiring-mis-managementinformationsystems-share-7531686065527754752-6c42",
    "search_title": "#hiring #mis #managementinformationsystems #dataanalysis # ...",
    "snippet": "We Are Hiring: MIS Executive | Al Ain We are currently looking for an experienced MIS Executive to join our team in Dubai. Requirements: -Minimum 2 years of experience in MIS, Data Analysis ...",
    "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "bing",
+   "engine": "yahoo",
    "page_status": 200,
    "postedAt": "2026-11-26T11:51:30.125Z",
    "author": "Sandra Serag",
