@@ -1,10 +1,10 @@
 {
- "found_before_age_filter": 15,
- "generated_at_utc": "2026-11-29T22:01:03+00:00",
+ "found_before_age_filter": 25,
+ "generated_at_utc": "2026-11-30T03:49:26+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
- "total": 2,
- "with_email": 1,
+ "total": 1,
+ "with_email": 0,
  "search_log": [
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -15,12 +15,13 @@
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
    "results": 7,
-   "posts": 2
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -29,43 +30,43 @@
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring data analyst dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring BI analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "bing",
    "results": 7,
-   "posts": 1
+   "posts": 3
   },
   {
-   "query": "linkedin.com/posts hiring data analyst dubai",
+   "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "yahoo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts hiring BI analyst dubai",
+   "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "duckduckgo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts hiring BI analyst dubai",
+   "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring BI analyst dubai",
-   "engine": "yahoo",
    "results": 7,
    "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring power bi dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "yahoo",
    "error": "No results found."
   },
@@ -76,24 +77,24 @@
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring MIS executive dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "bing",
    "results": 7,
-   "posts": 7
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "bing",
-   "error": "No results found."
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -113,7 +114,8 @@
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 6
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
@@ -128,7 +130,8 @@
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
@@ -170,7 +173,8 @@
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
@@ -185,12 +189,14 @@
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -215,12 +221,14 @@
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
@@ -235,7 +243,8 @@
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -261,12 +270,13 @@
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "bing",
    "results": 7,
-   "posts": 1
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
@@ -282,8 +292,7 @@
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 1
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
@@ -323,27 +332,13 @@
    "linkedinUrl": "https://www.linkedin.com/posts/dubaihiring_dubaijobs-uaejobs-seniordataanalyst-activity-7532052048033509376-G9U5",
    "search_title": "Dubai Hiring’s Post - LinkedIn",
    "snippet": "📢 HIRING IN DUBAI | SENIOR DATA ANALYST – TEST DATA MANAGEMENT Looking for your next opportunity in data management? A team in Dubai is seeking a Senior Data Analyst with strong Test Data ...",
-   "query": "linkedin.com/posts hiring data analyst dubai",
+   "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "bing",
    "page_status": 200,
    "postedAt": "2026-11-27T12:05:47.010Z",
    "author": "Dubai Hiring",
    "content": "📢 HIRING IN DUBAI | SENIOR DATA ANALYST – TEST DATA MANAGEMENT\n\nLooking for your next opportunity in data management? A team in Dubai is seeking a Senior Data Analyst with strong Test Data Management expertise.\n\nMANDATORY SKILLS:\n-Hands-on Test Data Management (TDM) experience.\n-CA/Broadcom TDM Tool – mandatory.\n-Test data provisioning, refresh management, and synthetic data generation.\n-SQL, Python, stored procedures, and BI reports.\n-Experience with Oracle, IBM DB2, SQL Server, and Teradata SQL Assistant.\n-Automation of test data creation, provisioning, and refresh workflows.\n-SLA monitoring and service management.\n\n📩 Apply Now 👇 \nhttps://lnkd.in/dv3Xhyj7\n\n Share this opportunity with your network.\n\nExplore more UAE career opportunities: dubaihiringnow.com\n\n#DubaiJobs #UAEJobs #SeniorDataAnalyst #TestDataManagement #TDM #DataAnalytics #SQLJobs #PythonJobs #DataManagement #TechJobs #ImmediateJoiners #HiringInDubai",
    "emails": []
-  },
-  {
-   "linkedinUrl": "https://www.linkedin.com/posts/sandra-serag_hiring-mis-managementinformationsystems-share-7531686065527754752-6c42",
-   "search_title": "#hiring #mis #managementinformationsystems #dataanalysis # ...",
-   "snippet": "We Are Hiring: MIS Executive | Al Ain We are currently looking for an experienced MIS Executive to join our team in Dubai. Requirements: -Minimum 2 years of experience in MIS, Data Analysis ...",
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "bing",
-   "page_status": 200,
-   "postedAt": "2026-11-26T11:51:30.125Z",
-   "author": "Sandra Serag",
-   "content": "We Are Hiring: MIS Executive | Al Ain\n\nWe are currently looking for an experienced MIS Executive to join our team in Dubai.\n\nRequirements:\n-Minimum 2 years of experience in MIS, Data Analysis, Reporting, or a similar role.\n-Bilingual in Arabic and English is a MUST.\n-Advanced proficiency in Microsoft Excel (Pivot Tables, VLOOKUP/XLOOKUP, Power Query, Dashboards).\n-Experience in data management, reporting, and performance tracking.\n-Strong analytical and problem-solving skills with high attention to detail.\n-Ability to interpret data and provide actionable insights.\n-Experience with Power BI or other reporting tools is an added advantage.\n-Excellent communication and stakeholder management skills.\n-Ability to work in a fast-paced environment and manage multiple priorities.\n\nLocation: Al Ain\n\nONLY APPLICATIONS IN UAE WILL BE CONSIDERED\n\nIf you meet the above criteria and are interested in this opportunity, please send your CV to: sandramohamed.serag@teleperformance.com\n\nKindly note that if you are not contacted, your application has not passed the CV screening process.\n\n#Hiring #MIS #ManagementInformationSystems #DataAnalysis #Reporting #PowerBI #Excel #DubaiJobs #CareerOpportunity #HiringUAE #BusinessIntelligence #DataManagement",
-   "emails": [
-    "sandramohamed.serag@teleperformance.com"
-   ]
   }
  ]
 }
