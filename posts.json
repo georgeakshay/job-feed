@@ -1,10 +1,10 @@
 {
- "found_before_age_filter": 21,
- "generated_at_utc": "2026-12-05T11:18:06+00:00",
+ "found_before_age_filter": 23,
+ "generated_at_utc": "2026-12-05T21:01:00+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
- "total": 5,
- "with_email": 0,
+ "total": 2,
+ "with_email": 1,
  "search_log": [
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -14,8 +14,7 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 3
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -67,7 +66,8 @@
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
@@ -76,219 +76,225 @@
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 7
-  },
-  {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring automation analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring automation analyst dubai",
-   "engine": "bing",
-   "results": 7,
-   "posts": 0
-  },
-  {
-   "query": "linkedin.com/posts hiring automation analyst dubai",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 0
-  },
-  {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts BI analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts BI analyst UAE send CV email",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts BI analyst UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts power bi UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts power bi UAE send CV email",
-   "engine": "bing",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts power bi UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts MIS executive UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts MIS executive UAE send CV email",
-   "engine": "bing",
-   "results": 7,
-   "posts": 0
-  },
-  {
-   "query": "linkedin.com/posts MIS executive UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts reporting analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts reporting analyst UAE send CV email",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts reporting analyst UAE send CV email",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 0
-  },
-  {
-   "query": "linkedin.com/posts odoo UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts odoo UAE send CV email",
-   "engine": "bing",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts odoo UAE send CV email",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts revenue analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "bing",
    "results": 7,
    "posts": 3
   },
   {
-   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "query": "linkedin.com/posts hiring MIS executive dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "bing",
+   "results": 7,
+   "posts": 6
+  },
+  {
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "engine": "bing",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts hiring automation analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring automation analyst dubai",
+   "engine": "bing",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts hiring automation analyst dubai",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts BI analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts BI analyst UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts BI analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts power bi UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts power bi UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts power bi UAE send CV email",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts MIS executive UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts MIS executive UAE send CV email",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts MIS executive UAE send CV email",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts reporting analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts reporting analyst UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts reporting analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts odoo UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts odoo UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 3
+  },
+  {
+   "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "yahoo",
    "results": 7,
    "posts": 3
+  },
+  {
+   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
@@ -298,13 +304,13 @@
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -314,8 +320,7 @@
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -325,48 +330,29 @@
  ],
  "posts": [
   {
-   "linkedinUrl": "https://www.linkedin.com/posts/edgar-dunn-&-company_job-business-analyst-dubai-at-edgar-dunn-activity-7488889953490350080-Uz4y",
-   "search_title": "Job: Business Analyst- Dubai at Edgar, Dunn & Company - LinkedIn",
-   "snippet": "Job: Business Analyst- Dubai at Edgar, Dunn & Company edgardunn.com 2 4,944 followers",
-   "query": "linkedin.com/posts hiring business analyst dubai",
+   "linkedinUrl": "https://www.linkedin.com/posts/a-ravi-23b42622_hiring-accountant-looking-for-an-experienced-activity-7533805479345639425-mRtb",
+   "search_title": "Experienced Accountant Wanted for Full-Time Role in UAE",
+   "snippet": "Hiring | ACCOUNTANT Looking for an experienced full-time Accountant with strong Accounting and Audit knowledge to join our team. Candidates with Odoo experience are preferred. Key Responsibilities ...",
+   "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "bing",
-   "page_status": 429,
-   "emails": []
+   "page_status": 200,
+   "postedAt": "2026-12-02T08:13:17.612Z",
+   "author": "A Ravi",
+   "content": "Hiring | ACCOUNTANT\n\nLooking for an experienced full-time Accountant with strong Accounting and Audit knowledge to join our team. Candidates with Odoo experience are preferred.\n\nKey Responsibilities:\n• Handle daily accounting and bookkeeping activities.\n• Manage accounts payable and accounts receivable.\n• Prepare and post journal entries, accruals, and adjustments.\n• Perform bank reconciliations and month-end closing.\n• Prepare financial statements and reports.\n• Prepare VAT returns and support Corporate Tax compliance.\n• Assist in internal and external audits.\n• Prepare audit working papers and supporting documents.\n• Ensure compliance with accounting standards and UAE regulations.\n\nSkills & Requirements:\n• Bachelor's Degree in Accounting or Finance.\n• 3–5 years of relevant experience, preferably in the UAE.\n• Strong knowledge of payables, receivables, and general ledger accounting.\n• Experience with Odoo accounting software is preferred.\n• Good knowledge of auditing, VAT, and Corporate Tax.\n• Knowledge of IFRS and accounting software.\n\nEmployment Type: Full-Time\nSalary: To be discussed during the interview\n\nInterested candidates may send their CV to: camille@al-qas.com",
+   "emails": [
+    "camille@al-qas.com"
+   ]
   },
   {
-   "linkedinUrl": "https://www.linkedin.com/posts/mohamed-elkadey-ab9164188_were-hiring-data-analyst-dubai-uae-activity-7429080714794541057-jkal",
-   "search_title": "We’re Hiring | Data Analyst – Dubai (UAE ... - LinkedIn",
-   "snippet": "The ideal candidate should have strong experience in SQL, hands-on expertise in Power BI, and the ability to transform data into clear, impactful visual insights that support business decisions....",
-   "query": "linkedin.com/posts hiring data analyst dubai",
+   "linkedinUrl": "https://www.linkedin.com/posts/lakshmisirishapollayimandala_hiring-seniorbusinessanalyst-crmbusinessanalyst-activity-7532694659047952384-90qi",
+   "search_title": "Senior CRM Business Analyst - Arabic Speaking - Dubai, UAE",
+   "snippet": "🚀 We're Hiring: Senior CRM Business Analyst – Arabic Speaking | Anika Technologies Company: Anika Technologies Client: IDC Technologies Location: Dubai, UAE – On-site (Work from Office ...",
+   "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "bing",
-   "page_status": 429,
-   "emails": []
-  },
-  {
-   "linkedinUrl": "https://www.linkedin.com/posts/kerjobservices_odoo-developer-united-arab-emirates-dubai-activity-7531390558771179520-WEVa",
-   "search_title": "ODOO Developer Job in Dubai UAE - LinkedIn",
-   "snippet": "Job Title: ODOO Developer (United Arab Emirates) Dubai Apply here → https://lnkd.in/dCdJvJSf Follow us for more job updates across the UAE, Saudi Arabia, Qatar, India, and other Gulf countries.",
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "yahoo",
-   "page_status": 429,
-   "emails": []
-  },
-  {
-   "linkedinUrl": "https://www.linkedin.com/posts/raj-g-b8aa69372_power-bi-developer-dubai-uae-a-leading-activity-7436267082595487744-xelp",
-   "search_title": "Power BI Developer | Dubai, UAE A leading company ... - LinkedIn",
-   "snippet": "Power BI Developer | Dubai, UAE A leading company in Dubai is seeking an experienced Power BI Developer to join its business intelligence and analytics team. 📍 Location: Dubai, UAE 💰...",
-   "query": "linkedin.com/posts power bi UAE send CV email",
-   "engine": "bing",
-   "page_status": 429,
-   "emails": []
-  },
-  {
-   "linkedinUrl": "https://www.linkedin.com/posts/michael-molden-99a92a72_sendemail-reports-from-power-bi-ever-wanted-activity-7301306819971305472-BOtp",
-   "search_title": "How to send email reports from Power BI - LinkedIn",
-   "snippet": "Send Email Reports From Power BI! Ever wanted to send an email directly from Power BI with a structured list of filtered data? Instead of manually exporting and copying information,...",
-   "query": "linkedin.com/posts power bi UAE send CV email",
-   "engine": "bing",
-   "page_status": 429,
+   "page_status": 200,
+   "postedAt": "2026-11-29T06:39:17.415Z",
+   "author": "Lakshmi Sirisha Pollayimandala",
+   "content": "🚀 We're Hiring: Senior CRM Business Analyst – Arabic Speaking | Anika Technologies\n\nCompany: Anika Technologies\nClient: IDC Technologies\nLocation: Dubai, UAE – On-site (Work from Office)\nCompensation: AED 10,000 per month\nEmployment Type: Not Specified\nExperience: 5+ Years\nLanguage: Arabic & English (Mandatory)\nWork Model: On-site, aligned with UAE business hours\n\nAbout the Role:\nAnika Technologies is hiring an experienced Senior CRM Business Analyst with Arabic-speaking skills for an onsite opportunity in Dubai.\nThe role involves understanding business requirements, analyzing existing processes, documenting functional requirements, supporting solution discussions, and ensuring successful CRM delivery aligned with business priorities and user expectations.\nThe ideal candidate should have strong hands-on functional experience with Microsoft Dynamics 365 CRM / Dynamics 365 Customer Engagement (CE), business analysis, stakeholder management, and requirements documentation.\n\nPrimary Focus – CRM Business Analysis (Mandatory):\nStrong experience as a CRM Business Analyst or Functional Consultant in Microsoft Dynamics CRM / Dynamics 365 CE environments.\nHands-on understanding of Dynamics 365 Sales, Customer Service, Case Management, Omnichannel, Contact Center, and Customer Journeys.\nStrong business analysis, requirement gathering, workshop facilitation, and stakeholder management skills.\nAbility to translate business requirements into functional specifications, user stories, acceptance criteria, and testable requirements.\nExperience preparing BRD, SRS, FRS, use cases, process flows, test scenarios, and user documentation.\nGood understanding of Microsoft Dataverse and Power Platform capabilities.\nArabic-speaking proficiency is mandatory, along with strong English communication skills.\n\nKey Responsibilities:\nGather, analyze, and validate business requirements from business teams and system owners.\nDocument business processes, pain points, gaps, user needs, and improvement opportunities.\nTranslate business requirements into user stories, functional specifications, acceptance criteria, and testable requirements.\nConduct workshops with business stakeholders, CRM users, technical teams, consultants, and project managers.\nSupport Dynamics 365 solution design and configuration discussions.\nAct as a bridge between business users, consultants, developers, testers, and project managers.\nManage, refine, and prioritize the requirements backlog in coordination with stakeholders and delivery teams.\nSupport testing, UAT planning, defect clarification, requirement validation, and business sign-off activities.\nAssist with data migration, reporting, integration, data validation, and reconciliation requirements.\nPrepare user documentation, process guides, training materials, and adoption support documents.\nSupport go-live preparation, user adoption, post-go-live hypercare, and continuous improvement activities.\nIdentify risks, dependencies, requirement gaps, operational impacts, and change impacts during the delivery lifecycle.\nRecommend process improvements using Dynamics 365 and Power Platform capabilities.\nSupport solutions across Dynamics 365 Sales, Customer Service, Case Management, Contact Center, Omnichannel, and Customer Journeys.\n\nRequired Skills:\n5+ years of experience as a CRM Business Analyst or Functional Consultant.\nStrong experience with Microsoft Dynamics CRM / Dynamics 365 CE.\nHands-on functional understanding of Dynamics 365 Sales and Customer Service.\nKnowledge of Case Management, Omnichannel, Contact Center, and Customer Journeys.\nGood understanding of Microsoft Dataverse and Power Platform.\nStrong business requirement gathering and analysis skills.\nExperience preparing BRD, SRS, FRS, use cases, user stories, process flows, and acceptance criteria.\nExperience in UAT planning, test scenarios, defect management, and business sign-off.\nStrong stakeholder management and workshop facilitation skills.\nExcellent Arabic communication skills.",
    "emails": []
   }
  ]
