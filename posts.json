@@ -1,10 +1,10 @@
 {
- "found_before_age_filter": 0,
- "generated_at_utc": "2026-12-06T14:02:23+00:00",
+ "found_before_age_filter": 19,
+ "generated_at_utc": "2026-12-06T22:09:54+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
- "total": 0,
- "with_email": 0,
+ "total": 1,
+ "with_email": 1,
  "search_log": [
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -14,8 +14,7 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -30,14 +29,14 @@
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -47,14 +46,14 @@
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
@@ -64,13 +63,13 @@
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
@@ -85,8 +84,7 @@
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -96,7 +94,8 @@
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -126,13 +125,14 @@
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "bing",
-   "results": 10,
+   "results": 7,
    "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
@@ -142,14 +142,13 @@
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "bing",
-   "results": 10,
+   "results": 7,
    "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -159,7 +158,8 @@
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -189,14 +189,13 @@
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -206,13 +205,13 @@
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
@@ -222,13 +221,13 @@
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
@@ -238,13 +237,14 @@
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -254,13 +254,14 @@
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
@@ -270,12 +271,14 @@
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
@@ -285,12 +288,14 @@
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
@@ -305,7 +310,8 @@
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -320,9 +326,23 @@
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   }
  ],
- "posts": []
+ "posts": [
+  {
+   "linkedinUrl": "https://www.linkedin.com/posts/salma-alaa-29a1361a2_were-hiring-data-analyst-full-time-share-7535299536362078208-FzP6",
+   "search_title": "We’re Hiring: Data Analyst (Full-Time) We ... - LinkedIn",
+   "snippet": "• Excellent written and verbal communication skills. 🕘 Job Type: Full-Time 📍 Position: Data Analyst How to Apply : Please send your CV and mention the job title in the email subject Email ...",
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "yahoo",
+   "page_status": 200,
+   "postedAt": "2026-12-06T11:10:08.698Z",
+   "author": "Salma Alaa",
+   "content": "🚀 We’re Hiring: Data Analyst (Full-Time)\n\nWe are looking for a Data Analyst to join our team and play a key role in transforming data into clear, insightful performance reports that support informed decision-making across the organization.\n\n📊 Key Responsibilities:\n\t•\tDesign and develop regular performance and management reports for stakeholders.\n\t•\tUse data visualization tools to present data in a clear, structured, and actionable format.\n\t•\tCollaborate closely with the Organizational Performance Lead to integrate KPIs into reports.\n\t•\tEnsure accuracy, consistency, and timeliness of all reporting deliverables.\n\t•\tAnalyze data and provide insights and recommendations to support performance improvement.\n\n🎓 Qualifications:\n\t•\tBachelor’s degree in Data Science, Business, or a related field.\n\t•\tStrong proficiency in reporting and visualization tools (Power BI, Excel, Power Query).\n\t•\tHigh attention to detail and commitment to data accuracy.\n\t•\tExcellent written and verbal communication skills.\n\n🕘 Job Type: Full-Time\n📍 Position: Data Analyst\nHow to Apply :\nPlease send your CV and mention the job title in the email subject \nEmail : salma.alaa@mehy-eg.com\nEgyptians only\nLadies only",
+   "emails": [
+    "salma.alaa@mehy-eg.com"
+   ]
+  }
+ ]
 }
