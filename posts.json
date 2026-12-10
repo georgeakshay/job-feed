@@ -1,9 +1,9 @@
 {
- "found_before_age_filter": 0,
- "generated_at_utc": "2026-12-09T21:50:40+00:00",
+ "found_before_age_filter": 29,
+ "generated_at_utc": "2026-12-10T10:55:23+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
- "total": 0,
+ "total": 3,
  "with_email": 0,
  "search_log": [
   {
@@ -14,13 +14,14 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "results": 18,
-   "posts": 0
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -31,13 +32,12 @@
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
    "results": 20,
-   "posts": 0
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -47,8 +47,8 @@
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -64,12 +64,13 @@
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "bing",
    "results": 20,
-   "posts": 0
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
@@ -79,13 +80,13 @@
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 7
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -111,14 +112,13 @@
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 6
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
@@ -128,14 +128,12 @@
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
@@ -145,14 +143,12 @@
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -162,14 +158,14 @@
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "results": 20,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
@@ -184,7 +180,8 @@
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
@@ -194,14 +191,13 @@
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -216,8 +212,7 @@
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
@@ -227,12 +222,14 @@
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
@@ -242,14 +239,12 @@
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -259,13 +254,13 @@
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
@@ -275,7 +270,7 @@
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "bing",
-   "results": 10,
+   "results": 20,
    "posts": 0
   },
   {
@@ -291,13 +286,14 @@
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
@@ -307,13 +303,14 @@
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -323,14 +320,45 @@
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "bing",
-   "results": 10,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   }
  ],
- "posts": []
+ "posts": [
+  {
+   "linkedinUrl": "https://www.linkedin.com/posts/rashidnaseem_business-analyst-airline-aviation-domain-activity-7534621128091267072-bwbf",
+   "search_title": "Business Analyst - Airline Domain - Dubai UAE - LinkedIn",
+   "snippet": "We Are Hiring – Business Analyst (Airline Domain) | Dubai, UAE Hiring an experienced Business Analyst for an Airline / Aviation technology project in Dubai. 📍 Location: Dubai, UAE ⏳ ...",
+   "query": "linkedin.com/posts hiring business analyst dubai",
+   "engine": "bing",
+   "page_status": 200,
+   "postedAt": "2026-12-04T14:14:23.426Z",
+   "author": "Rashid Naseem",
+   "content": "We Are Hiring – Business Analyst (Airline Domain) | Dubai, UAE\nHiring an experienced Business Analyst for an Airline / Aviation technology project in Dubai.\n📍 Location: Dubai, UAE\n⏳ Experience: 4–5+ Years\n📄 Contract: 6 Months (Extendable)\n🏢 Industry: Airline / Aviation\nKey Responsibilities:\n• Gather and document business requirements, BRDs, FRDs and user stories\n• Conduct stakeholder workshops and gap analysis\n• Support Product Owners and Delivery Leads\n• Coordinate UAT, QA and end-to-end testing\n• Prepare test scenarios and manage defects\n• Create process flows, Use Case and Data Flow diagrams\n• Understand APIs, data models and system integrations\n• Coordinate with technical teams and vendors\nRequired Skills:\n• Business Analysis and requirements gathering\n• Business process analysis\n• UAT, defect management and testing\n• Agile / Scrum / Kanban\n• JIRA, Confluence, Miro, Visio or Azure DevOps\n• APIs, data models and system integrations\n• Strong stakeholder management\nPreferred Airline Domain Experience:\n• Passenger Service Systems (PSS) and reservations\n• Online booking, check-in and boarding workflows\n• Departure Control Systems (DCS)\n• B2B/B2C booking platforms\n• IATA, NDC, BSP, GDS and airline loyalty systems\n• Payment gateways and ancillary services\n📩 How to Apply:\n🚫 Do NOT send CVs via LinkedIn DM.\n✅ Send your updated CV to: https://lnkd.in/dgWabQms\nEmail Subject: Business Analyst – Dubai\n👉 For fast job updates, join our WhatsApp channel here:\nhttps://lnkd.in/dGnX7Ggc\n#Hiring #Hiringalert #Jobs #Careers #Recrenza #CareerGrowth #ProfessionalJobs",
+   "emails": []
+  },
+  {
+   "linkedinUrl": "https://in.linkedin.com/posts/emad-hageb-776609139_odoo-odoodubai-dubaijobs-activity-6998608271674650624-K8en",
+   "search_title": "#odoo #odoodubai #dubaijobs #recruiting #jobs #salesjobs # ...",
+   "snippet": "Odoo middle east is HIRING! Want to have an impact while having fun? Apply now! IT Sales Executive: https://www.odoo.com/r/028 Direct Sales Executive: https://www ...",
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "yahoo",
+   "page_status": 429,
+   "emails": []
+  },
+  {
+   "linkedinUrl": "https://www.linkedin.com/posts/odoo_odoo-dubai-office-activity-7097164834038779904-vWuM",
+   "search_title": "Odoo Dubai Office | Odoo - LinkedIn",
+   "snippet": "Apply today at https://lnkd.in/djPFCaYp. Explore the #OdooMENA office 🏢, where work meets innovation. With spaces like a Gaming room 🎮, Music room 🎶, Studio 🎥, Gym 🏋️, and an Indoor Garden...",
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "yahoo",
+   "page_status": 429,
+   "emails": []
+  }
+ ]
 }
