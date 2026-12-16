@@ -1,10 +1,10 @@
 {
- "found_before_age_filter": 21,
- "generated_at_utc": "2026-12-15T08:04:52+00:00",
+ "found_before_age_filter": 19,
+ "generated_at_utc": "2026-12-16T04:02:26+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
  "total": 2,
- "with_email": 1,
+ "with_email": 2,
  "search_log": [
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -14,14 +14,13 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 2
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 3
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -32,12 +31,13 @@
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
    "results": 20,
-   "posts": 2
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -53,8 +53,7 @@
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 1
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
@@ -64,14 +63,12 @@
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 3
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 3
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
@@ -97,13 +94,14 @@
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "bing",
-   "results": 20,
+   "results": 7,
    "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring odoo dubai",
@@ -113,7 +111,8 @@
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring odoo dubai",
@@ -145,14 +144,12 @@
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -162,13 +159,13 @@
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
@@ -182,45 +179,45 @@
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "bing",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts BI analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts BI analyst UAE send CV email",
-   "engine": "bing",
-   "results": 20,
-   "posts": 0
-  },
-  {
-   "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "yahoo",
    "results": 7,
    "posts": 1
   },
   {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts BI analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts BI analyst UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts BI analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 0
+  },
+  {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "duckduckgo",
    "error": "No results found."
@@ -228,13 +225,14 @@
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "bing",
-   "results": 20,
+   "results": 7,
    "posts": 1
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
@@ -244,7 +242,7 @@
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "bing",
-   "results": 7,
+   "results": 20,
    "posts": 1
   },
   {
@@ -266,54 +264,56 @@
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts odoo UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts odoo UAE send CV email",
+   "engine": "bing",
+   "results": 20,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts odoo UAE send CV email",
+   "engine": "yahoo",
    "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "engine": "bing",
+   "results": 20,
    "posts": 0
   },
   {
-   "query": "linkedin.com/posts odoo UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts odoo UAE send CV email",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts odoo UAE send CV email",
+   "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "yahoo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "duckduckgo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts business systems analyst UAE send CV email",
+   "engine": "yahoo",
    "results": 7,
    "posts": 0
-  },
-  {
-   "query": "linkedin.com/posts revenue analyst UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business systems analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business systems analyst UAE send CV email",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business systems analyst UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -323,8 +323,7 @@
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -334,30 +333,33 @@
  ],
  "posts": [
   {
-   "linkedinUrl": "https://www.linkedin.com/posts/roja-m-3831a5223_hiring-businessanalyst-airline-share-7538112947596713984-jyh0",
-   "search_title": "#hiring #businessanalyst #airline #dubai | Roja M - LinkedIn",
-   "snippet": "#Hiring #BusinessAnalyst #Airline #Dubai Senior Business Analyst/Business Analyst to lead requirements management for Disruption & Welfare Management solution for client. This role will work ...",
+   "linkedinUrl": "https://www.linkedin.com/posts/hiring-jobs-hiring-share-7538113031801593856-uz9a",
+   "search_title": "#hiring #jobs #hiring #jobsindubai #dubaijobs # ... - LinkedIn",
+   "snippet": "Marc Ellis is #HIRING Role: Business Analyst – Temenos T24 Location: Onsite - Dubai, UAE Engagement: 6 months contract extendable Notice Period: 30 Days We are looking for an experienced ...",
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
    "page_status": 200,
-   "postedAt": "2026-12-14T05:29:38.279Z",
-   "author": "Roja M",
-   "content": "#Hiring #BusinessAnalyst #Airline #Dubai\n\nSenior Business Analyst/Business Analyst to lead requirements management for Disruption & Welfare Management solution for client. This role will work closely with Airport services, Reservations, NCC, Customer Experience and Finance to define, document, and deliver capabilities that support passenger handling during flight disruptions, including accommodation, transportation, meal vouchers, compensation, and customer communications.\n \nTechnical skills required\nKnowledge of Passenger Service Systems and Departure Control Systems\nPreference will be given to candidates with proven experience in designing, implementing, or managing airline disruption management solutions, including passenger recovery and welfare management.\n \nPrimary Skill\nBusiness Analysis with expertise in Airline Disruption and Passenger Welfare Management solutions.\n\nMail me on roja.m@paraminfo.com",
+   "postedAt": "2026-12-14T05:29:58.446Z",
+   "author": "Marc Ellis",
+   "content": "Marc Ellis is #HIRING\n\nRole: Business Analyst – Temenos T24\nLocation: Onsite - Dubai, UAE\nEngagement: 6 months contract extendable\nNotice Period: 30 Days                          \n \nWe are looking for an experienced Business Analyst – T24 to join our team and support the enhancement and optimization of our Core Banking System.\n \nKey Requirements:\n- Minimum 5 years of Business Analysis experience in the banking or financial services industry.\n- Strong techno-functional knowledge of Temenos T24.\n- Advanced knowledge of Arrangement Architecture (AA).\n- Experience in business requirements gathering, BRD and FSD preparation.\n- Hands-on experience in UAT coordination, testing and defect management.\n- Strong stakeholder management and project coordination skills.\n- Good understanding of banking products, processes and SDLC.\n- Candidates with experience in core banking transformation and strategic projects will have an added advantage.\n \nInterested candidates please drop your CV at prathiksha.b@marc-ellis.com & cv@marc-ellis.com\n \nFollow our Marc Ellis page for all the upcoming jobs and hire them that we are conducting and our Marc Ellis Training Academy for all your development-based needs.\n\n#jobs #hiring #jobsindubai #dubaijobs #dubaicareers #uaejobs #uae #uaecareers #ksacareer #ksajobs #saudijobs #saudihiring #ksa #saudiarabiajobs #riyadhjobs #qatarjobs #dohajobs #qatar",
    "emails": [
-    "roja.m@paraminfo.com"
+    "cv@marc-ellis.com",
+    "prathiksha.b@marc-ellis.com"
    ]
   },
   {
-   "linkedinUrl": "https://www.linkedin.com/posts/rina-roy-5557933b4_we-are-looking-for-a-mis-executive-to-join-activity-7537833003633410048-0wk2",
-   "search_title": "We are looking for a MIS Executive to join our team in Dubai ...",
-   "snippet": "We are looking for a MIS Executive to join our team in Dubai. 📍 Location: Dubai, UAE 💼 Job Type: Full-Time | On-Site 💰 Salary: Up to AED 3,000 – 4,000/month (depending on experience)",
+   "linkedinUrl": "https://www.linkedin.com/posts/muhammed-shareef-054b4365_dubaijobs-misexecutive-uaejobs-activity-7537887710435471360-YA89",
+   "search_title": "#dubaijobs #misexecutive #uaejobs #hiringalert #misjobs # ...",
+   "snippet": "🚨 HIRING ALERT – MIS EXECUTIVE | DUBAI, UAE Looking for your next career opportunity in the UAE? An exciting opportunity is available for an MIS Executive in Dubai! 📍 Location: Dubai, UAE ...",
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
    "page_status": 200,
-   "postedAt": "2026-12-13T10:57:14.230Z",
-   "author": "Rina Roy",
-   "content": "We are looking for a MIS Executive to join our team in Dubai.\n📍 Location: Dubai, UAE\n💼 Job Type: Full-Time | On-Site\n💰 Salary: Up to AED 3,000 – 4,000/month (depending on experience)",
-   "emails": []
+   "postedAt": "2026-12-13T14:34:37.348Z",
+   "author": "Muhammed Shareef",
+   "content": "🚨 HIRING ALERT – MIS EXECUTIVE | DUBAI, UAE\n\nLooking for your next career opportunity in the UAE?\n\nAn exciting opportunity is available for an MIS Executive in Dubai!\n\n📍 Location: Dubai, UAE\n💼 Job Type: Full-Time | On-Site\n💰 Salary: AED 3,000–4,000/month\n\nRequired Skills:\n\n- Minimum 1 year of MIS / Reporting / Data Analysis experience.\n- Strong knowledge of Power BI.\n- Advanced Excel (Pivot Tables, VLOOKUP, XLOOKUP).\n- Dashboard creation and data analysis.\n- Strong reporting and communication skills.\n\n📩 Interested candidates can share their CV at:\npawan@whitepaperalliance.ae\n\n---\n\n🎁 NEW YEAR DHAMAKKA – DIGITAL DEBIT ACADEMY\n\nUpgrade your accounting career with our 3 eBook Combo Pack – Just ₹999!\n\n📚 UAE VAT & Corporate Tax Practical Guide\n📚 Complete TallyPrime Training eBook\n📚 Accounting Interview Preparation eBook\n\n🔥 SPECIAL ADDITIONAL BENEFIT!\n\nEvery Combo Pack purchaser gets a FREE TallyPrime Master Practical eBook!\n\nLearn practical accounting from company creation to finalization.\n\n🎯 Build Skills | Prepare for Interviews | Upgrade Your Career\n\n📲 WhatsApp: +91 79071 35598\nContact Digital Debit Academy today!\n\n#DubaiJobs #MISExecutive #UAEJobs #HiringAlert #MISJobs #PowerBI #AdvancedExcel #AccountingJobs #UAEAccountants #DigitalDebitAcademy #UAEVAT #CorporateTax #TallyPrime #AccountingCareer #NewYearOffer",
+   "emails": [
+    "pawan@whitepaperalliance.ae"
+   ]
   }
  ]
 }
