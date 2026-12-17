@@ -1,10 +1,10 @@
 {
- "found_before_age_filter": 24,
- "generated_at_utc": "2026-12-16T23:20:12+00:00",
+ "found_before_age_filter": 14,
+ "generated_at_utc": "2026-12-17T06:44:58+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
- "total": 3,
- "with_email": 1,
+ "total": 2,
+ "with_email": 0,
  "search_log": [
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -14,13 +14,13 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 3
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -30,8 +30,7 @@
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -79,14 +78,13 @@
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 6
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -96,14 +94,13 @@
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "bing",
-   "results": 20,
+   "results": 7,
    "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring odoo dubai",
@@ -112,48 +109,47 @@
   },
   {
    "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "bing",
-   "results": 7,
-   "posts": 6
-  },
-  {
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 6
-  },
-  {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
-   "engine": "bing",
-   "results": 7,
-   "posts": 0
-  },
-  {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 0
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "bing",
    "results": 19,
    "posts": 0
   },
   {
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "bing",
+   "results": 20,
+   "posts": 0
+  },
+  {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -162,93 +158,92 @@
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring automation analyst dubai",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts BI analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts BI analyst UAE send CV email",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts BI analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts power bi UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "bing",
    "results": 20,
    "posts": 0
   },
   {
-   "query": "linkedin.com/posts hiring automation analyst dubai",
+   "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "yahoo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "duckduckgo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "bing",
    "results": 20,
    "posts": 0
   },
   {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "bing",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts BI analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts BI analyst UAE send CV email",
-   "engine": "bing",
-   "results": 7,
-   "posts": 1
-  },
-  {
-   "query": "linkedin.com/posts BI analyst UAE send CV email",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 1
-  },
-  {
-   "query": "linkedin.com/posts power bi UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts power bi UAE send CV email",
-   "engine": "bing",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts power bi UAE send CV email",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts MIS executive UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts MIS executive UAE send CV email",
-   "engine": "bing",
-   "results": 7,
-   "posts": 1
-  },
-  {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "yahoo",
    "error": "No results found."
@@ -261,7 +256,8 @@
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -276,7 +272,8 @@
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
@@ -293,13 +290,12 @@
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "bing",
    "results": 7,
-   "posts": 1
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 1
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
@@ -309,8 +305,7 @@
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
@@ -326,14 +321,12 @@
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   }
  ],
  "posts": [
@@ -342,7 +335,7 @@
    "search_title": "Job: Business Analyst- Dubai at Edgar, Dunn & Company - LinkedIn",
    "snippet": "Job: Business Analyst- Dubai at Edgar, Dunn & Company edgardunn.com 2 4,944 followers",
    "query": "linkedin.com/posts hiring business analyst dubai",
-   "engine": "bing",
+   "engine": "yahoo",
    "page_status": 200,
    "content": "500 million+ members | Manage your professional identity. Build and engage with your professional network. Access knowledge, insights and opportunities.",
    "author": "Sign Up | LinkedIn",
@@ -353,26 +346,12 @@
    "search_title": "We’re Hiring in Dubai! 1. Business ... - LinkedIn",
    "snippet": "🚀 We’re Hiring in Dubai! 1. Business Development Assistant 2. MIS Executive 📍 Dubai, UAE | Full-time Hi everyone! We’re an IT services and custom software company, looking for candidates ...",
    "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "yahoo",
+   "engine": "bing",
    "page_status": 200,
    "postedAt": "2026-12-16T11:32:19.648Z",
    "author": "Afsha Shaikh",
    "content": "🚀 We’re Hiring in Dubai!\n1. Business Development Assistant\n2. MIS Executive\n📍 Dubai, UAE | Full-time\n\nHi everyone! We’re an IT services and custom software company, looking for candidates interested in joining our team full-time in Dubai.\n\nOur Talent Acquisition / Ops HR Manager is currently in Delhi and will be here till Friday, 18 December. If you match either role, please reach out to him directly.\n\nWe are hiring directly. We are not a consultancy or a third-party agency.\n\n💼 1. Business Development Assistant\n💰 Up to AED 3,000 per month\n\nYour role\n• Generate leads and follow up with clients\n• Arrange meetings and online product demos\n• Prepare proposals and quotations\n• Update CRM, Excel trackers and sales reports\n• Support client onboarding and payment follow-ups\n\nYou should have\n• 1+ year in business development, sales coordination or client servicing\n• Good English and Hindi\n• Knowledge of MS Excel and CRM\n• Good organisational skills and a willingness to learn\n\n📊 2. MIS Executive\n\nYour role\n• Prepare daily, weekly and monthly MIS reports\n• Maintain and update company databases and trackers\n• Build Excel dashboards for sales and operations\n• Check data for accuracy and resolve discrepancies\n• Coordinate with teams and share reports with management\n\nYou should have\n• 1+ year in MIS, reporting or data management\n• Strong Advanced Excel skills (Pivot Tables, VLOOKUP/XLOOKUP)\n• Good English and Hindi\n• Attention to detail and good organisational skills\n• Knowledge of Power BI or Google Sheets is a plus\n\nIf either role sounds like you, we’d love to meet you while our manager is in Delhi!\n\n📲 WhatsApp your CV and mention the role you’re applying for: +971 52 920 1968\nhttps://wa.me/971529201968\n\n🔗 Or message him on LinkedIn: Pawan Sharma \nhttps://lnkd.in/gsyCV5QU\n\nKnow someone who’d be a great fit? Please share this with them.",
    "emails": []
-  },
-  {
-   "linkedinUrl": "https://www.linkedin.com/posts/nuwaniperera_nowhiring-junioraccountant-accountingjobs-share-7538905802611380224-t9fe",
-   "search_title": "#nowhiring #junioraccountant #accountingjobs #accounting # ...",
-   "snippet": "I'M HIRING | JUNIOR ACCOUNTANT | DUBAI Excel is your comfort zone? Odoo is your thing? Well, this one's for you! I'm back with another opportunity, and this time I'm looking for someone who knows ...",
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "bing",
-   "page_status": 200,
-   "postedAt": "2026-12-16T10:00:09.700Z",
-   "author": "Nuwani Perera",
-   "content": "I'M HIRING | JUNIOR ACCOUNTANT | DUBAI\n\nExcel is your comfort zone? Odoo is your thing? Well, this one's for you!\n\nI'm back with another opportunity, and this time I'm looking for someone who knows their way around numbers, spreadsheets, and accounting software!\n\nI am currently hiring a Junior Accountant, and here's what you need to know:\nLocation: Dubai Investment Park 2 (DIP 2)\nSalary: AED 2,000 – 3,000 + Accommodation\nJoining: Immediate joiners preferred\n\nWhat I am looking for:\n- Hands-on experience with Odoo Accounting Software is a MUST.\n- Good proficiency in Microsoft Excel.\n- Basic knowledge of bookkeeping, invoicing, and financial reporting.\n- Experience handling accounts payable, receivable, and bank reconciliations.\n- Someone organized, detail-oriented, and comfortable working with numbers.\n- Previous accounting experience would be an advantage.\n\nA little heads-up!\nI am specifically looking for someone who has actually worked with Odoo, not just someone who's heard of it!\n\nIf you've got the skills and you're ready for your next opportunity, I'd love to hear from you.\n\nInterested? Here's how to apply!\n\nApply directly using the link below:\nhttps://lnkd.in/gtJBvGv9\n\nOr send your updated CV to:\nnuwani@dynamiclogics.ae\nEmail Subject: Junior Accountant – DIP 2\n\nAnd to my LinkedIn network:\nKnow someone who's great with numbers and looking for a new opportunity? Tag them or share this post. You never know whose next career move you might help make!\n\n#NowHiring #JuniorAccountant #AccountingJobs #Accounting #Accountant #Odoo #DubaiJobs #UAEJobs #FinanceJobs #Recruitment #HiringDubai",
-   "emails": [
-    "nuwani@dynamiclogics.ae"
-   ]
   }
  ]
 }
