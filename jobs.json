@@ -1,16 +1,16 @@
 {
- "generated_at_utc": "2026-12-18T16:24:16+00:00",
+ "generated_at_utc": "2026-12-18T22:12:29+00:00",
  "hours_old": 24,
  "counts_by_site": {
-  "linkedin": 37,
-  "indeed": 17
+  "linkedin": 34,
+  "indeed": 16
  },
- "total": 54,
+ "total": 50,
  "search_log": [
   {
    "site": "linkedin",
    "term": "business analyst",
-   "found": 15
+   "found": 10
   },
   {
    "site": "linkedin",
@@ -25,22 +25,22 @@
   {
    "site": "linkedin",
    "term": "power bi",
-   "found": 0
+   "found": 10
   },
   {
    "site": "linkedin",
    "term": "reporting analyst",
-   "found": 0
-  },
-  {
-   "site": "linkedin",
-   "term": "MIS",
    "found": 15
   },
   {
    "site": "linkedin",
-   "term": "odoo",
+   "term": "MIS",
    "found": 10
+  },
+  {
+   "site": "linkedin",
+   "term": "odoo",
+   "found": 0
   },
   {
    "site": "linkedin",
@@ -60,12 +60,12 @@
   {
    "site": "indeed",
    "term": "business analyst",
-   "found": 4
+   "found": 7
   },
   {
    "site": "indeed",
    "term": "data analyst",
-   "found": 4
+   "found": 5
   },
   {
    "site": "indeed",
@@ -75,37 +75,37 @@
   {
    "site": "indeed",
    "term": "power bi",
-   "found": 5
+   "found": 3
   },
   {
    "site": "indeed",
    "term": "reporting analyst",
-   "found": 2
+   "found": 3
   },
   {
    "site": "indeed",
    "term": "MIS",
-   "found": 1
-  },
-  {
-   "site": "indeed",
-   "term": "odoo",
-   "found": 6
-  },
-  {
-   "site": "indeed",
-   "term": "business systems analyst",
-   "found": 4
-  },
-  {
-   "site": "indeed",
-   "term": "automation analyst",
    "found": 0
   },
   {
    "site": "indeed",
-   "term": "revenue analyst",
+   "term": "odoo",
+   "found": 7
+  },
+  {
+   "site": "indeed",
+   "term": "business systems analyst",
+   "found": 5
+  },
+  {
+   "site": "indeed",
+   "term": "automation analyst",
    "found": 1
+  },
+  {
+   "site": "indeed",
+   "term": "revenue analyst",
+   "found": 2
   },
   {
    "site": "bayt",
@@ -180,11 +180,25 @@
    "location": "Abu Dhabi Emirate, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
-   "job_type": "fulltime",
-   "job_level": "mid-senior level",
+   "job_type": null,
+   "job_level": null,
    "job_url": "https://www.linkedin.com/jobs/view/4502937485",
    "job_url_direct": null,
-   "description": "Job Title: Senior Business Analyst\n\nJob Location: Abu Dhabi\n\nJOB PURPOSE\n\nPerform business analysis & requirements gathering with group wide stakeholders (IT, Risk, Compliance, Customer Management, Finance & Operations and Business Departments) and conduct GAP analysis exercise of current legacy back-office solution implemented for multiple business lines such as: Retail Brokerage, Institutional Brokerage, Market Making/ Liquidity Providing and Asset Management in line with future the company’s strategy, products and features roadmap.\n\nJOB SUPERVISORY SCOPE\n\nKEY RESULT AREAS\n\n• Gather and analyze detailed requirements and features of current back-office solution implemented for multiple business lines.\n\n• Conduct comprehensive system GAP analysis to identify gaps between current back office solution implemented vs the company’s future strategy, products and future roadmap.\n\n• Evaluate and recommend enhancements of current/ future features/ system functionalities related to back-office system, architecture, hardware and business processes, especially those that need automation.\n\n• Develop and maintain detailed documentation (Business Requirement Document) of back-office system features, processes, configurations, and enhancements aligned with the company’s future needs.\n\n• Evaluate the back-office system data structure and propose enhancements and best practices aligned with the company’s Data Governance.\n\n• Facilitate and manage the development of system specifications through detailed analysis with the Business units, IT, and vendors for back-office systems.\n\n• Stay informed on the latest developments in brokerage back-office systems, including advancements in automation, data reconciliation, regulatory compliance, and system integration techniques. Continuously updates knowledge on best practices and industry standards to ensure optimal performance and efficiency of back-office operations.\n\nQUALIFICATIONS & EXPERIENCE\n\nMandatory:\n\nBachelor’s Degree in Computer Science, or Computer Engineering, Business Administration or Economics.\n\nMinimum eight (8) years working in Financial Services industries with focus on back-office systems in Brokerage, Investment Banking, or Capital Markets or brokerage software houses focused on back-office solutions implementation acting as Business Analyst/ System Analyst.\n\nCOMPETENCIES / SKILLS\n\nTechnical\n\n1. Experience in Business/Functional Requirements Gathering and UAT cases development and support execution for Front-Office, Middle-Office, and Back Office including Epic and Stories development for systems implementation.\n\n2. Extensive experience working in the back-office of brokerage/trading/ investment banking industry supporting electronic trading systems is a must.\n\n3. Preferably working in a brokerage firm or a software house that develops back-office systems for trading applications.\n\n4. Experience with JIRA (Epics, Stories), SharePoint, SQL (Queries), BPM tool (Bizagi, MS Visio).\n\n5. Proficient in data analysis.\n\n6. Excellent analytical, communication and interpersonal skills.\n\nBehavioral\n\n1. Integrity\n\n2. Teamwork\n\n3. Initiative\n\n4. Interpersonal skills\n\n5. Flexible\n\n6. Pro-Active\n\n7. Strong investigative and troubleshooting skills.\n\n8. General understanding of software implementation and systems design including UX (User Experience.",
+   "description": null,
+   "search_term": "business analyst"
+  },
+  {
+   "site": "linkedin",
+   "title": "Senior Business Analyst, Business Design Team",
+   "company": "Raw Ventures",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "job_level": "mid-senior level",
+   "job_url": "https://www.linkedin.com/jobs/view/4502965002",
+   "job_url_direct": null,
+   "description": "Senior Business Analyst (Finance), Business Design Team (CTRM)\n  \n  \nWho we need\n  \n  \nWe are looking for a Finance Business Analyst to join the business design team building a new commodity trading and risk management (CTRM) platform from the ground up.\n  \n  \nYou know how finance and trade accounting work in a physical trading business.\n  \n  \nYou have configured the finance modules of ERP systems such as SAP or ERPNext.\n  \n  \nYou can turn that knowledge into design artefacts that engineers build from.\n  \n  \nYour job is to make sure every finance consequence of a trade is designed correctly.\n  \n  \nThat means invoices, accruals, cash forecasts, payments, inventory valuation and the commercial P&L, plus the data and integrations that carry them into the company's accounting systems.\n  \n  \nWhat this role is not\n  \n  \n\n* Not a financial controller, chief accountant or reporting role. We are building a commercial P&L. Period close, consolidation, statutory and IFRS reporting, tax and audit stay in the accounting systems and are out of scope.\n* Not an ERP support or configuration role. You design what the trading platform does and what it sends to the ERP. You don't administer the ERP itself.\n* Not an economist, market analyst or strategy role.\n* Not a pure project management role, though you will own sequencing within the finance workstream.\n\nIt is a hands-on design role.\n  \n  \nYour artefacts go straight to product owners, architects and engineers.\n  \n  \nWhat you will do\n  \n  \n*Design the finance side of the trade lifecycle*\n  \n  \n\n* Model the finance processes linked to physical deals as structured, decomposable process definitions. This covers:\n\n+ purchase and sales invoicing (AP/AR): provisional and final invoices, prepayments, credit and debit notes\n+ trade accruals on estimated costs and revenues (freight, demurrage, inspection, insurance, quality and quantity adjustments) and their reversal when actual invoices arrive\n+ cash flow forecasting from deal payment terms and pricing events\n+ payment plans, banking and treasury interfaces: payment instructions, letters of credit, guarantees\n+ inventory accounting: material movements, stock in transit and in storage, title transfer, valuation method, revaluation, losses and gains\n+ the commercial P&L by deal, cargo, book and portfolio: realised and unrealised results, and cost allocation\n\n* Specify state models for finance objects (invoice, accrual, payment, inventory position), including valid transitions and the trade and logistics events that trigger them.\n* Maintain the finance business rules catalogue: posting logic, tolerances, matching rules, approval thresholds and their owners. Keep it cleanly separate from process flow.\n\n*Design the finance data model*\n  \n  \n\n* Define finance reference data and its ownership:\n\n+ profit centre and cost centre hierarchies\n+ chart of accounts and mapping to each accounting system's chart\n+ legal entities and inter-company relationships\n+ customers and vendors (counterparty master data)\n+ products, services and cost types\n\n* Define which system owns each master record, how changes are passed on, and how differences are found and resolved.\n\n*Design integration between the trading platform and accounting systems*\n\n* Specify integration contracts between the CTRM and several accounting systems (SAP, ERPNext and others): what is sent, when, in which form, and with which identifiers.\n* Design posting rules and account mapping per legal entity and per system.\n",
    "search_term": "business analyst"
   },
   {
@@ -194,11 +208,11 @@
    "location": "Dubai, Dubai, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
-   "job_type": null,
-   "job_level": null,
+   "job_type": "fulltime",
+   "job_level": "mid-senior level",
    "job_url": "https://www.linkedin.com/jobs/view/4502073703",
    "job_url_direct": null,
-   "description": null,
+   "description": "**Job Purpose**\nAt Emirates, our Global Sales team is fundamental in ensuring we put our customers first by maximizing our value proposition as a brand. The team is responsible for managing relationships with our partners, customers, and account holders.\n  \n  \nThe NPSD Network Passenger Sales Development (NPSD) supports the commercial performance of Emirates across our global network through market intelligence, business analysis and data-led insight. The department works closely with Sales, Revenue Optimisation, Commercial Operations and other teams to identify opportunities, address performance challenges and support revenue and yield optimisation.\n  \n  \nAs Business Analysis Manager, you will collate and analyse quantitative and qualitative information from internal data systems, customer data and external market intelligence to understand the factors influencing commercial performance. You will develop analytical methodologies, identify trends and performance drivers, and translate complex findings into clear recommendations for executive management.\n  \n  \nYou will examine performance across markets, routes, channels and customer segments, helping stakeholders take informed corrective action and improve revenue, yield and commercial outcomes. Candidates who can complement strong airline commercial expertise with practical exposure to data analytics and data science approaches are encouraged to apply.\n  \n  \n**In This Role, You Will**\n\n* Provide market intelligence, industry insights and sales leads to global teams by monitoring travel and air cargo trade and news media and identifying competitive threats and opportunities.\n* Evaluate commercial performance at point-of-sale and route levels, monitoring KPIs, operating ratios and yield metrics to identify trends and factors impacting performance.\n* Develop methodologies to track NPSD performance using internal systems, commercial data and market intelligence, and produce regular analytical reporting for executive management.\n* Translate quantitative and qualitative analysis into clear insights and actionable recommendations that support revenue and yield optimisation.\n* Collaborate with global Sales, Revenue Optimisation, Commercial Operations, Skywards, E-Commerce and specialist data teams to align strategies and drive performance.\n* Use customer databases and commercial data to identify opportunities and support targeted revenue strategies.\n* Analyse channel and segment performance and the impact of corporate and key account negotiations on route revenue, providing guidance on corrective actions.\n* Support the evaluation and development of offline markets and new routes through tailored business intelligence and recommended market sales strategies.\n* Support sales teams through incentive modelling, cost variance investigation and analysis of load and seat factors and route mix.\n* Analyse cabin and cargo, point-of-sale, and segment and agent mix by flight number, recommend actions to optimise performance and track their impact.\n\nQualification\n  \n  \n**To be considered for this role you must meet the below requirements:**\n**Qualifications & Experience**\n\n* Degree or Honours (12+3 or equivalent) in a general business or commercial discipline.\n* 8+ years of experience within Commercial/Sales.\n* Experience in airline commercial/sales management and support.\n* Experience as a strong stakeholder manager, coach/trainer, people manager and results-oriented manager is preferred.\n* Experience man",
    "search_term": "business analyst"
   },
   {
@@ -208,11 +222,11 @@
    "location": "Dubai, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
-   "job_type": null,
-   "job_level": null,
+   "job_type": "fulltime",
+   "job_level": "associate",
    "job_url": "https://www.linkedin.com/jobs/view/4503977606",
    "job_url_direct": null,
-   "description": null,
+   "description": "We are looking to hire a\n**Salesforce Business Analyst**\nwho will be responsible for gathering business requirements, conducting gap analysis, and supporting the delivery of Salesforce solutions for our client one of the largest semi government organization based in Dubai.\n\nThis position is a contract role with an initial duration of\n**12 months and is renewable**\n.\n\nWe are looking for an experienced Business Analyst with strong hands-on experience in Salesforce implementations and business process improvement. The ideal candidate will have a proven track record of delivering multiple end-to-end Salesforce projects, translating business requirements into functional solutions, and working closely with business stakeholders and technical teams to ensure successful project delivery.\n\n**Key Responsibilities:**\n\n* Conduct workshops, interviews, and feedback sessions with business users and stakeholders to understand business challenges, gather requirements, and assess business needs.\n* Perform gap analysis to identify improvement opportunities and support process optimization within Salesforce and related systems.\n* Translate business requirements into detailed user stories and manage the product backlog, ensuring alignment with project objectives and timelines.\n* Collaborate closely with Salesforce developers, architects, and project managers to ensure business requirements are clearly understood and effectively implemented.\n* Support User Acceptance Testing (UAT), including test case preparation, coordination with end users, and issue resolution.\n* Document business processes, system configurations, and solution designs to ensure transparency and maintainability.\n* Continuously engage with stakeholders to gather feedback, refine solutions, and enhance the overall user experience.\n\n**Knowledge, Skills & Experience:**\n\n* Bachelor's degree in a relevant discipline or equivalent professional experience\n* 6+ years of experience as a Business Analyst, with at least 3+ years of hands-on experience working on Salesforce-related projects.\n* Proven experience delivering multiple end-to-end Salesforce implementations (at least 6 projects).\n* Experience working on 4 projects with Nakheel through Belong Interactive will be an advantage.\n* Strong understanding of Salesforce Sales Cloud, Service Cloud, and/or Experience Cloud environments.\n* Hands-on experience in stakeholder management, requirements elicitation, business process analysis, and functional documentation.\n* Experience working with Agile methodologies and managing product backlogs and user stories using tools such as Jira or Azure DevOps.\n* Practical experience in testing, UAT coordination, and issue resolution.\n* Strong analytical, problem-solving, communication, and stakeholder management skills, with a customer-focused approach.\n\n**Preferred Qualifications:**\n\n* Salesforce Administrator or Salesforce Business Analyst certification will be an advantage.\n* Experience working on real estate, government, or digital transformation projects is preferred.\n* Strong understanding of business process improvement and CRM best practices.\n\n**Availability:**\n\nPreference will be given to candidates who are immediately available or on short notice (30 days or less).",
    "search_term": "business analyst"
   },
   {
@@ -287,101 +301,17 @@
   },
   {
    "site": "linkedin",
-   "title": "Loyalty Commercial Performance Manager",
-   "company": "Landmark Group",
-   "location": "Dubai, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "job_level": "mid-senior level",
-   "job_url": "https://www.linkedin.com/jobs/view/4502512994",
-   "job_url_direct": null,
-   "description": "**About The Role**\n\nOur loyalty programme connects millions of customers with brands across Landmark Group. In this role, you will be responsible for understanding how the programme is performing and the value it creates, for both members and the business. You will track and report programme performance, analyse member behaviour and programme economics, and recommend how the programme should evolve. This is an individual contributor role: you will shape the analysis and work closely with analytics and data teams in other locations, including Bangalore, to deliver it.\n\n**What You Will Be Doing**\n\n* Lead the tracking and reporting of loyalty programme performance, explaining trends and what they mean for the business.\n* Build a clear view of programme economics, including points earned and redeemed, points liability, breakage, reward costs, margin impact, incremental revenue and return on investment.\n* Monitor member performance across acquisition, activation, engagement, retention and tiers, including where high-value members come from.\n* Analyse member segments and cohorts to assess how well the programme is working and identify priority areas for improvement.\n* Evaluate the value created by tiers and benefits for members and for the business, along with the broader ecosystem play.\n* Work closely with the Customer Strategy team to understand Group growth and investment priorities, and assess whether programme spend reflects them.\n* Drive the evaluation across all programme spends, including incrementality, and work with the engagement planning team so it is applied consistently.\n* Recommend changes to the programme and its mix of benefits, tiers and partnerships, supported by clear business cases.\n* Brief analytics and data teams and work with them on AI agents that automate tracking and reporting, fraud prevention; review the outputs and ensure all figures are accurate.\n* Own fraud prevention and data integrity agenda for the programme, ensuring review of all new or ongoing propositions to address any leakage opportunities.\n* Work with Finance to align programme figures, and present insights and recommendations to senior stakeholders.\n\n**What We Are Looking For**\n\n**Essential**\n\n* 5–9 years of experience in loyalty, customer or commercial analytics, or commercial finance.\n* Strong understanding of loyalty programme metrics and economics, such as points liability, breakage, redemption and ROI.\n* Proven structured problem-solving, with examples of analysis that changed a business decision.\n* Strong data understanding and the ability to define exactly what analysis is needed; advanced Excel.\n* Excellent attention to detail and accuracy.\n* Clear storytelling and strong stakeholder management, including with Finance and senior leaders.\n* Bachelor’s degree in economics, finance, statistics, engineering, business or a related field.\n\n**Desirable**\n\n* Retail, multi-brand or coalition loyalty experience.\n* Working knowledge of SQL, Python or Power BI.\n* Experience working with and guiding remote or offshore analytics teams.\n* Willingness to travel occasionally, mainly to Bangalore.\n\nIf you want to shape how a leading loyalty programme creates value for customers and the business, we would love to hear from you.",
-   "search_term": "business analyst"
-  },
-  {
-   "site": "linkedin",
-   "title": "Digital Product Expert.Injaz - RBG - Digital Squad 1 - KYC.Retail Banking Group",
-   "company": "Mashreq",
-   "location": "United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "job_level": "entry level",
-   "job_url": "https://www.linkedin.com/jobs/view/4504103412",
-   "job_url_direct": null,
-   "description": "Digital Product Expert (Proxy Product Owner)\n  \nDepartment: Retail Banking Group – Digital Squad 1 – KYC\n  \nBusiness Unit: Injaz – RBG\n  \nJob Purpose\n  \nTo act as a liaison between product decision-makers and development teams, ensuring that customer needs and business requirements are effectively translated into product solutions.\n  \nThe role is responsible for gathering customer requirements, defining and prioritizing the Product Backlog, collaborating with Agile teams on delivery planning, and supporting decisions on product releases.\n  \nKey Responsibilities\n  \n- Work closely with the Product Owner and technical teams to ensure implementation of project standards and effective communication of changes.\n  \n- Develop detailed solution designs, including functional specifications, use cases, interfaces, and workflows.\n  \n- Analyze business requirements, processes, and specifications to provide recommendations for proposed solutions.\n  \n- Gather and translate customer and business needs into clear product requirements and backlog items.\n  \n- Define, prioritize, and manage the Product Backlog in collaboration with the Product Owner and development teams.\n  \n- Collaborate with Agile development teams to plan and deliver product increments.\n  \n- Support decisions regarding product readiness and release to customers.\n  \n- Build and maintain strong relationships with business stakeholders through a thorough understanding of business needs and objectives.\n  \n- Represent business requirements and interests when engaging with project stakeholders.\n  \n- Work closely with cross-functional teams to ensure alignment between business expectations and technical delivery.\n  \nQualifications & Experience\n  \n- At least 2 years of experience in technical project delivery.\n  \n- Minimum 1 year of experience in requirements gathering and translating business needs into user requirements, data engineering, data science, or software engineering.\n  \n- Experience as a Proxy Product Owner or Product Manager working with software products.\n  \n- Strong understanding of the software development lifecycle.\n  \n- Experience working with Agile methodologies.\n  \n- Technical background in software development or testing is an advantage.\n  \n- Educational or professional background in engineering, technology, or UX is preferred.\n  \n- Strong analytical and quantitative skills.\n  \n- Excellent communication, presentation, and stakeholder management skills, including the ability to engage with senior leadership.\n  \n- Strong negotiation and leadership capabilities.\n  \n- Ability to collaborate effectively within cross-functional teams while working independently when required.\n  \n- Strong strategic and tactical thinking abilities.\n  \n- Ability to build trust and maintain positive working relationships.\n  \n- Proactive, innovative, and solution-oriented mindset.",
-   "search_term": "business analyst"
-  },
-  {
-   "site": "linkedin",
-   "title": "Business Analyst",
-   "company": "Happiest Minds Technologies",
-   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-   "date_posted": "2026-12-17",
-   "is_remote": false,
-   "job_type": "contract",
-   "job_level": "mid-senior level",
-   "job_url": "https://www.linkedin.com/jobs/view/4502439577",
-   "job_url_direct": null,
-   "description": "Job Description:\n\n* Business analyst with experience preparing requirements documentation and supporting testing in a banking or core banking transformation programme.\n* Exact domain expertise can vary based on the workstream allocation and solution being implemented:\n* Daily banking (Corporate / Retail assets, Accounts)\n* Complex lending (Corporate, Syndicated loans)\n* General ledger\n* Customer master\n\nAbout Happiest Minds Technologies:\n\nHappiest Minds Technologies is an AI-first, customer-centric digital engineering and IT services company focused on helping enterprises accelerate their digital transformation journey. Headquartered in Bengaluru, the company delivers innovative solutions across digital engineering, cloud, data analytics, cybersecurity, automation, and Generative AI. Guided by its philosophy of \"Happiest People. Happiest Customers.\", Happiest Minds serves global clients across diverse industries through a culture of innovation, agility, and excellence.",
-   "search_term": "business analyst"
-  },
-  {
-   "site": "linkedin",
-   "title": "Junior Manager Business Solutions",
-   "company": "PUMA Group",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "date_posted": "2026-12-17",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "job_level": "entry level",
-   "job_url": "https://www.linkedin.com/jobs/view/4503722149",
-   "job_url_direct": null,
-   "description": "SPEED & SPIRIT is what we look for in our candidates, defined by some simple values that inspire us to BE DRIVEN in our performance, BE VIBRANT in our sporting legacy, BE TOGETHER in our team spirit, and BE YOU to let our individual talent and experience shine. Applying for a job at PUMA is easy and all genders are welcome. Simply click APPLY ONLINE and follow the steps to upload your application.\n  \n  \n**YOUR MISSION:**\n\n* Act as coordinator for Global and Regional business solution projects, and as project lead for their local implementation\n* Gather business requirements from the relevant functions for future tools, applications and automations\n* Design and implement solutions together with the Regional Business Systems Team, Global IT or third-party vendors\n* Drive ERP enhancements and lead local ERP implementation projects\n* Lead the design and development of data models; identify interconnections to drive efficiency and global alignment.\n* Lead the design, development and implementation of key BI initiatives and projects\n* Analyse end-user reporting requirements, collaborate with IT and data owners to ensure data accessibility and delivery, and develop, maintain and optimise reports and dashboards based on business needs\n* Own BI incident management, including issue analysis, testing, resolution and escalation to Global teams, and lead BI-related UATs for bug fixes, system enhancements and major cube projects/migrations\n* Coach business users on best use of BI infrastructure.\n* Own, maintain and regularly update the existing BPM and knowledge repository\n* Drive and promote agile project management practices across the organisation\n\n**YOUR TALENT:**\n\n* Education: Postgraduate qualification in business, finance or management information systems.\n* Extensive knowledge of business and systems analysis, business process re-engineering, information management practices, planning processes and change management principles.\n* Experience in business intelligence and data warehouse environments, with working knowledge of contemporary BI tools and techniques.\n* Sound knowledge of SAP or another ERP system. Experience with SAP S/4HANA would be a distinct advantage.\n* Proven track record of successfully delivering Power BI projects in dynamic business environments.\n* Demonstrated project management skills.\n* Knowledge of Agile concepts and frameworks.\n* Experience in consultancy or training would be an advantage.\n* Strong proficiency in Microsoft Office applications.\n* Excellent interpersonal, written and verbal English communication skills, with the ability to engage, influence and negotiate with stakeholders across different levels of technical expertise and data literacy.\n* Commitment to fostering a fair, inclusive and diverse working environment that values individual contributions.\n\nPUMA provides equal opportunities for all job applicants, regardless of race, color, religion, national origin, sex, gender identity or expression, sexual orientation, age, or disability. Equality for all is one of the core principles at PUMA and we do not tolerate any form of harassment or discrimination.\n  \n  \nAt PUMA, every application is reviewed by real people who are committed to fairness, transparency, and equal opportunity - no matter your background, identity, or experience. To ensure our process stays true to these values, no automated systems or AI tools are used to make hiring decisions. Every decision is made by real people -with real judgment and",
-   "search_term": "business analyst"
-  },
-  {
-   "site": "linkedin",
-   "title": "Senior Business Analyst / Product Owner | Airline Operations",
-   "company": "emagine",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "date_posted": "2026-12-17",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4502436671",
-   "job_url_direct": null,
-   "description": null,
-   "search_term": "business analyst"
-  },
-  {
-   "site": "linkedin",
-   "title": "Process Design Specialist",
-   "company": "Network International",
-   "location": "United Arab Emirates",
-   "date_posted": "2026-12-17",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "job_level": "entry level",
-   "job_url": "https://www.linkedin.com/jobs/view/4503471821",
-   "job_url_direct": null,
-   "description": "**About Us**\n**JOB DESCRIPTION**\nNetwork International is the largest Financial Technology company in Middle East and Africa. Payments is our core business where we provide services in more than 50 countries – UAE, Jordan, South Africa, Egypt are some of our key markets. Apart from payments, we provide services on Data and Insights, Lending, Insurance, Risk Solutions, etc. Our core customers are businesses at every scale and segment, though recently we are growing in direct to consumer card segment as well.\n  \n  \n**Our EVP's**\nAt Network International, we always stay ahead. . In the fast-paced world of financial services, we thrive on innovation, agility, and purposeful collaboration. We invest first in our people, empowering you to make bold decisions, learn fast, and grow your expertise alongside industry leaders. Here, solving complex problems means more than using cutting-edge technology; it’s about creating meaningful value for our customers, together. We foster a culture where trust, accountability, and achievement go hand in hand—because success isn’t just a goal; it’s how we work, every day, as one team.\n  \n  \n**Job Description**\n**Process Discovery & Current-State Mapping**\n\n* Participate in interviews, process walkthroughs and workshops with process owners and subject-matter experts.\n* Document As-Is process maps covering activities, roles, systems, handoffs, decision points, controls and service levels.\n* Capture process inventories, SOPs, RACI inputs and supporting evidence; validate documentation with relevant stakeholders.\n* Maintain accurate and version-controlled process records in the central process repository.\n\n**Process Analysis & Improvement**\n\n* Collect and organize data on volumes, turnaround times, manual effort, errors, rework and exceptions.\n* Use basic root-cause analysis, value-stream mapping and Lean techniques to identify bottlenecks, duplication and non-value-adding activities.\n* Support development of To-Be process maps using an Eliminate, Simplify, Automate approach.\n* Prepare clear issue logs, improvement options and recommendations for review by senior team members.\n\n**Automation & Digital Enablement**\n\n* Identify repetitive, rules-based activities that may be suitable for workflow automation, RPA or AI-enabled solutions.\n* Document process steps, business rules, exception paths and requirements for assessment by Technology and AI teams.\n* Assist in process testing and user acceptance testing, including test scenarios and issue tracking.\n\n**Business Case & Prioritization**\n\n* Quantify process-improvement opportunities and expected benefits.\n* Develop baselines covering cost, FTE effort, cycle time, SLA, customer impact, quality and control performance.\n* Support business-case development for major process-transformation initiatives.\n* Assess opportunities based on Impact, Cost, Risk and Capacity.\n* Provide fact-based recommendations to the Group Head of Process Transformation and process owners regarding prioritization.\n\n**Implementation & Governance**\n\n* Support rollout activities, SOP updates, process-owner handovers, training materials and change communications.\n* Maintain action trackers, risks, dependencies and project documentation; escalate issues promptly.\n* Help establish baseline metrics and track post-implementation KPIs such as cycle time, manual effort, quality and control exceptions.\n* Follow process-mapping standards, documentation templates and agreed governance and approval requirement",
-   "search_term": "business analyst"
-  },
-  {
-   "site": "linkedin",
-   "title": "Assistant Manager - Credit MIS and Analytics (UAE National)",
-   "company": "Emirates NBD",
+   "title": "𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 (𝗕𝗜) 𝗔𝗻𝗮𝗹𝘆𝘀𝘁 (𝗜𝗻𝘀𝗶𝗱𝗲 𝗨𝗔𝗘 𝗖𝗮𝗻𝗱𝗶𝗱𝗮𝘁𝗲 𝗢𝗻𝗹𝘆)",
+   "company": "Suadeo",
    "location": "Dubai, Dubai, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
    "job_type": "fulltime",
-   "job_level": "mid-senior level",
-   "job_url": "https://www.linkedin.com/jobs/view/4469445086",
+   "job_level": "not applicable",
+   "job_url": "https://www.linkedin.com/jobs/view/4502522792",
    "job_url_direct": null,
-   "description": "**Job Description**\nIn line with the UAE Government’s strategy in empowering and developing nationals, Emirates NBD is committed to welcoming the young generation into an innovative, modern and supportive work environment to contribute to the nation's success.\n  \n  \n*We are looking to find the best\n**UAEN talen**\nt to join our ENBD famil*\ny.\n  \n  \n**Organization Unit Purpose:**\nGroup Retail Risk is the Credit Policy unit for Retail Lending covering Personal Loans, Auto Loans, Credit Cards, Mortgages, Overdraft and SME.\n  \n  \n**Job Purpose:**\nPart of the team of Analysts, Statisticians and Database Managers in devising, developing, and enhancing MIS and analytical reports. Building comprehensive data platform and analytics pack for all Products.\n  \n  \n\n* Preparation of monthly risk dashboards and MIS for the Emirates NBD Retail portfolio\n* Preparation of MIS decks and dashboards\n* Deep dive on any portfolio deterioration\n* Tracking delinquencies and losses against the Budget numbers\n* Assisting in preparation of loss forecast models for portfolios including Micro SME\n* Liaise with product teams for volume budgets, finalizing the forecast model after considering various policy related factors. Validating the loss forecast model and tracking the actual against the plans.\n* Executing the segmentation models developed for credit and collections in Emirates NBD Retail and Micro SME portfolios on a monthly basis\n* Ensuring the data is in-line with the signed off segmentation document\n* Publishing the same to stakeholders on a timely basis\n* MIS reports and analysis for Emirates NBD Retail portfolio\n* Portfolio update on a monthly basis\n* Retention base generation for Personal Loans\n* CLI and LOC base generation on agreed timelines\n* Analysis of profitable segments on Credit Cards\n* Preparation of all relevant material required for various decks\n\n**Education**\n\n* Graduate or above\n\n**Experiences**\n\n* 3 to 5 years of experience\n\n**Knowledge & Skills**\n\n* Microsoft Suite, SAS and other statistical tools\n* Strong Analytical Skills\n* Knowledge of retail asset banking products\n* Good problem solving and communication skills\n\n**Responsibilities**\n**Performance Measures:**\n**Performance Measures:**\n**Performance Measures:**\n**Performance Measures:**\n\n* Reliable credit portfolio monitoring through accurate MIS reporting\n* Compile daily, weekly, and monthly credit MIS reports using approved templates and data sources to ensure portfolio transparency.\n* Validate data integrity by cross-referencing source systems and resolving discrepancies before report submission.\n* Coordinate with business units to clarify data anomalies and ensure completeness of reporting inputs.\n* Escalate unresolved data quality issues to management for timely intervention.\n* Accuracy of MIS reports as validated by internal audit or management review\n* Timeliness of report delivery to stakeholders\n* Stakeholder feedback on usefulness and clarity of portfolio monitoring outputs\n* Data-driven decision support for risk management teams\n* Extract and prepare datasets for ad hoc analysis requests from risk and collections teams.\n* Utilise data visualisation tools to present trends and exceptions in credit performance.\n* Respond to queries from internal stakeholders regarding data definitions, sources, and interpretations.\n* Document and maintain procedures for recurring analytics tasks to support knowledge transfer and consistency.\n* Quality of data extracts and visualisations in suppor",
-   "search_term": "MIS"
+   "description": "**About the Role**\n\nWe are looking for an experienced\n**𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 𝗔𝗻𝗮𝗹𝘆𝘀𝘁 (𝟱+ 𝘆𝗲𝗮𝗿𝘀)**\nto take ownership of end-to-end analytics solutions across our IT organization. Operating at the intersection of\n**𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲, 𝗗𝗮𝘁𝗮 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴, 𝗮𝗻𝗱 𝗗𝗮𝘁𝗮 𝗦𝗰𝗶𝗲𝗻𝗰𝗲**\n, you will design scalable data models, build resilient data pipelines, and leverage modern Lakehouse and AI-ready architectures. In addition to core BI engineering, you will utilize\n**𝗖𝗹𝗮𝘂𝗱𝗲 𝗔𝗜**\nto accelerate data exploration, code generation, and insight synthesis, while maintaining rigorous technical and business documentation standards across the analytics lifecycle.\n\n**𝗞𝗲𝘆 𝗥𝗲𝘀𝗽𝗼𝗻𝘀𝗶𝗯𝗶𝗹𝗶𝘁𝗶𝗲𝘀**\n\n* **𝗘𝗻𝗱-𝘁𝗼-𝗘𝗻𝗱 𝗕𝗜 𝗔𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲:**\n  Own the design, development, and performance optimization of enterprise-grade dashboards and semantic models in\n  **𝗣𝗼𝘄𝗲𝗿 𝗕𝗜**\n  , mastering complex\n  **𝗗𝗔𝗫**\n  calculations and\n  **𝗣𝗼𝘄𝗲𝗿 𝗤𝘂𝗲𝗿𝘆 (𝗠)**\n  transformations.\n* **𝗔𝗜-𝗔𝘂𝗴𝗺𝗲𝗻𝘁𝗲𝗱 𝗗𝗮𝘁𝗮 𝗔𝗻𝗮𝗹𝘆𝘀𝗶𝘀 (𝗖𝗹𝗮𝘂𝗱𝗲):**\n  Leverage\n  **𝗖𝗹𝗮𝘂𝗱𝗲 𝗔𝗜**\n  (and LLM workflows) to accelerate exploratory data analysis, synthesize unstructured IT logs, optimize complex SQL/DAX logic, and generate rapid executive narrative summaries.\n* **𝗗𝗶𝗺𝗲𝗻𝘀𝗶𝗼𝗻𝗮𝗹 𝗗𝗮𝘁𝗮 𝗠𝗼𝗱𝗲𝗹𝗶𝗻𝗴:**\n  Design, govern, and optimize scalable data warehouse architectures using\n  **𝗦𝘁𝗮𝗿 𝗦𝗰𝗵𝗲𝗺𝗮**\n  and\n  **𝗦𝗻𝗼𝘄𝗳𝗹𝗮𝗸𝗲 𝗦𝗰𝗵𝗲𝗺𝗮**\n  best practices to support self-service analytics at scale.\n* **𝗘𝗧𝗟/𝗘𝗟𝗧 & 𝗗𝗮𝘁𝗮 𝗣𝗶𝗽𝗲𝗹𝗶𝗻𝗲 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴:**\n  Architect, orchestrate, and maintain automated\n  **𝗘𝗧𝗟/𝗘𝗟𝗧 𝗱𝗮𝘁𝗮 𝗽𝗶𝗽𝗲𝗹𝗶𝗻𝗲𝘀**\n  ingesting data from IT service management (ITSM), cloud infrastructure, product telemetry, and enterprise systems into cloud warehouses (𝗦𝗻𝗼𝘄𝗳𝗹𝗮𝗸𝗲, 𝗠𝗶𝗰𝗿𝗼𝘀𝗼𝗳𝘁 𝗙𝗮𝗯𝗿𝗶𝗰, 𝗼𝗿 𝗗𝗮𝘁𝗮𝗯𝗿𝗶𝗰𝗸𝘀).\n* **𝗟𝗮𝗸𝗲𝗵𝗼𝘂𝘀𝗲 & 𝗔𝗜-𝗥𝗲𝗮𝗱𝘆 𝗗𝗮𝘁𝗮:**\n  Manage structured and unstructured data workflows within a\n  **𝗗𝗮𝘁𝗮 𝗟𝗮𝗸𝗲𝗵𝗼𝘂𝘀𝗲**\n  environment, including structuring and indexing\n  **𝗩𝗲𝗰𝘁𝗼𝗿 𝗙𝗶𝗹𝗲𝘀 / 𝗩𝗲𝗰𝘁𝗼𝗿 𝗘𝗺𝗯𝗲𝗱𝗱𝗶𝗻𝗴𝘀**\n  to power AI-driven log search, semantic analytics, and Retrieval-Augmented Generation (RAG) workflows.\n* **𝗗𝗮𝘁𝗮𝗯𝗮𝘀𝗲 𝗣𝗲𝗿𝗳𝗼𝗿𝗺𝗮𝗻𝗰𝗲 & 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱 𝗦𝗤𝗟:**\n  Write highly optimized, production-grade\n  **𝗦𝗤𝗟 𝗾𝘂𝗲𝗿𝗶𝗲𝘀**\n  , stored procedures, materialized views, and indexing strategies in\n  **𝗣𝗼𝘀𝘁𝗴𝗿𝗲𝗦𝗤𝗟**\n  and cloud data platforms.\n* **𝗠𝗮𝗰𝗵𝗶𝗻𝗲 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴 & 𝗣𝗿𝗲𝗱𝗶𝗰𝘁𝗶𝘃𝗲 𝗜𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗶𝗼𝗻:**\n  Partner with\n  **𝗗𝗮𝘁𝗮 𝗦𝗰𝗶𝗲𝗻𝘁𝗶𝘀𝘁𝘀**\n  and\n  **𝗗𝗮𝘁𝗮 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝘀**\n  to productionize\n  **𝗠𝗮𝗰𝗵𝗶𝗻𝗲 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴 (𝗠𝗟)**\n  models—embedding predictive churn scores, system anomaly detection, and capacity forecasting directly into executive BI workflows.\n* **𝗜𝗧 & 𝗦𝗮𝗮𝗦 𝗗𝗼𝗺𝗮𝗶𝗻 𝗔𝗻𝗮𝗹𝘆𝘁𝗶𝗰𝘀:**\n  Lead reporting and root-cause analysis for critical IT KPIs, including cloud FinOps (cost optimization), system reliability/uptime, SLA compliance, incident management, and product adoption.\n* **𝗚𝗼𝘃𝗲𝗿𝗻𝗮𝗻𝗰𝗲, 𝗖𝗜/𝗖𝗗 & 𝗠𝗲𝗻𝘁𝗼𝗿𝘀𝗵𝗶𝗽:**\n  Enforce data governance, Row-Level Security (RLS), automated testing, and Git-based CI/CD workflows while mentoring junior analysts on BI best practices.\n\n**𝗥𝗲𝗾𝘂𝗶𝗿𝗲𝗱 𝗤𝘂𝗮𝗹𝗶𝗳𝗶𝗰𝗮𝘁𝗶𝗼𝗻𝘀 & 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝗦𝗸𝗶𝗹𝗹𝘀**\n\n* **Experience:**\n  **𝟱+ 𝘆𝗲𝗮𝗿𝘀 𝗼𝗳 𝗽𝗿𝗼𝗴𝗿𝗲𝘀𝘀𝗶𝘃𝗲 𝗲𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲**\n  as a Business Intelligence Analyst, Analytics Engineer, or Data Analyst within the\n  **𝗜𝗧, 𝗦𝗮𝗮𝗦, 𝗼𝗿 𝘁𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆 𝗰𝗼𝗻𝘀𝘂𝗹𝘁𝗶𝗻𝗴 𝘀𝗲𝗰𝘁𝗼𝗿.**\n* **𝗕𝗜 𝗠𝗮𝘀𝘁𝗲𝗿𝘆:**\n  Expert-level command of\n  **𝗣𝗼𝘄𝗲𝗿 𝗕𝗜**\n  (Power BI Service, DAX optimization, Power Query, deployment pipelines, and enterprise semantic modeling).\n* **AI-Assisted Analytics:**\n  Hands-on experience using\n  **𝗖𝗹𝗮𝘂𝗱𝗲 𝗔𝗜**\n  (or similar enterprise LLMs) for data analysis, SQL/Python refactoring, u",
+   "search_term": "power bi"
   },
   {
    "site": "linkedin",
@@ -395,21 +325,7 @@
    "job_url": "https://www.linkedin.com/jobs/view/4502073528",
    "job_url_direct": null,
    "description": "**Job Description**\nAbout Wynn Al Marjan Island:\n  \n  \nWynn Al Marjan Island will be the first integrated resort in the UAE. Set to open in 2027, the resort will be located 50 miles from Dubai International Airport in the emirate of Ras Al Khaimah. The resort will offer 1,530 rooms and suites, 22 restaurants, lounges, and bars, a theater, and a beach club. It will feature multiple swimming and wading pools, a five-star spa, a salon, a shopping promenade, and a celebrations and events center.\n  \n  \n**About The Position**\nWynn Al Marjan Island is currently seeking\n**Revenue Analyst**\nto join the resort’s\n**Revenue Management team**\n.\n  \n  \n**Responsibilities**\nThe primary duties and responsibilities of this role are:\n  \n  \n\n* Develop Business Intelligence and Reporting Tools: Design, build, and maintain Power BI dashboards, reports, and data models, writing DAX measures for pace, pickup, same-time-last-year, forecast, and market performance analysis, and develop Excel analytical models using Power Query and Power Pivot.\n* Data Extraction and Process Automation: Write and optimize SQL queries to extract, combine, and reconcile data from the PMS, revenue management system, data warehouse, and distribution sources, and automate recurring reports, data refreshes, and rate-loading files using Power Query and VBA.\n* Analyze Booking Trends by Channel: Monitor and interpret booking pace, booking window, length of stay, regrets and denials, channel performance, and demand patterns to identify revenue opportunities and support pricing strategies.\n* Channel Mix Optimization: Analyze production, profitability, acquisition costs, and booking behaviour across all distribution channels to optimize channel mix and maximize net revenue.\n* Track Competitor Rates and Market Performance: Conduct regular competitive benchmarking and rate shopping to evaluate market positioning, identify pricing opportunities, and monitor competitor strategies.\n* Group Displacement & Business Evaluation: Perform group displacement analyses to evaluate the revenue impact of group opportunities versus transient demand and support group pricing and acceptance decisions. This aligns with Revenue Management’s role in occupancy impact, displacement, and rate evaluation.\n* Forecast Demand and Revenue Performance: Analyze historical, current, and future booking trends to forecast occupancy, ADR, RevPAR, room revenue, and other key business metrics, and maintain the supporting forecast models in Excel and Power BI.\n* Executive Reporting & Performance Analysis: Prepare and present executive-level reports, dashboards, and insights on business performance, market trends, forecast accuracy, and revenue opportunities to support strategic decision-making.\n* Manage Rates, Inventory, and Data Integrity: Maintain accurate rates, restrictions, and inventory across all distribution channels and systems while performing audits to ensure data accuracy and integrity.\n* Support Pricing and Revenue Strategies: Provide analytical recommendations for pricing, inventory controls, promotions, segmentation, and demand management initiatives to maximize revenue and profitability.\n* Provide Cross-Functional Commercial Support: Partner with Sales, Marketing, Finance, Operations, and Distribution teams by providing data-driven insights and recommendations that support commercial objectives and revenue growth.\n\n**About You**\nThe idea l candidate for this position will have the following experience and qualifica",
-   "search_term": "MIS"
-  },
-  {
-   "site": "linkedin",
-   "title": "𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 (𝗕𝗜) 𝗔𝗻𝗮𝗹𝘆𝘀𝘁 (𝗜𝗻𝘀𝗶𝗱𝗲 𝗨𝗔𝗘 𝗖𝗮𝗻𝗱𝗶𝗱𝗮𝘁𝗲 𝗢𝗻𝗹𝘆)",
-   "company": "Suadeo",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4502522792",
-   "job_url_direct": null,
-   "description": null,
-   "search_term": "MIS"
+   "search_term": "power bi"
   },
   {
    "site": "linkedin",
@@ -423,77 +339,161 @@
    "job_url": "https://www.linkedin.com/jobs/view/4503926890",
    "job_url_direct": null,
    "description": "Your role will involve working with complex new data sources from various SAP and non-SAP source systems. You will quickly turn them into data sets and create business insights through reports and dashboards. You will also participate in new scope and requirements, issue resolution, testing, and support activities to meet business needs. You must set up proper processes to ensure durable, high-quality data reporting solutions.\n  \n  \n**Responsibilities:**\n\n* Partners with the product owner, scrum master, and solution architect to deliver the solution.\n* Responsible for reviewing and analyzing business requirements and designing technical solutions.\n* Create and deliver Business intelligence reports and dashboards according to the business needs.\n* Collaborate with internal and external implementation team members and partners to develop, test, and deploy solutions.\n* Design and development of scalable, flexible, and extensible data models and reporting solutions.\n* Ensure that data models and reporting solutions adhere to best practices, standards, and principles aligning with business requirements and objectives.\n* Estimate and deliver multiple projects, assignments, and system change requests with the required quality according to agreed-upon resourcing and timelines.\n* You must analyze structured, semi-structured, and unstructured data sources for quality, completeness, and business value.\n* You must have solid reverse engineering skills from reporting to tracing back to the source.\n* Responsible for governance and implementing robust reporting solutions using various tool sets (Power BI/Tableau/Alteryx/Databricks)\n* Manage and administrate various analytics platforms (Power BI/Alteryx/Tableau), including, but not limited to, license and contractual agreements with Vendors (if needed).\n* Develop cross-functional solid partnerships across the organization.\n\nRequirements\n  \n  \n**Skills:**\n\n* Expertise in Various Business intelligence reporting solutions such as Power BI.\n* Expertise in Data Wrangling solutions such as Alteryx\n* Knowledge on data ingestion, data processing, and analytical pipelines for big data, relational / non-relational databases, and data warehouse solutions\n* Worked on designing and developing cloud-based analytics solutions.\n* Strong reverse engineering skills.\n* Build workflows using data from various sources, including on-premises databases and external data sources.\n* Strong analytic skills related to working with unstructured datasets.\n* Expert in Writing, executing, and debugging SQL queries.\n* Good Business acumen with the ability to connect data, analytics, and strategic thinking.\n* Thorough understanding of Azure Cloud Infrastructure offerings.\n* Strong attention to detail, result-driven with high accuracy of output.\n* Self-motivated with problem-solving aptitude and solid organizational capability.\n\n**Qualifications and Experience:**\n\n* Bachelor’s degree in computers or an allied field of study.\n* 8+ years of experience in Business intelligence tools such as Power BI/Tableau/Alteryx.\n* Minimum 5+ years of proven experience in analytical/ insight roles in a fast-paced environment\n* Certification in Alteryx / Power BI is mandatory.\n* Knowledge of one or more programming languages (Python/Scala) would be advantageous.\n* Certification in Azure Data Engineering or Cloud Fundamentals will be considered an added advantage.",
-   "search_term": "MIS"
+   "search_term": "power bi"
   },
   {
    "site": "linkedin",
-   "title": "Revenue and Cost Analytics Manager",
-   "company": "INSEAD",
-   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "title": "Senior Architect – Digital Delivery",
+   "company": "WSP in the Middle East",
+   "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
    "job_type": null,
    "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4474770851",
+   "job_url": "https://www.linkedin.com/jobs/view/4493832583",
    "job_url_direct": null,
    "description": null,
-   "search_term": "MIS"
+   "search_term": "power bi"
   },
   {
    "site": "linkedin",
-   "title": "Lead Data Analyst",
-   "company": "TALENTMATE",
+   "title": "Regional Sales Manager",
+   "company": "Palo Alto Networks",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://www.linkedin.com/jobs/view/4493873914",
+   "job_url_direct": null,
+   "description": null,
+   "search_term": "power bi"
+  },
+  {
+   "site": "linkedin",
+   "title": "Talent Development Executive",
+   "company": "Confidential",
+   "location": "Dubai, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://www.linkedin.com/jobs/view/4503963832",
+   "job_url_direct": null,
+   "description": null,
+   "search_term": "power bi"
+  },
+  {
+   "site": "linkedin",
+   "title": "IT Manager",
+   "company": "Nova International General Contracting L.L.C",
    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
    "job_type": "fulltime",
    "job_level": "mid-senior level",
-   "job_url": "https://www.linkedin.com/jobs/view/4504106322",
+   "job_url": "https://www.linkedin.com/jobs/view/4502093441",
    "job_url_direct": null,
-   "description": "**Job Description**\n**About Us**\nEstablished in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.\n  \n  \nOur core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.\n  \n  \nToday, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.\n  \n  \nIn this role you will need the ability to conduct work communications in both\n**English and Mandarin**\n.\n  \n  \n**Key Responsibilities**\n\n* Analyze user behavior across multiple product lines — Futures, Options, CFD, and Loan — covering the full lifecycle from onboarding and first activation, to active usage patterns, retention, and churn signals\n* Build and maintain dashboards and automated reports tracking performance across all business lines, including trading volume, open interest, fee revenue, market share, loan portfolio health, and key user indicators (activation rate, retention rate, revenue per user, NPL, etc.)\n* Conduct product-specific deep dives as needed: futures trading strategy patterns, leverage usage, and liquidation dynamics; options volume breakdown, IV trends, and Greeks exposure; CFD cross-asset attribution by product line; loan drawdown trends, repayment flows, and interest yield\n* Identify and segment high-value users across trading and lending verticals; model trading LTV, credit behavior, and strategy classification to support product design, fee structure optimization, and risk appetite decisions\n* Monitor data quality and integrity across trading and lending systems; surface and resolve metric discrepancies and anomalies\n* Support business and product teams with ad hoc analyses, A/B test evaluation, and impact assessments for new products, feature launches, and campaigns\n* Develop and maintain data models and ETL pipelines covering futures, options, CFD, and loan datasets\n* Collaborate with cross-functional stakeholders — product, risk, finance, operations, and compliance — to define metrics, align on data definitions, and standardize reporting frameworks\n\n**Required Qualifications**\n\n* Fluent in English and Mandarin (written and spoken)\n* 5+ years of experience in data analysis, business intelligence, or a related analytical role\n* Background in at least one relevant domain: futures/derivatives trading, options products, TradFi financial products, or lending/consumer finance\n* Strong proficiency in SQL and at least one of Python or R\n* Experience with BI/visualization tools (Datawind, Tableau, Power BI, or similar)\n* Solid understanding of user lifecycle analytics across financial products\n* Strong analytical thinking",
-   "search_term": "MIS"
+   "description": "Nova International General Contracting is a well established UAE-based company dedicated to delivering excellence in general contracting and construction, specialized in executing branded residences. We are committed to the highest standards of quality, innovation, and client satisfaction in every project we undertake. Our ambition is to grow as a trusted partner and deliver landmark developments that shape the future of the UAE’s built environment. Join us as we set new benchmarks in construction and project delivery.\n  \n  \n**Job Description**\nThe IT Manager will be responsible for overseeing the company's IT infrastructure, enterprise systems, cybersecurity, and technology operations across Head Office and construction project sites.\n  \n  \nThe role will ensure reliable, secure, and efficient IT operations while supporting business growth, operational excellence, and the adoption of modern technologies.\n  \n  \nThe IT Manager will work closely with the company's Digital Transformation team to support the implementation of digital solutions and Enterprise Artificial Intelligence (AI) initiatives, providing the technical expertise, infrastructure, system integration, and security required for their successful deployment and ongoing operation.\n  \n  \nThe ideal candidate will have extensive IT management experience, preferably within a leading UAE construction or general contracting organization, combined with strong knowledge of enterprise systems, digital transformation, and emerging AI technologies.\n  \n  \n**Key Responsibilities**\n\n* IT Infrastructure & Operations\n* Manage the company's IT infrastructure, including servers, networks, cloud services, communication systems, and hardware.\n* Ensure reliable IT services across Head Office, construction project sites, and remote locations.\n* Oversee IT support services, system maintenance, troubleshooting, and technical issue resolution.\n* Develop and implement IT policies, procedures, and operational standards.\n* Ensure effective backup, disaster recovery, and business continuity arrangements.\n* Plan infrastructure improvements to support business growth and new construction projects.\n* ERP, Enterprise Applications, Digital Transformation & AI\n* Oversee the technical performance, reliability, and security of ERP systems and enterprise applications.\n* Support ERP implementations, upgrades, system integrations, and technical enhancements.\n* Ensure effective integration of systems supporting Finance, Procurement, HR, Commercial, and Project Management.\n* Work closely with the Digital Transformation team to support the evaluation, implementation, and integration of digital solutions and Enterprise AI technologies.\n* Provide technical expertise in system architecture, cloud technologies, cybersecurity, data integration, and AI infrastructure requirements.\n* Support the adoption of Enterprise AI solutions, including Microsoft 365 Copilot, AI-powered automation, intelligent document processing, and AI-enabled business applications.\n* Evaluate emerging technologies and advise on their technical feasibility, compatibility, scalability, security, and operational sustainability.\n* Ensure effective technical support and maintenance of implemented digital and AI solutions.\n* Cybersecurity, Data Protection & AI Governance\n* Develop and maintain cybersecurity policies, security controls, and IT risk management procedures.\n* Protect company information, project documentation, and confidential business data.\n* O",
+   "search_term": "power bi"
   },
   {
    "site": "linkedin",
-   "title": "Receptionist- Emirati Talent",
-   "company": "Al-Futtaim",
+   "title": "Sales Support Engineer",
+   "company": "Lucy Electric",
    "location": "Dubai, Dubai, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
    "job_type": "fulltime",
-   "job_level": "not applicable",
-   "job_url": "https://www.linkedin.com/jobs/view/4495294429",
+   "job_level": "mid-senior level",
+   "job_url": "https://www.linkedin.com/jobs/view/4493872228",
    "job_url_direct": null,
-   "description": "**Overview Of The Role:**\n\n* The Finance Trainee FP&A is responsible for supporting the Financial Planning & Analysis function by assisting in the preparation and circulation of financial reports, managing the budget and forecast submission processes, and conducting in-depth financial analysis. The role requires working closely with the Financial Reporting Manager and involves regular interactions with various stakeholders to ensure effective communication and reporting. A strong understanding of budget processes, financial software, and business operations is essential, as is the ability to handle multiple requests and drive continuous improvement within the finance function.\n\n**What You Will Do:**\nMonthly MIS\n  \n  \n\n* Assist the Financial Reporting Manager in extracting financial reports from various sources and organizing them effectively.\n* Maintain records of reported business performance for future reference.\n* Circulate monthly MIS reports to relevant stakeholders.\n\nBudget & Forecast Submission\n  \n  \n\n* Understand and gradually take over the budget and forecast submission process in SAP & BPC, handling quarterly uploads end-to-end.\n* Inform relevant stakeholders of the final Budget & forecast P&L for their respective SBUs.\n\nFinancial Analysis\n  \n  \n\n* Collaborate with the Financial Reporting Manager to conduct monthly variance analysis for each Line of Business (LOB).\n* Provide meaningful insights from financial data to enhance business decisions.\n* Develop a comprehensive understanding of business operations to identify instances of over/under spending.\n\nSupport Ad-hoc Requests\n  \n  \n\n* Assist in closing ad-hoc requests from Business Analysts and Operations team.\n* Collaborate with the larger Finance team to meet Group Reporting requirements.\n\n**Required Skills To Be Successful:**\n\n* Strong analytical and problem-solving abilities.\n* Excellent communication and interpersonal skills.\n* Proficiency in financial software (SAP and BPC) and MS Office Suite.\n* Ability to handle multiple tasks and support continuous improvement initiatives.\n\n**What Qualifies You For The Role:**\n\n* B.Com (completed or pursuing) / Inter CA / Inter CMA.\n* 0-2 years of experience, preferably in the Engineering or Construction Industry, in a similar profile.\n* Proficiency in ERP Financial Software, specifically SAP and BPC.\n* Strong functional, analytical, and communication skills with proficiency in MS Office.",
-   "search_term": "MIS"
+   "description": "**Job Purpose**\nAs a member of the Sales Department, the Sales Support Engineer will provide administrative, technical-commercial, and operational support to the sales team to ensure timely processing of enquiries, quotations, technical clarifications, opportunity management, reporting, and customer support activities.\n  \n  \nThe role is responsible for maintaining high-quality sales processes, supporting opportunity development, coordinating with internal departments, identifying new project opportunities through market intelligence tools, and enabling the sales team to focus on customer engagement and business development activities.\n  \n  \nJob Context\n  \n  \nThe role will be based in Dubai and will provide support across the territories served by Lucy Middle East FZE – Lucy Electric. The Sales Support Engineer will work closely with Area Sales Managers, Sales Engineers, Tendering, Engineering, Operations, Finance, Customer Service and Product Management teams to support the sales process from enquiry receipt through order handover.\n  \n  \nThe role will primarily be office-based, although occasional customer visits, exhibitions, FAT attendance, and business travel may be required.\n  \n  \n**Responsibilities Include**\n\n* Processing enquiries and coordinating quotation activities.\n* Managing technical and commercial documentation.\n* Identifying new project opportunities using market intelligence tools.\n* Supporting customer registration and prequalification activities.\n* Monitoring CRM and opportunity quality.\n* Supporting sales team reporting requirements.\n* Coordinating routine customer requests and follow-up activities.\n* Supporting sales process improvement initiatives.\n\nThe Sales Support Engineer shall comply with company policies and procedures and maintain confidentiality relating to company business and personnel.\n  \n  \nThe Sales Support Engineer shall adhere to the established safety and personnel policies and standard operating procedure.\n  \n  \nJob Dimensions\n  \n  \nDescription of the Accountability\n  \n  \n**Sales & Opportunity Management**\n\n* Support the sales team in processing customer enquiries and RFQs.\n* Coordinate quotation preparation with Tendering, Product Management, Engineering and other internal stakeholders to ensure timely preparation of quotations and tender submissions.\n* Support customers with technical clarifications and documentation requirements throughout the bidding process in coordination with the tendering team and strive to respond to customers in a timely manner.\n* Follow up submitted quotations with customers and maintain regular communication on opportunity status to maximize our success chances and improve our hit rate.\n* Monitor market intelligence platforms such as MEED and other available sources to identify new projects and opportunities.\n* Support customer registration, vendor registration, and prequalification activities.\n* Track routine customer requests and coordinate with internal departments to ensure timely responses\n* Support sales campaigns and initiatives aimed at developing new market segments\n\nPerformance Indicators (How accountability is measured)\n  \n  \n\n* Timely response to enquiries and RFQs.\n* Quotation turnaround time and On-time quotation submissions\n* Timely clarification closure\n* Follow-up effectiveness and opportunity progression\n* Number and quality of new opportunities identified\n* Successful completion of registration and prequalification requirements\n* Customer response time\n",
+   "search_term": "power bi"
   },
   {
    "site": "linkedin",
-   "title": "Financial Analyst",
-   "company": "TALENTO & JOBS ECUADOR",
-   "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
+   "title": "Senior Specialist - AITC",
+   "company": "Alef Group",
+   "location": "Sharjah Emirate, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
    "job_type": "fulltime",
-   "job_level": "entry level",
-   "job_url": "https://www.linkedin.com/jobs/view/4504109418",
+   "job_level": "mid-senior level",
+   "job_url": "https://www.linkedin.com/jobs/view/4503943024",
    "job_url_direct": null,
-   "description": "📢\n**WE’RE HIRING: FINANCIAL ANALYST!**\n📊💼\n\n**Analyze Financial Performance. Identify Opportunities. Shape Business Decisions!**\n\nWe are seeking a motivated, analytical, and detail-oriented Financial Analyst to join our growing team. The successful candidate will evaluate financial information, prepare performance reports, support budgeting activities, and provide valuable insights to help management make informed business decisions.\n\n📍\n**Location:**\nUnited Arab Emirates\n\n💰\n**Salary:**\nAED 10,000–15,000 per month\n\n🕒\n**Employment Type:**\nFull-Time\n\n💼 Key Responsibilities\n\n* Analyze financial statements, reports, and business performance indicators.\n* Prepare financial models, forecasts, and budget projections.\n* Monitor revenue, expenses, profitability, and cash flow trends.\n* Conduct variance analysis to identify differences between actual and budgeted results.\n* Develop financial reports and presentations for management review.\n* Evaluate investment opportunities and assess potential financial risks.\n* Support annual budgeting and periodic forecasting processes.\n* Analyze financial data to identify trends and improvement opportunities.\n* Assist with business planning and strategic financial assessments.\n* Maintain accurate financial databases, spreadsheets, and documentation.\n* Collaborate with accounting and operational departments to collect financial information.\n* Recommend practical strategies to improve financial efficiency and performance.\n\n✅ Requirements\n\n* Bachelor's degree in Finance, Accounting, Economics, or a related field.\n* 2–5 years of relevant experience in financial analysis or corporate finance.\n* Strong understanding of financial statements and accounting principles.\n* Proficiency in Microsoft Excel and financial modeling.\n* Experience with financial reporting and budgeting processes.\n* Knowledge of Power BI or other analytical tools is an advantage.\n* Strong quantitative, analytical, and problem-solving skills.\n* Excellent attention to detail and numerical accuracy.\n* Ability to communicate financial findings clearly.\n* Good organizational and time-management abilities.\n* CFA, ACCA, CPA, or other relevant professional qualifications are an advantage.\n\n🎁 What We Offer\n\n* Competitive monthly salary package.\n* Performance-based bonuses and incentives where applicable.\n* Medical insurance and employee benefits in accordance with applicable UAE requirements.\n* Annual leave and public holidays in accordance with applicable regulations.\n* Professional training and career development opportunities.\n* Collaborative and supportive working environment.\n* Opportunities for career progression.\n* Exposure to financial planning and business strategy projects.\n* Opportunities to strengthen financial modeling and analytical expertise.\n\n📩 APPLY NOW!",
-   "search_term": "MIS"
+   "description": "**About:**\n\nAlef Group is a pioneer in developing meaningful and connected communities that celebrate creativity, innovation, and cultural pride through investment and strategic joint ventures, seeking a highly motivated, results-driven\n**Senior Specialist - AITC**\nto join our team in Sharjah.\n\n**Job Purpose:**\n\nThe Senior Specialist - AITC is responsible for planning, managing, and maintaining the company’s IT infrastructure and infrastructure support services across offices and project sites. The role oversees servers, networks, storage, cloud infrastructure, end-user computing, infrastructure security, backup, and disaster recovery to ensure reliable, secure, and cost-effective operations. The position leads infrastructure service delivery, capacity planning, technology upgrades, and vendor management. Business application ownership, implementation, customization, functional support, and application integrations are outside this role’s scope; coordination with application owners is limited to underlying infrastructure, connectivity, access, and recovery dependencies.\n\n**Key Accountabilities:**\n\n**Infrastructure Strategy & Planning**\n\n* Support the Head of IT in developing and executing the infrastructure roadmap aligned with business requirements, resilience, security, and growth.\n* Assess infrastructure capacity, lifecycle risks, and connectivity needs across offices and project sites; recommend upgrades and cost optimization.\n* Plan infrastructure budgets, refresh cycles, cloud capacity, and upgrade projects with defined technical standards and controlled implementation schedules.\n\n**IT Infrastructure & Operations**\n\n* Manage servers, virtualization, storage, cloud infrastructure, LAN/WAN, wireless networks, firewalls, internet connectivity, and end-user devices.\n* Oversee infrastructure monitoring, availability, capacity, and performance; manage incidents, root-cause analysis, and controlled changes to minimize business disruption.\n* Supervise infrastructure and end-user support services against agreed service levels, escalating business application issues to the relevant application owners.\n* Manage backup operations, restoration tests, and infrastructure disaster recovery exercises against agreed recovery time and recovery point objectives, coordinating dependencies with application owners.\n\n**IT Service Management (ITSM) & Continual Improvement**\n\n* Establish and manage ITIL-aligned ITSM practices for infrastructure and end-user support, covering incident, major incident, problem, service request, change, and release management for infrastructure services.\n* Maintain service catalogues, SLAs, operational-level agreements, escalation procedures, and knowledge articles; monitor response and resolution performance and drive corrective actions and continual service improvement.\n* Maintain infrastructure asset and configuration records in the configuration management database (CMDB); ensure changes include risk assessment, approvals, testing, rollback plans, and post-implementation reviews.\n\n**Cloud, Identity & Infrastructure Platforms**\n\n* Oversee on-premises and cloud infrastructure provisioning, configuration, operating system administration, and platform lifecycle management.\n* Manage directory services, identity infrastructure, DNS, DHCP, and approved access provisioning in line with security policies and authorization requirements.\n* Provide secure hosting, connectivity, and infrastructure readiness for business systems; appli",
+   "search_term": "power bi"
   },
   {
    "site": "linkedin",
-   "title": "Data Management Specialist",
-   "company": "Wintara Solutions",
+   "title": "Procurement Coordinator",
+   "company": "Aldar Education",
    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "date_posted": "2026-12-17",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "job_level": "mid-senior level",
+   "job_url": "https://www.linkedin.com/jobs/view/4502032593",
+   "job_url_direct": null,
+   "description": "**Job Description**\nAldar Education is seeking a Procurement Coordinator. This is an exciting opportunity for a skilled professional to join the highly successful Aldar family of schools and to help shape the future of Abu Dhabi’s leading school group.\n  \n  \nSince its inception in 2007 with just 250 students, Aldar Education has grown into a highly sought-after education provider, with more than 25 owned and managed premium and super-premium schools and academies- in partnership with some of the world’s most prestigious institutions including Rugby School, King’s College Wimbledon, and Cranleigh. The Group now serves over 38,000 students through 5,000 educators from more than 100 nationalities to deliver world-class education across a broad range of curricula and learning pathways from nursery through to K12.\n  \n  \nAt Aldar Education, our impact goes far beyond the classroom: we are proud to contribute to the UAE’s vision for a sustainable, knowledge-based economy through premium education. With this in mind, we hire educators and industry professionals who not only embody our values and cultural ethos but also bring a genuine passion for education—qualities central to our mission of shaping the leaders of tomorrow.\n  \n  \nIf you are passionate about excellence and ready to make a meaningful impact, we invite you to apply and be part of our journey.\n  \n  \nThis is an exciting opportunity to join the highly successful Aldar family of schools and to help shape the future of Abu Dhabi’s leading school group.\n  \n  \nThe Procurement Coordinator provides analytical, operational, and project management support to the Director of Procurement. This role ensures governance, visibility, and structure across procurement operations, supports the Director with data-driven insights, and coordinates departmental workflows. The role acts as the backbone of the procurement function, strengthening reporting, compliance, and cross-functional alignment.\n  \n  \n**Responsibilities**\n**Main Duties**\n**Procurement Analytics & Insights**\n\n* Maintain dashboards, KPIs, spend analytics, and departmental reports with the support of the ERPs.\n* Prepare monthly and quarterly executive summaries for leadership.\n* Support the Procurement Plan process.\n* Maintain data accuracy across ERP and reporting tools.\n\n**Procurement PMO (Project Management Office) Support**\n\n* Oversee procurement-wide project timelines, including initiatives.\n* Coordinate project milestones, track progress, and flag risks, delays, or dependencies for the Director.\n* Maintain process documentation, SOPs, and compliance frameworks.\n* Support audit readiness by ensuring proper document control, versioning, and visibility.\n* Prepare project status updates, steering committee materials, and leadership decks.\n\n**Departmental Coordination**\n\n* Act as the central coordination point for the Procurement team, ensuring alignment across procurement initiatives.\n* Support buyers by managing workflow governance (e.g., monitoring deadlines, ensuring documentation completeness, aligning handovers).\n* Facilitate smooth communication between Procurement, Finance, Legal, and Operations.\n* Maintain department trackers.\n\n**Executive Support to the Director of Procurement**\n\n* Prepare analytical briefings, presentations, and business cases.\n* Manage action logs arising from leadership meetings and ensure timely closure.\n* Support strategic initiatives (e.g., digitalization, policy updates, procurement transformation projec",
+   "search_term": "power bi"
+  },
+  {
+   "site": "linkedin",
+   "title": "Assistant Manager - Credit MIS and Analytics (UAE National)",
+   "company": "Emirates NBD",
+   "location": "Dubai, Dubai, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
    "job_type": "fulltime",
-   "job_level": "entry level",
-   "job_url": "https://www.linkedin.com/jobs/view/4502069392",
+   "job_level": "mid-senior level",
+   "job_url": "https://www.linkedin.com/jobs/view/4469445086",
    "job_url_direct": null,
-   "description": "We're looking for a Data Management Specialist to oversee the accuracy, organization, and integrity of our data systems remotely.\n\n**Key Responsibilities**\n\n* Manage and maintain data across multiple systems and platforms\n* Run regular data audits and quality checks\n* Develop and enforce data entry standards\n* Produce reports and summaries for stakeholders\n* Find ways to improve data accuracy and workflows\n  \n\n**Requirements**\n\n* Strong analytical and organizational skills\n* Experience with data tools and spreadsheets\n* High attention to detail and accuracy\n* Able to work independently remotely\n* Data management experience preferred\n  \n\n**Benefits**\n\n* Paid parental leave\n* Home office equipment budget\n* Flexible working hours\n* Co-working space allowance\n* Performance bonuses",
-   "search_term": "MIS"
+   "description": "**Job Description**\nIn line with the UAE Government’s strategy in empowering and developing nationals, Emirates NBD is committed to welcoming the young generation into an innovative, modern and supportive work environment to contribute to the nation's success.\n  \n  \n*We are looking to find the best\n**UAEN talen**\nt to join our ENBD famil*\ny.\n  \n  \n**Organization Unit Purpose:**\nGroup Retail Risk is the Credit Policy unit for Retail Lending covering Personal Loans, Auto Loans, Credit Cards, Mortgages, Overdraft and SME.\n  \n  \n**Job Purpose:**\nPart of the team of Analysts, Statisticians and Database Managers in devising, developing, and enhancing MIS and analytical reports. Building comprehensive data platform and analytics pack for all Products.\n  \n  \n\n* Preparation of monthly risk dashboards and MIS for the Emirates NBD Retail portfolio\n* Preparation of MIS decks and dashboards\n* Deep dive on any portfolio deterioration\n* Tracking delinquencies and losses against the Budget numbers\n* Assisting in preparation of loss forecast models for portfolios including Micro SME\n* Liaise with product teams for volume budgets, finalizing the forecast model after considering various policy related factors. Validating the loss forecast model and tracking the actual against the plans.\n* Executing the segmentation models developed for credit and collections in Emirates NBD Retail and Micro SME portfolios on a monthly basis\n* Ensuring the data is in-line with the signed off segmentation document\n* Publishing the same to stakeholders on a timely basis\n* MIS reports and analysis for Emirates NBD Retail portfolio\n* Portfolio update on a monthly basis\n* Retention base generation for Personal Loans\n* CLI and LOC base generation on agreed timelines\n* Analysis of profitable segments on Credit Cards\n* Preparation of all relevant material required for various decks\n\n**Education**\n\n* Graduate or above\n\n**Experiences**\n\n* 3 to 5 years of experience\n\n**Knowledge & Skills**\n\n* Microsoft Suite, SAS and other statistical tools\n* Strong Analytical Skills\n* Knowledge of retail asset banking products\n* Good problem solving and communication skills\n\n**Responsibilities**\n**Performance Measures:**\n**Performance Measures:**\n**Performance Measures:**\n**Performance Measures:**\n\n* Reliable credit portfolio monitoring through accurate MIS reporting\n* Compile daily, weekly, and monthly credit MIS reports using approved templates and data sources to ensure portfolio transparency.\n* Validate data integrity by cross-referencing source systems and resolving discrepancies before report submission.\n* Coordinate with business units to clarify data anomalies and ensure completeness of reporting inputs.\n* Escalate unresolved data quality issues to management for timely intervention.\n* Accuracy of MIS reports as validated by internal audit or management review\n* Timeliness of report delivery to stakeholders\n* Stakeholder feedback on usefulness and clarity of portfolio monitoring outputs\n* Data-driven decision support for risk management teams\n* Extract and prepare datasets for ad hoc analysis requests from risk and collections teams.\n* Utilise data visualisation tools to present trends and exceptions in credit performance.\n* Respond to queries from internal stakeholders regarding data definitions, sources, and interpretations.\n* Document and maintain procedures for recurring analytics tasks to support knowledge transfer and consistency.\n* Quality of data extracts and visualisations in suppor",
+   "search_term": "reporting analyst"
+  },
+  {
+   "site": "linkedin",
+   "title": "Lead Data Analyst",
+   "company": "TALENTMATE",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "job_level": "mid-senior level",
+   "job_url": "https://www.linkedin.com/jobs/view/4503994784",
+   "job_url_direct": null,
+   "description": "**Job Description**\n**About Us**\nEstablished in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.\n  \n  \nOur core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.\n  \n  \nToday, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.\n  \n  \nIn this role you will need the ability to conduct work communications in both\n**English and Mandarin**\n.\n  \n  \n**Key Responsibilities**\n\n* Analyze user behavior across multiple product lines — Futures, Options, CFD, and Loan — covering the full lifecycle from onboarding and first activation, to active usage patterns, retention, and churn signals\n* Build and maintain dashboards and automated reports tracking performance across all business lines, including trading volume, open interest, fee revenue, market share, loan portfolio health, and key user indicators (activation rate, retention rate, revenue per user, NPL, etc.)\n* Conduct product-specific deep dives as needed: futures trading strategy patterns, leverage usage, and liquidation dynamics; options volume breakdown, IV trends, and Greeks exposure; CFD cross-asset attribution by product line; loan drawdown trends, repayment flows, and interest yield\n* Identify and segment high-value users across trading and lending verticals; model trading LTV, credit behavior, and strategy classification to support product design, fee structure optimization, and risk appetite decisions\n* Monitor data quality and integrity across trading and lending systems; surface and resolve metric discrepancies and anomalies\n* Support business and product teams with ad hoc analyses, A/B test evaluation, and impact assessments for new products, feature launches, and campaigns\n* Develop and maintain data models and ETL pipelines covering futures, options, CFD, and loan datasets\n* Collaborate with cross-functional stakeholders — product, risk, finance, operations, and compliance — to define metrics, align on data definitions, and standardize reporting frameworks\n\n**Required Qualifications**\n\n* Fluent in English and Mandarin (written and spoken)\n* 5+ years of experience in data analysis, business intelligence, or a related analytical role\n* Background in at least one relevant domain: futures/derivatives trading, options products, TradFi financial products, or lending/consumer finance\n* Strong proficiency in SQL and at least one of Python or R\n* Experience with BI/visualization tools (Datawind, Tableau, Power BI, or similar)\n* Solid understanding of user lifecycle analytics across financial products\n* Strong analytical thinking",
+   "search_term": "reporting analyst"
+  },
+  {
+   "site": "linkedin",
+   "title": "Loyalty Commercial Performance Manager",
+   "company": "Landmark Group",
+   "location": "Dubai, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://www.linkedin.com/jobs/view/4502512994",
+   "job_url_direct": null,
+   "description": null,
+   "search_term": "reporting analyst"
+  },
+  {
+   "site": "linkedin",
+   "title": "Senior Associate, Beauty Market Intelligence",
+   "company": "Chalhoub Group",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://www.linkedin.com/jobs/view/4484394242",
+   "job_url_direct": null,
+   "description": null,
+   "search_term": "reporting analyst"
   },
   {
    "site": "linkedin",
@@ -507,147 +507,119 @@
    "job_url": "https://www.linkedin.com/jobs/view/4488014626",
    "job_url_direct": null,
    "description": null,
-   "search_term": "MIS"
+   "search_term": "reporting analyst"
   },
   {
    "site": "linkedin",
-   "title": "Executive Communications & Reporting Manager - Future Opportunity",
+   "title": "Payment & Risk Optimization Specialist",
+   "company": "Richemont",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://www.linkedin.com/jobs/view/4502932414",
+   "job_url_direct": null,
+   "description": null,
+   "search_term": "reporting analyst"
+  },
+  {
+   "site": "linkedin",
+   "title": "Specialist-Programs & Project Control - Future Opportunity",
    "company": "Wasael Property Management",
    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
    "job_type": null,
    "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4502907869",
+   "job_url": "https://www.linkedin.com/jobs/view/4502917383",
    "job_url_direct": null,
    "description": null,
-   "search_term": "MIS"
+   "search_term": "reporting analyst"
   },
   {
    "site": "linkedin",
-   "title": "Procurement Coordinator",
-   "company": "Aldar Education",
+   "title": "Receptionist- Emirati Talent",
+   "company": "Al-Futtaim",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://www.linkedin.com/jobs/view/4495294429",
+   "job_url_direct": null,
+   "description": null,
+   "search_term": "reporting analyst"
+  },
+  {
+   "site": "linkedin",
+   "title": "Financial Analyst.",
+   "company": "ELKBRIDGE HR CONSULTANCY",
+   "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://www.linkedin.com/jobs/view/4502092726",
+   "job_url_direct": null,
+   "description": null,
+   "search_term": "reporting analyst"
+  },
+  {
+   "site": "linkedin",
+   "title": "Financial Analyst",
+   "company": "TALENTO & JOBS ECUADOR",
+   "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "job_level": "entry level",
+   "job_url": "https://www.linkedin.com/jobs/view/4504109418",
+   "job_url_direct": null,
+   "description": "📢\n**WE’RE HIRING: FINANCIAL ANALYST!**\n📊💼\n\n**Analyze Financial Performance. Identify Opportunities. Shape Business Decisions!**\n\nWe are seeking a motivated, analytical, and detail-oriented Financial Analyst to join our growing team. The successful candidate will evaluate financial information, prepare performance reports, support budgeting activities, and provide valuable insights to help management make informed business decisions.\n\n📍\n**Location:**\nUnited Arab Emirates\n\n💰\n**Salary:**\nAED 10,000–15,000 per month\n\n🕒\n**Employment Type:**\nFull-Time\n\n💼 Key Responsibilities\n\n* Analyze financial statements, reports, and business performance indicators.\n* Prepare financial models, forecasts, and budget projections.\n* Monitor revenue, expenses, profitability, and cash flow trends.\n* Conduct variance analysis to identify differences between actual and budgeted results.\n* Develop financial reports and presentations for management review.\n* Evaluate investment opportunities and assess potential financial risks.\n* Support annual budgeting and periodic forecasting processes.\n* Analyze financial data to identify trends and improvement opportunities.\n* Assist with business planning and strategic financial assessments.\n* Maintain accurate financial databases, spreadsheets, and documentation.\n* Collaborate with accounting and operational departments to collect financial information.\n* Recommend practical strategies to improve financial efficiency and performance.\n\n✅ Requirements\n\n* Bachelor's degree in Finance, Accounting, Economics, or a related field.\n* 2–5 years of relevant experience in financial analysis or corporate finance.\n* Strong understanding of financial statements and accounting principles.\n* Proficiency in Microsoft Excel and financial modeling.\n* Experience with financial reporting and budgeting processes.\n* Knowledge of Power BI or other analytical tools is an advantage.\n* Strong quantitative, analytical, and problem-solving skills.\n* Excellent attention to detail and numerical accuracy.\n* Ability to communicate financial findings clearly.\n* Good organizational and time-management abilities.\n* CFA, ACCA, CPA, or other relevant professional qualifications are an advantage.\n\n🎁 What We Offer\n\n* Competitive monthly salary package.\n* Performance-based bonuses and incentives where applicable.\n* Medical insurance and employee benefits in accordance with applicable UAE requirements.\n* Annual leave and public holidays in accordance with applicable regulations.\n* Professional training and career development opportunities.\n* Collaborative and supportive working environment.\n* Opportunities for career progression.\n* Exposure to financial planning and business strategy projects.\n* Opportunities to strengthen financial modeling and analytical expertise.\n\n📩 APPLY NOW!",
+   "search_term": "reporting analyst"
+  },
+  {
+   "site": "linkedin",
+   "title": "Senior Specialist-Programs & Project Control - Future Opportunity",
+   "company": "Wasael Property Management",
    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-   "date_posted": "2026-12-17",
+   "date_posted": "2026-12-18",
    "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4502032593",
+   "job_type": "fulltime",
+   "job_level": "mid-senior level",
+   "job_url": "https://www.linkedin.com/jobs/view/4502913578",
    "job_url_direct": null,
-   "description": null,
+   "description": "li]:list-[lower-alpha] \" data-controller=\"careersite--responsive-video\">\n  \n  \n**Job Purpose**\nTo provide specialist support in programme and project controls, ensuring effective planning, scheduling, progress monitoring, cost tracking, performance analysis, and reporting to support the timely and efficient delivery of projects and programmes.\n  \n  \nKey Responsibilities\n  \n  \n\n* Support the implementation and maintenance of programme and project controls processes, systems, and reporting frameworks.\n* Develop, review, and maintain project schedules, programmes, milestones, and performance baselines.\n* Monitor project and programme progress against approved schedules, budgets, milestones, and key performance indicators.\n* Analyse planned versus actual performance and identify schedule variances, delays, trends, and potential delivery risks.\n* Support the review of consultant and contractor programmes, progress reports, forecasts, and project controls submissions.\n* Monitor critical path activities and key dependencies and highlight potential impacts on project delivery.\n* Support cost monitoring, forecasting, commitments, expenditure tracking, and Estimate at Completion (EAC) activities.\n* Prepare and maintain project controls dashboards, progress reports, performance metrics, and management presentations.\n* Consolidate project information from multiple workstreams to support programme-level reporting and performance analysis.\n* Support progress measurement and ensure consistent application of approved measurement methodologies.\n* Conduct schedule and performance variance analysis and assist project teams in identifying appropriate corrective actions.\n* Support the development and review of recovery programmes and mitigation plans where project delays are identified.\n* Maintain project change registers and support assessment of the cost and schedule impacts of proposed changes.\n* Support the assessment of programme impacts associated with variations, delays, and Extension of Time claims.\n* Coordinate with Project Management, Commercial, Contracts, Risk, Procurement, and Technical teams to ensure accurate project controls information.\n* Support the integration of project risks and opportunities into programme and project controls reporting.\n* Maintain accurate records of project baselines, schedules, progress information, changes, forecasts, and approvals.\n* Prepare periodic and ad hoc reports for project leadership and senior management.\n* Support continuous improvement of project controls processes, reporting tools, templates, and data quality.\n\n**Qualifications & Experience**\n\n* Bachelor’s degree in Engineering, Project Management, Construction Management, Quantity Surveying, or a related discipline.\n* Professional certification such as PMP, PMI-SP, AACE, or equivalent would be an advantage.\n* Minimum 7–10 years of relevant experience in programme/project controls, preferably within real estate development, construction, infrastructure, or major project environments.\n* Strong experience in planning, scheduling, progress monitoring, cost control, forecasting, and project reporting.\n* Strong working knowledge of Primavera P6, Microsoft Excel, and project reporting tools.\n* Good understanding of critical path analysis, project baselines, change control, risk management, and cost/schedule integration.\n* Experience reviewing contractor and consultant schedules and progress submissions.\n* Experience supporting multiple projects or programme-",
+   "search_term": "reporting analyst"
+  },
+  {
+   "site": "linkedin",
+   "title": "Revenue and Cost Analytics Manager",
+   "company": "INSEAD",
+   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "job_level": "associate",
+   "job_url": "https://www.linkedin.com/jobs/view/4474770851",
+   "job_url_direct": null,
+   "description": "**Job Description**\nINSEAD is seeking a\n**Revenue & Cost Analytics Manager**\n, to join our\n**Executive Education**\nDepartment. This is a full-time, permanent position based at one of our campuses:\n  \n  \n\n* Middle East Campus in Abu Dhabi, Emirates\n* Asia Campus in Singapore\n\nA hybrid working model is in place – 3 days on campus, 2 days from home.\n  \n  \n**About The Job**\nThe Revenue & Cost Analytics Manager will provide advanced financial, commercial, and operational analysis that supports strategic decisions across revenue, cost, margin, sales operations, and programme economics. He or she will build scalable analytical models and automate recurring analysis and reporting.\n  \n  \n**Your role within the team**\n\n* Commercial & Management Analytics\n* Translate ambiguous management questions into structured analytical approaches, models, scenarios and recommendations.\n* Provide decision-oriented analysis to leadership on revenue, cost, contribution and margin performance.\n* Present complex findings clearly, highlighting implications, risks, trade-offs and recommended actions.\n* Respond to ad hoc business questions while building reusable analytical approaches where possible.\n* Programme Revenue, Cost & Margin Analysis\n* Develop programme-level analysis of revenue, cost, contribution and expected margin.\n* Identify the main drivers of programme profitability, cost pressure and margin erosion.\n* Compare actual and forecast performance against approved assumptions, targets and prior expectations.\n* Support programme and business teams in understanding and addressing material performance variances.\n* Forecasting, Scenario Modelling & Cost Standards\n* Support revenue, cost and margin forecasting through scenario, sensitivity and trend analysis.\n* Build and maintain cost-envelope models and standard cost assumptions for different programme formats.\n* Test the financial impact of changes in participant volumes, pricing, delivery models, faculty, travel, venues and other key variables.\n* Maintain transparent assumptions and ensure models are updated as business conditions and operating practices change.\n* Commercial, Scheduling & Operational Performance Analytics\n* Analyse order-to-cash performance, revenue leakage, cost drivers, operational exceptions and margin erosion.\n* Analyse scheduling demand, room and resource utilisation, capacity constraints, provisional holds, cancellations and release patterns.\n* Provide insight on scheduling trade-offs and opportunities to improve utilisation, programme placement and operational planning.\n* Provide commercial and performance analytics to Sales Operations, Revenue Operations, Cost Operations and leadership.\n* Data, Automation & Analytical Controls\n* Automate recurring data preparation, reconciliation, modelling, dashboards and management reporting.\n* Establish reliable data definitions, calculation methods and analytical controls.\n* Maintain clear documentation of assumptions, source data, methodology and known limitations.\n* Work with Data, IT, Finance and operational teams to improve data quality, reporting efficiency and analytical scalability.\n\n**The ideal candidate profile**\n\n* Bachelor’s degree in Finance, Economics, Business, Engineering, Statistics, Data Analytics, Operations Research or a related quantitative field.\n* A postgraduate qualification in Business, Finance, Analytics, Economics or a related discipline would be advantageous.\n* Relevant professional certification in financial analysis, ",
    "search_term": "MIS"
   },
   {
    "site": "linkedin",
-   "title": "Senior Technical Program Manager",
-   "company": "noon",
-   "location": "Dubai, United Arab Emirates",
+   "title": "Senior Specialist – Systems & Procedures - Future Opportunity",
+   "company": "Wasael Property Management",
+   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
    "job_type": "fulltime",
    "job_level": "mid-senior level",
-   "job_url": "https://www.linkedin.com/jobs/view/4503972565",
+   "job_url": "https://www.linkedin.com/jobs/view/4502920319",
    "job_url_direct": null,
-   "description": "**About noon**\n\nnoon is the region's leading consumer commerce platform. Since its launch on December 12th, 2017, in Saudi Arabia and the UAE, and its expansion into Egypt in February 2019, noon has grown into a diverse ecosystem spanning marketplaces for food delivery, quick commerce, fintech, and fashion. noon is a work in progress - six years in, but only 5% done.\n\n**noon’s mission:**\nRing every doorbell, every day.\n\n**Role Overview - Senior Security Program Manager**\n\nNoon’s Group Cybersecurity is hiring a Senior Security Program Manager to run the execution engine of security org across the noon group of companies. We need a senior program manager who can turn a complex security roadmap into predictable delivery.\n\nThe role spans keeping the security portfolio moving with clean artifacts and executive-grade reporting. It is designed to be more hands-on and cross-cutting than a traditional PMO function, while also being broader in scope than a TPM role focused on delivering within a single engineering team or system.\n\nYou will PM the security roadmap across Platform Security, Application and Product Security, GRC, and engineering partners. You will own the planning system, the delivery rhythm, the reporting model, and the closure standards for security initiatives.\n\n**Key Responsibilities**\n\n* Own the cybersecurity portfolio execution model including planning, governance rhythm, risk, reporting, and closure standards\n* Drive quarterly planning for the security roadmap including sequencing, resourcing assumptions, and critical path\n* Translate CISO projects and priorities, regulatory commitments, and audit requirements into executable program plans with owners, milestones, dependencies, and measurable outcomes\n* Run weekly execution reviews with security leadership, enforce action closure, and manage decision deadlines\n* Build and maintain the Group Security Scorecard across entities and functions, defining the metric set, targets, owners, and data sources and including it in the monthly reviews.\n* Maintain the cybersecurity portfolio system of record covering initiative status, milestones, risks, dependencies, and decisions\n* Produce executive-ready reporting packs with consistent format across progress, risks, decisions required, and next milestones\n* Write one-pager program briefs for major initiatives covering scope, success metrics, owners, milestones, acceptance criteria, and timelines\n* Track hiring and onboarding critical path for roadmap delivery milestones, without owning recruiting execution\n* Improve execution visibility through automation, tooling, and dashboards that keep portfolio health current with minimal overhead on teams\n\n**Who we need?**\n\n* Senior PM experience running cross-functional portfolios across multiple teams with tight delivery expectations\n* Strong ability to drive accountability through clarity, structured pressure, and escalation, without relying on formal authority\n* Strong ability to build a delivery system including cadence, artifacts, templates, dashboards, and consistent reporting\n* Executive-grade writing and communication with concise updates, clear risk framing, and clean decision asks\n* Strong judgment on prioritization, sequencing, and tradeoffs under competing demands and constrained capacity\n* Ability to convert ambiguity into scope, milestones, owners, and measurable outputs\n* Strong program management fundamentals with a bias toward execution, not ceremony\n* Security fluency across varie",
-   "search_term": "odoo"
-  },
-  {
-   "site": "linkedin",
-   "title": "Accountant",
-   "company": "ProLedger Accounting",
-   "location": "Dubai, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4502092887",
-   "job_url_direct": null,
-   "description": null,
-   "search_term": "odoo"
-  },
-  {
-   "site": "linkedin",
-   "title": "Assistant Manager – Accounting & Compliance",
-   "company": "Investment and Development Office (IDO) - Ras Al Khaimah",
-   "location": "Ras Al Khaimah, Ras al-Khaimah, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4493880710",
-   "job_url_direct": null,
-   "description": null,
-   "search_term": "odoo"
-  },
-  {
-   "site": "linkedin",
-   "title": "Administrative Assistant",
-   "company": "Dafo South Africa and Africa",
-   "location": "Sharjah Emirate, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4502530821",
-   "job_url_direct": null,
-   "description": null,
-   "search_term": "odoo"
-  },
-  {
-   "site": "linkedin",
-   "title": "Finance Manager",
-   "company": "Parker Connect",
-   "location": "Dubai, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4502078507",
-   "job_url_direct": null,
-   "description": null,
-   "search_term": "odoo"
-  },
-  {
-   "site": "linkedin",
-   "title": "Catalog Executive & Catalog Specialist",
-   "company": "Digitizing Tech",
-   "location": "Dubai, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4502500508",
-   "job_url_direct": null,
-   "description": null,
-   "search_term": "odoo"
-  },
-  {
-   "site": "linkedin",
-   "title": "Accounts Analyst",
-   "company": "ML",
-   "location": "Dubai, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4504104068",
-   "job_url_direct": null,
-   "description": null,
-   "search_term": "odoo"
-  },
-  {
-   "site": "linkedin",
-   "title": "Sr. Procurement Executive",
-   "company": "Alokozay AFG",
-   "location": "United Arab Emirates",
-   "date_posted": "2026-12-17",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "job_level": "mid-senior level",
-   "job_url": "https://www.linkedin.com/jobs/view/4502011344",
-   "job_url_direct": null,
-   "description": "Date Posted 2026-12-26 Vacancy No AG/PRE/NV/2026 No of Vacancies 1 Contract Duration Permanent Country United Arab Emirates Department Administration\n  \n  \n**Job Description**\nWe are seeking a highly skilled Senior Procurement Executive to oversee and optimise our sourcing and supply chain activities. The ideal candidate will develop procurement strategies, manage supplier relationships, and ensure the timely, cost-effective acquisition of goods and services to support business operations.\n  \n  \nDuties and Responsibilities\n  \n  \n**Key Responsibilities**\n\n* Lead direct procurement of raw materials, packaging materials, and production inputs to support FMCG manufacturing operations.\n* Manage procurement of FMCG manufacturing machinery, production equipment, spare parts, and related technical services.\n* Collaborate with Production, Engineering, Maintenance, and Quality teams to define technical specifications, assess requirements, and ensure purchases meet operational needs.\n* Identify, evaluate, and develop suppliers based on technical capability, quality, cost competitiveness, delivery reliability, and after-sales support.\n* Lead commercial negotiations and contract management to secure competitive pricing, favorable payment terms, warranties, and delivery commitments.\n* Evaluate machinery quotations with technical teams, considering total cost of ownership, equipment performance, maintenance requirements, and spare parts availability.\n* Coordinate machinery purchasing timelines with relevant teams to support delivery, installation, commissioning, and production schedules.\n* Develop sourcing strategies that improve material availability, reduce supply risks, and minimize production disruptions.\n* Manage procurement budgets, monitor supplier performance, and deliver measurable cost savings without compromising quality or operational reliability.\n* Maintain accurate purchasing records and ensure compliance with company policies, contractual obligations, and applicable regulations.\n\n**Qualifications**\n\n* Bachelor’s degree in Supply Chain Management, Engineering, Business Administration, or a related discipline; a master’s degree is preferred.\n* A minimum of 8 years of procurement experience, with substantial hands-on experience in direct procurement within FMCG manufacturing.\n* Proven experience purchasing FMCG production machinery, manufacturing equipment, and spare parts is essential.\n* Demonstrated experience sourcing raw materials and packaging materials for manufacturing operations.\n* Strong understanding of machinery procurement processes, including technical and commercial evaluation, supplier selection, contract negotiation, warranties, and after-sales support.\n* Experience working closely with engineering and production teams on equipment purchases and manufacturing requirements.\n* Proven ability to manage suppliers, control procurement costs, and maintain supply continuity in a fast-paced manufacturing environment.\n* Strong negotiation, analytical, communication, and stakeholder management skills.\n* Proficiency in procurement systems and Microsoft Office applications; hands-on experience with Oracle is preferred.\n* Strong attention to detail and the ability to manage multiple purchasing priorities and delivery deadlines.\n\nApply Now\n  \n  \nGender\\*\n  \n  \nSelect Gender\n  \n  \nName\\*\n  \n  \nEmail\\*\n  \n  \nContact Number\\*\n  \n  \nExperience\\*\n  \n  \nPosition Applied For\\*\n  \n  \nAdministration\n  \n  \nCurrent Location\\*\n  \n  \nUnited Arab Emir",
-   "search_term": "odoo"
+   "description": "li]:list-[lower-alpha] \" data-controller=\"careersite--responsive-video\">\n  \n  \n**Job Purpose**\n\n* The Senior Specialist – Systems & Procedures is responsible for leading the development, review, enhancement, and governance of organizational systems, business processes, policies, procedures, and operational frameworks across the Department of Municipality & Transportation. The role ensures that business processes are efficient, standardized, compliant, customer-centric, and aligned with strategic objectives, regulatory requirements, and best practices.\n\nKey Responsibilities\n  \n  \nSystems & Procedures Management\n  \n  \n\n* Develop, review, update, and maintain organizational policies, procedures, manuals, frameworks, and standard operating procedures (SOPs).\n* Establish and implement systems and procedural governance standards across the department.\n* Ensure all policies and procedures remain aligned with organizational objectives, regulatory requirements, and best practices.\n* Monitor compliance with approved systems and procedures.\n\nBusiness Process Improvement\n  \n  \n\n* Analyze existing business processes and identify opportunities for optimization.\n* Lead process mapping, workflow analysis, and business process re-engineering initiatives.\n* Develop recommendations to improve efficiency, service delivery, and operational effectiveness.\n* Eliminate redundant processes and streamline workflows.\n* Facilitate continuous improvement and operational excellence initiatives.\n\nOrganizational Excellence & Governance\n  \n  \n\n* Support the implementation of organizational excellence frameworks and quality management systems.\n* Ensure processes support transparency, accountability, and effective governance.\n* Participate in organizational assessments, audits, and excellence program evaluations.\n* Develop governance mechanisms to monitor procedural compliance.\n\nDigital Transformation Support\n  \n  \n\n* Collaborate with IT and business stakeholders to automate and digitize business processes.\n* Support the implementation of enterprise systems, workflow automation platforms, and process management tools.\n* Ensure procedural requirements are incorporated into digital solutions.\n* Evaluate system effectiveness and recommend enhancements.\n\nPolicy & Procedure Development\n  \n  \n\n* Conduct reviews of existing policies, regulations, and procedural documentation.\n* Prepare new policies, guidelines, frameworks, and procedural manuals.\n* Ensure clear documentation of process ownership, responsibilities, controls, and performance measures.\n* Benchmark organizational procedures against leading practices and government standards.\n\nPerformance Monitoring & Reporting\n  \n  \n\n* Develop and monitor process performance indicators.\n* Prepare management reports on process efficiency, compliance, and improvement initiatives.\n* Analyze business performance data and identify improvement opportunities.\n* Present findings and recommendations to management.\n\nStakeholder Engagement\n  \n  \n\n* Work closely with business units to identify operational issues and process improvement opportunities.\n* Facilitate workshops and meetings related to process design and optimization.\n* Support change management and stakeholder adoption of new procedures.\n* Provide guidance and advisory services on systems and procedural matters.\n\nRisk Management & Compliance\n  \n  \n\n* Identify procedural risks and control weaknesses.\n* Recommend mitigation measures to strengthen internal controls.\n* Ensure complianc",
+   "search_term": "business systems analyst"
   },
   {
    "site": "linkedin",
@@ -656,23 +628,9 @@
    "location": "Dubai, Dubai, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
-   "job_type": "fulltime",
-   "job_level": "mid-senior level",
-   "job_url": "https://www.linkedin.com/jobs/view/4502526161",
-   "job_url_direct": null,
-   "description": "**Job Purpose**\nJoin the\n**Emirates Engine Maintenance Centre**\n, a cutting-edge maintenance facility, where we deliver exceptional Maintenance, Repair, and Overhaul (MRO) services for the engines of Emirates’ fleets. Our integrated team excels in Engine Technical Services (ETS), Propulsion Planning and Logistics, and more, all within our advanced Engine Shops and Test Cell. With a strong commitment to quality and safety, we streamline processes to strip, inspect, and rebuild engines seamlessly in one state-of-the-art location. Join us to be part of a team where precision and excellence drive every operation.\n  \n  \nAs a\n**Commercial Analyst at EEMC**\n, you will serve as a commercial focal point for EEMC, providing analytical and commercial support to effectively manage existing contracts and support the development of new revenue-generating opportunities. You will provide appropriate operational and financial information to enhance performance monitoring and support business decisions.\n  \n  \nYour primary areas of focus will include supporting the preparation and submission of price quotations and assisting with contract discussions and negotiations. You will develop and run complex cost models and support the contractual analysis of all EEMC revenue operations, including the analysis of internal costs against revenue. You will also support the development of commercial and revenue-generating opportunities that make the most of EEMC’s resources and capabilities. You will provide special support to the VP of EEMC on special commercial studies and projects.\n  \n  \n**In This Role, You Will**\n\n* Commercial analysis Carry out cost and revenue analyses of the various aspects of engine overhaul and maintenance. Compile focused reports for engineering management to advise them on cost and revenue performance, highlight any adverse trends and suggest corrective actions.\n* Procurement support Analyse existing contracts, assess commercial risks and exposure, and prepare a mitigation plan to achieve optimal results for EEMC. Support the negotiation of new contracts, including preparing price quotations and drafting comprehensive contracts that take into account operational and financial risks and legal compliance requirements.\n* Invoicing and dispute management Liaise with production managers and the Finance Department to ensure that outsourced activities are billed appropriately in accordance with the agreed contractual terms, optimising revenue generation for EEMC. Manage billing queries and disputes received from customers and ensure their timely resolution, with the aim of securing payment of billed amounts in accordance with contractual payment terms.\n* Revenue forecasting Prepare cost and revenue forecasts in collaboration with the Finance Department to monitor performance against budget targets on an ongoing basis.\n* Business development Support the preparation of business cases by providing the required commercial inputs for new capability development and capacity ramp-up, including new CAPEX planned by EEMC. Identify new business opportunities by researching industry trends and identifying new technologies or methods of doing business that could be applied to existing products or services.\n* KPIs and benchmarking Prepare KPI dashboards for production management to visualise and communicate commercial achievements and strengthen internal communication about the commercial aspects of the business to relevant managers. Carry out benchmarking st",
-   "search_term": "revenue analyst"
-  },
-  {
-   "site": "linkedin",
-   "title": "Senior Pricing Analyst",
-   "company": "Network International",
-   "location": "United Arab Emirates",
-   "date_posted": "2026-12-17",
-   "is_remote": false,
    "job_type": null,
    "job_level": null,
-   "job_url": "https://www.linkedin.com/jobs/view/4503743214",
+   "job_url": "https://www.linkedin.com/jobs/view/4502526161",
    "job_url_direct": null,
    "description": null,
    "search_term": "revenue analyst"
@@ -693,16 +651,16 @@
   },
   {
    "site": "indeed",
-   "title": "Payment & Risk Optimization Specialist",
-   "company": "Richemont",
+   "title": "EEMC Commercial Analyst",
+   "company": "The Emirates Group",
    "location": "Dubai, DU, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
-   "job_type": "fulltime",
+   "job_type": null,
    "job_level": null,
-   "job_url": "https://ae.indeed.com/viewjob?jk=063f8a750ff9e6f5",
-   "job_url_direct": "https://careers.richemont.com/en/jobs/jr136907/payment-risk-optimization-specialist/",
-   "description": "Richemont, one of the world leaders in the luxury sector, has various Houses specializing in jewelry, watches and high-end accessories. Each Maison proudly embodies a tradition of style, quality and craftsmanship and Richemont strives to preserve the heritage and identity specific to each of them. At the same time, we are committed to innovating and designing new products in line with the values of our Houses, through a process of permanent creativity.\n\nThis role plays an integral operational and analytical support function within Richemont's Finance organisation for the UAE & KSA markets. Moving beyond traditional fraud blocking, this position supports holistic B2C payment-funnel monitoring and risk optimisation.\n\n  \n\nWorking under the guidance of the Payment & Risk Optimisation Lead, the Junior Analyst will leverage data insights, track payment performance, manage operational fraud tools, and process chargebacks across all Richemont Maisons in UAE and KSA, helping to maximize legitimate revenue while minimising client friction.\n\n  \n\n**KEY RESPONSIBILITIES & DUTIES**\n\n**FRAUD PREVENTION & DETECTION**\n\n  \n\n* **Fraud Tool Administration (Forter & Revenue Protect):**\n  + Monitor daily alerts and rule triggers within fraud detection tools (e.g., Forter, Adyen Revenue Protect).\n  + Handle incoming communications from local Boutiques/Maisons, Client Relations Centres (CRC), banks, and external solution providers via email, phone, and ticketing systems.\n  + Resolve routine fraud queries within established Service Level Agreements (SLAs) and escalate complex or high-value cases to the Lead.\n\n* **Fraud Performance Monitoring:**\n  + Track day-to-day key fraud metrics across UAE & KSA markets (chargeback rates, prevented fraud, false positive trends, and decline patterns).\n  + Assist in compiling baseline reporting on fraud performance for review by the Lead.\n\n* **Chargeback & Dispute Handling:**\n  + Execute the end-to-end chargeback and dispute resolution workflow across local e-commerce and retail channels, ensuring all evidence is submitted within card scheme deadlines.\n  + Collaborate with local UAE & KSA Finance teams (RFO) to share monthly chargeback statements and ensure financial alignment.\n  + Help monitor dispute levels against Visa/Mastercard threshold limits to avoid warnings or penalties.\n\n  \n\n**PAYMENT OPTIMISATION & CUSTOMER EXPERIENCE** ***(40% of working time)***\n\n**Payment Optimisation & Customer Experience**\n\n  \n\n* **B2C Payment Funnel Tracking:**\n  + Generate regular reports on payment authorisation rates across UAE & KSA B2C channels (e-commerce & retail).\n  + Identify and flag disruptions, unusual decline spikes, or friction points during 3DS/SCA authentication to the Lead for further investigation **.**\n\n* **Payment Optimisation Support:**\n  + Extract and analyze issuing bank performance data across UAE & KSA to identify issuers generating elevated false declines.\n  + Consolidate findings to help the Lead work with payment service providers (e.g., Adyen) and card schemes in addressing issuer friction.\n  + Assist local E-Commerce Managers by providing basic operational performance data and standard process recommendations.\n\n**Reporting & Business Partnering**\n\n  \n\n* **Data Analysis & Dashboard Maintenance:**\n  + Assist in maintaining automated reporting dashboards for payment performance and anti-fraud KPIs in UAE & KSA.\n  + Perform basic data deep-dives (analyzing decline reason codes, transaction failure patterns, and frau",
+   "job_url": "https://ae.indeed.com/viewjob?jk=aa0ebbd9b76f0ea8",
+   "job_url_direct": "https://www.emiratesgroupcareers.com/search-and-apply/27802",
+   "description": "##### **Job Purpose**\n\nJoin the **Emirates Engine Maintenance Centre** , a cutting-edge maintenance facility, where we deliver exceptional Maintenance, Repair, and Overhaul (MRO) services for the engines of Emirates’ fleets. Our integrated team excels in Engine Technical Services (ETS), Propulsion Planning and Logistics, and more, all within our advanced Engine Shops and Test Cell. With a strong commitment to quality and safety, we streamline processes to strip, inspect, and rebuild engines seamlessly in one state-of-the-art location. Join us to be part of a team where precision and excellence drive every operation.\n\n  \n\nAs a **Commercial Analyst at EEMC** , you will serve as a commercial focal point for EEMC, providing analytical and commercial support to effectively manage existing contracts and support the development of new revenue-generating opportunities. You will provide appropriate operational and financial information to enhance performance monitoring and support business decisions.\n\nYour primary areas of focus will include supporting the preparation and submission of price quotations and assisting with contract discussions and negotiations. You will develop and run complex cost models and support the contractual analysis of all EEMC revenue operations, including the analysis of internal costs against revenue. You will also support the development of commercial and revenue-generating opportunities that make the most of EEMC’s resources and capabilities. You will provide special support to the VP of EEMC on special commercial studies and projects.\n\n**In this role, you will:**\n\n* **Commercial analysis**  \n  Carry out cost and revenue analyses of the various aspects of engine overhaul and maintenance. Compile focused reports for engineering management to advise them on cost and revenue performance, highlight any adverse trends and suggest corrective actions.\n* **Procurement support**  \n  Analyse existing contracts, assess commercial risks and exposure, and prepare a mitigation plan to achieve optimal results for EEMC. Support the negotiation of new contracts, including preparing price quotations and drafting comprehensive contracts that take into account operational and financial risks and legal compliance requirements.\n* **Invoicing and dispute management**  \n  Liaise with production managers and the Finance Department to ensure that outsourced activities are billed appropriately in accordance with the agreed contractual terms, optimising revenue generation for EEMC. Manage billing queries and disputes received from customers and ensure their timely resolution, with the aim of securing payment of billed amounts in accordance with contractual payment terms.\n* **Revenue forecasting**  \n  Prepare cost and revenue forecasts in collaboration with the Finance Department to monitor performance against budget targets on an ongoing basis.\n* **Business development**  \n  Support the preparation of business cases by providing the required commercial inputs for new capability development and capacity ramp-up, including new CAPEX planned by EEMC. Identify new business opportunities by researching industry trends and identifying new technologies or methods of doing business that could be applied to existing products or services.\n* **KPIs and benchmarking**  \n  Prepare KPI dashboards for production management to visualise and communicate commercial achievements and strengthen internal communication about the commercial aspects of the business to",
    "search_term": "business analyst"
   },
   {
@@ -721,6 +679,20 @@
   },
   {
    "site": "indeed",
+   "title": "Tribe Lead, API Banking and FIT",
+   "company": "Commercial Bank of Dubai",
+   "location": "Dubai, DU, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://ae.indeed.com/viewjob?jk=9892a41beaaacd04",
+   "job_url_direct": "https://www.comeet.com/jobs/cbd/14.007/tribe-lead-api-banking-and-fit/17.67F?token=4171473105C1CA1188AC4520B8C4541720B8&company-uid=14.007&company-name=CBD&embedded=true&version=N%2FA&referrer=https:%2F%2Fmechabugs.indeed.com%2F&coref=undefined&candidate-source-storage=true&pageUrl=https%253A%252F%252Fwww.cbd.ae%252Fhome%252Fcontact-us%252Fcareers%252Fapply&urlWithCompanyName=true",
+   "description": "Dubai, Dubai, AE Management Permanent ID: 101103\n\n  \n\n### **Description**\n\n**JOB PURPOSE:**\n\n  \n  \n\nWe are looking for a dynamic and experienced Product Owner to join our team at CBD. As a key player in digital channels, you will be responsible for driving the development and implementation of the FIT program (Open Finance, CBDC, etc..) mandated by CBUAE as well as an API Banking strategy that meet our customers' needs and business objectives.\n\nWe need a strategic thinker and senior digital banking professional who has a delivery entrepreneurial mindset for distilling business value and goals into roadmaps and refined product backlogs; someone who can lead squads to realize objectives and benefits.\n\n**KEY ACCOUNTABILITIES:**\n\nThe Product Owner will have accountability across the Agile Product Lifecycle and ultimate responsibility for delivery of products and services to Wholesale Banking customers.\n\n* Product Strategy and Roadmap: Define product vision, roadmap and growth opportunities. Develop and maintain a clear and actionable product strategy and roadmap that aligns with the overall wholesale business strategy and objectives of the bank. Own the product requirements and roadmap, prioritize and manage the product backlog, ensuring that it reflects user needs, business priorities, and aligns with the overall bank strategy.\n* Value creation: Assess value, develop cases, and prioritize stories, epics and themes to ensure the bank focuses on those with maximum value / ROI and optimum customer experience.\n* Requirement Gathering: Collaborate closely with stakeholders, including customers, internal teams (such as products, contract centre, IT engineering and technology, compliance, operations and governance), and external partners, to gather and prioritize requirements.\n* Backlog Management: Prioritize and maintain the product backlog, ensuring that it reflects the priorities and needs of various stakeholders and is groomed and refined regularly.\n* Feature Definition: Define clear and concise user stories and acceptance criteria based on business requirements and user feedback, ensuring that the development team understands the scope and goals of the product features.\n* Release Planning and Coordination: Plan and coordinate product releases, including defining release goals, coordinating with cross-functional teams, and ensuring timely delivery of features and enhancements.\n* Product Development Oversight: Act as the primary point of contact for the development team, providing guidance, clarification, and support throughout the development lifecycle to ensure successful delivery of product features.\n* Market and Competitive Analysis: Conduct market research and competitive analysis to identify opportunities for product innovation and differentiation, staying informed about industry trends and best practices.\n* User Experience and Quality Assurance: Collaborate with UX/UI designers and QA analysts to ensure that the product meets high standards of usability, accessibility, and quality.\n* Performance Monitoring and Optimization: Monitor product performance and KPIs, conduct data analysis to identify areas for improvement, and drive continuous optimization and iteration of products based on user feedback and data insights.\n* Stakeholder Management and Communication: Work closely with stakeholders, customers, and development teams to define and communicate detailed product requirements, user stories, and acceptance criteria. Lead and manage sq",
+   "search_term": "business analyst"
+  },
+  {
+   "site": "indeed",
    "title": "Analyst & Deputy MLRO",
    "company": "Marigold Capital Advisors Limited",
    "location": "Dubai International Financial Center, DU, United Arab Emirates",
@@ -735,6 +707,20 @@
   },
   {
    "site": "indeed",
+   "title": "Senior Backend Engineer",
+   "company": "Praktika",
+   "location": "Dubai, DU, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": true,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://ae.indeed.com/viewjob?jk=698358e3b5445d64",
+   "job_url_direct": "https://praktika.teamtailor.com/jobs/7884618-senior-backend-engineer",
+   "description": "Praktika is an AI-native education company on a mission to deliver efficient, engaging language learning to billions of people worldwide. We're bridging the gap between traditional learning apps and human tutors through a fully automated tutorship experience powered by generative AI avatars.\n\nSince launching our mobile apps in 2023, we've grown to over 2 million monthly active users, become one of the world's top-4 learning apps, and recently closed a $30M Series A to accelerate our roadmap. We're a fully distributed team of ~50 people across 4 continents and 15+ countries, working asynchronously to ship fast and operate at a high bar.\n\nWe are looking for an experienced **Senior Backend Engineer** with a strong background in Python, FastAPI, distributed services architecture. Candidates must have a proven track record of leading B2C / Consumer projects and innovation in AI/LLM space. In this role, you will be owning projects from 0 to 100, improving Learning, Audio, Visual and Core User Experience.\n\n**What You'll Do**\n\n* Design, develop, integrate, validate and operate new projects, features, bug fixes and other improvements.\n* Architect and implement backend solutions with Python (FastAPI, asyncio), Databases (PostgreSQL, MongoDB), Cache layers (Redis, Valkey), Message Brokers (Kafka, Redis Queues, Amazon SQS) and transport protocols (Rest APIs, Websockets, SSE, WebRTC with LiveKit).\n* Work with teams directly: Mobile (Swift, Flutter), Web (React, Javascript), Data Analyst, Product, Designers on integrating new solutions.\n* Develop well-architected, clean, maintainable, and testable code following clean architecture principles and ADRs agreed within the company.\n* Write unit, integration, e2e tests to comprehensively own the quality of solutions you build, ensure reliability and support continuous integration and deployment.\n* Utilize Terraform for Infrastructure-as-Code management, Docker for containerization and AWS ECS or EKS for deployments.\n* Work with AWS infrastructure and apply DevOps best practices to improve scalability and reliability.\n* Continuously improve processes and automate incoming requests from other teams by contributing to internal systems, automation scripts, shared skills, MCP, context and script libraries.\n* Work closely with AI experts to build data-driven approaches to language learning.\n\n**How we work**\n\n* High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n* Get things done: We commit and deliver whatever it takes in 1-week cycles. No handovers, no “it’s not my job”\n* AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n* Excellence everywhere: Everything we do should match the highest technical and product quality.\n\n**What We're Looking For**\n\n* Proven track record of leading B2C / Consumer-facing projects and measured impact on customers and business.\n* 8+ years of backend development experience with strong Python expertise.\n* Proven experience with ASGI frameworks such as FastAPI, Starlette, or similar technologies.\n* Experience with SQLAlchemy or other ORM technologies.\n* Strong knowledge of designing, maintaining, and optimizing both PostgreSQL and MongoDB.\n* Experience with microservices and event-driven architectures, including system design and architecture skills.\n* Solid understanding of clean architecture principles and writing highly testable code.\n* Familiarity with Docker ",
+   "search_term": "business analyst"
+  },
+  {
+   "site": "indeed",
    "title": "GCMS Analyst",
    "company": "confidentiial",
    "location": "Dubai, DU, United Arab Emirates",
@@ -745,20 +731,6 @@
    "job_url": "https://ae.indeed.com/viewjob?jk=ac6bd4741286f43e",
    "job_url_direct": null,
    "description": "**GC-MS Analyst – Immediate Hiring | Dubai, UAE**\n\n**Sterling Perfumes**, one of the leading perfume and cosmetics manufacturing companies in Dubai, is seeking a talented and motivated **GC-MS Analyst** to join our team immediately.\n\nJob Responsibilities\n\n* Perform qualitative and quantitative analysis of perfume oils, specialty ingredients, and aromatic chemicals using GC-MS techniques.\n* Interpret GC-MS data and provide accurate analytical reports.\n* Support the Fragrance Quality Control team by analyzing problem batches, investigating raw material quality issues, and troubleshooting production concerns.\n* Assist in the development and validation of new analytical methods and protocols.\n* Contribute to the development of qualitative and quantitative analytical procedures for fragrance and flavor materials.\n\nEducation\n\n* Bachelor's or Master's degree in **Chemistry**, **Food Science**, **Pharmacy**, or a related scientific field.\n\nRequirements\n\n* Minimum **2-3 years of experience** in GC and GC-MS analysis within the fragrance, flavor, or related industry.\n* Strong knowledge of GC-MS operation, troubleshooting, and data interpretation.\n* Experience in olfactive and organoleptic evaluation of fragrance and flavor raw materials.\n* Good understanding of fragrance and flavor ingredients and their analytical characteristics.\n* Excellent verbal and written communication skills.\n* Ability to work independently and as part of a team in a fast-paced environment.\n\n**Interested candidates are encouraged to apply immediately.**\n\nPay: AED4,000.00 - AED8,000.00 per month\n\nWork Location: In person",
-   "search_term": "data analyst"
-  },
-  {
-   "site": "indeed",
-   "title": "Tribe Lead, API Banking and FIT",
-   "company": "Commercial Bank of Dubai",
-   "location": "Dubai, DU, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://ae.indeed.com/viewjob?jk=9892a41beaaacd04",
-   "job_url_direct": "https://www.comeet.com/jobs/cbd/14.007/tribe-lead-api-banking-and-fit/17.67F?token=4171473105C1CA1188AC4520B8C4541720B8&company-uid=14.007&company-name=CBD&embedded=true&version=N%2FA&referrer=https:%2F%2Fmechabugs.indeed.com%2F&coref=undefined&candidate-source-storage=true&pageUrl=https%253A%252F%252Fwww.cbd.ae%252Fhome%252Fcontact-us%252Fcareers%252Fapply&urlWithCompanyName=true",
-   "description": "Dubai, Dubai, AE Management Permanent ID: 101103\n\n  \n\n### **Description**\n\n**JOB PURPOSE:**\n\n  \n  \n\nWe are looking for a dynamic and experienced Product Owner to join our team at CBD. As a key player in digital channels, you will be responsible for driving the development and implementation of the FIT program (Open Finance, CBDC, etc..) mandated by CBUAE as well as an API Banking strategy that meet our customers' needs and business objectives.\n\nWe need a strategic thinker and senior digital banking professional who has a delivery entrepreneurial mindset for distilling business value and goals into roadmaps and refined product backlogs; someone who can lead squads to realize objectives and benefits.\n\n**KEY ACCOUNTABILITIES:**\n\nThe Product Owner will have accountability across the Agile Product Lifecycle and ultimate responsibility for delivery of products and services to Wholesale Banking customers.\n\n* Product Strategy and Roadmap: Define product vision, roadmap and growth opportunities. Develop and maintain a clear and actionable product strategy and roadmap that aligns with the overall wholesale business strategy and objectives of the bank. Own the product requirements and roadmap, prioritize and manage the product backlog, ensuring that it reflects user needs, business priorities, and aligns with the overall bank strategy.\n* Value creation: Assess value, develop cases, and prioritize stories, epics and themes to ensure the bank focuses on those with maximum value / ROI and optimum customer experience.\n* Requirement Gathering: Collaborate closely with stakeholders, including customers, internal teams (such as products, contract centre, IT engineering and technology, compliance, operations and governance), and external partners, to gather and prioritize requirements.\n* Backlog Management: Prioritize and maintain the product backlog, ensuring that it reflects the priorities and needs of various stakeholders and is groomed and refined regularly.\n* Feature Definition: Define clear and concise user stories and acceptance criteria based on business requirements and user feedback, ensuring that the development team understands the scope and goals of the product features.\n* Release Planning and Coordination: Plan and coordinate product releases, including defining release goals, coordinating with cross-functional teams, and ensuring timely delivery of features and enhancements.\n* Product Development Oversight: Act as the primary point of contact for the development team, providing guidance, clarification, and support throughout the development lifecycle to ensure successful delivery of product features.\n* Market and Competitive Analysis: Conduct market research and competitive analysis to identify opportunities for product innovation and differentiation, staying informed about industry trends and best practices.\n* User Experience and Quality Assurance: Collaborate with UX/UI designers and QA analysts to ensure that the product meets high standards of usability, accessibility, and quality.\n* Performance Monitoring and Optimization: Monitor product performance and KPIs, conduct data analysis to identify areas for improvement, and drive continuous optimization and iteration of products based on user feedback and data insights.\n* Stakeholder Management and Communication: Work closely with stakeholders, customers, and development teams to define and communicate detailed product requirements, user stories, and acceptance criteria. Lead and manage sq",
    "search_term": "data analyst"
   },
   {
@@ -791,48 +763,6 @@
   },
   {
    "site": "indeed",
-   "title": "Regional Data Science Manager",
-   "company": "WEIR",
-   "location": "DU, United Arab Emirates",
-   "date_posted": "2026-12-17",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "job_level": null,
-   "job_url": "https://ae.indeed.com/viewjob?jk=d6306444279b6bca",
-   "job_url_direct": "https://weir.wd3.myworkdayjobs.com/en-US/Weir_External_Careers/job/Johannesburg/Regional-Data-Science-Manager_R0040384-1",
-   "description": "**Regional Data Science Manager**\n\n**Location:** EMEA  \n**Work Arrangement:** Hybrid\n\n**What we do at Weir**  \nWe are a global leader in mining technology for a sustainable future. We help our customers extract the resources the world needs more efficiently and more sustainably. Our planet’s future depends on the transition to renewable energy, and that transition can only happen with the metals and minerals our customers deliver. So, we work side by side with mines across the globe to move less rock, use less energy, use water wisely, and create less waste. Together, we drive the shift to smart, efficient, and more sustainable mining.\n\n**Make your impact**  \nYou’ll play a key role in solving real-world challenges. You’ll apply your skills to deliver results that matter whether that’s through engineering, planning or customer support. You’ll work with purpose, learn every day and help shape a more sustainable future.\n\n**What you’ll do**  \n\n* **Regional Analytics Leadership:** Lead the regional analytics strategy to ensure effective use of analytics tools and establish consistent reporting standards and data-quality controls across all EMEA Integrated Supply Chain businesses and sites.\n* **Business Partnership:** Collaborate closely with business users daily to solve supply chain challenges by applying advanced analytics and automation, improving forecasting, planning, and decision-making processes.\n* **KPI and Reporting Management:** Maintain harmonised KPI definitions and reporting standards to support consistent, trusted performance reporting across the region. Success will be measured by improved data-driven decision-making and enhanced forecasting accuracy.\n* **Capability Building:** Build regional analytics capability through training, coaching, documentation, templates, and knowledge sharing to increase adoption and proficiency in analytics tools like Power BI.\n* **Platform Oversight:** Oversee regional analytics platforms, governance, and user support, including developing proofs of concept and supporting tools such as Microsoft Fabric, Power BI, Analysis for Office, and Celonis.\n* **Travel Requirements:** Occasional travel across EMEA to engage with multiple businesses and sites, supporting analytics adoption and stakeholder collaboration.\n* **Safety First:** Demonstrate 100% commitment to our zero harm behaviors in support of our drive towards developing a world-class safety culture.\n\n**What you’ll bring**\n\n**Must-haves:**  \n\n* Relevant degree in Engineering, Computer Science, or Information Systems.\n* 5–8 years’ experience in manufacturing and supply chain analytics with strong analytical and stakeholder management skills.\n* Proficiency in Power BI or similar platforms, with intermediate SQL skills.\n* Proven experience in data modelling, KPI development, dashboard design, and data quality management.\n\n**Nice-to-haves:**  \n\n* Experience with SAP and Agile methodologies.\n* Strong understanding of overall supply chain and business processes.\n* Experience with additional analytics platforms and tools.\n* Cross-functional project and people-management experience.\n\n**Why join Weir?**  \nWe live our values we think safety first, do the right thing, respect each other, aim high, and delight our customers. We encourage our people to lead by example and celebrate our successes.  \nWe’re passionate about our purpose to help deliver the natural resources that are essential to create a better future for the world. We do this by combining our ",
-   "search_term": "power bi"
-  },
-  {
-   "site": "indeed",
-   "title": "Regional Logistics Control & Performance Lead",
-   "company": "BRF",
-   "location": "Dubai, DU, United Arab Emirates",
-   "date_posted": "2026-12-17",
-   "is_remote": false,
-   "job_type": null,
-   "job_level": null,
-   "job_url": "https://ae.indeed.com/viewjob?jk=07557bd80fcd9752",
-   "job_url_direct": "https://talents.brf.com/job/Dubai-Regional-Logistics-Control-&-Performance-Lead-Duba-Dubai/1339132662/",
-   "description": "**How about building your career at one of the world’s largest food companies?**\n  \nCome work at **MBRF**, a company present in the lives of thousands of families around the world. From the simplest moments to the most special ones, we nourish life through quality, innovation, and the people who make everything happen.\n\n**What will you be doing at MBRF?**\n-----------------------------------\n\n* Lead regional logistics performance management, ensuring effective budget control, cost optimization, and operational efficiency across MENA markets.\n* Coordinate the annual logistics budgeting process across warehousing, freight, and distribution operations, ensuring alignment with business objectives.\n* Manage monthly financial forecasting, budget tracking, and variance analysis, identifying cost deviations and implementing corrective actions.\n* Oversee month-end closing activities, including expense recognition, invoice booking, provisions, accruals, and intercompany charges in collaboration with Finance.\n* Establish and maintain standardized logistics KPIs, monitoring operational performance, service levels, inventory, and cost efficiency across regional operations.\n* Lead weekly and monthly performance reviews, preparing dashboards, reports, and insights to support management decision-making.\n* Conduct internal and external benchmarking to identify performance gaps, cost-saving opportunities, and operational improvements.\n* Monitor logistics losses, including inventory write-offs, damages, and claims, coordinating root cause analysis and preventive actions.\n* Manage claims tracking, recovery monitoring, and insurance follow-up activities to minimize financial exposure.\n* Drive continuous improvement and cost optimization initiatives across logistics operations, ensuring effective execution and measurable results.\n* Collaborate with Commercial, Supply Planning, Industrial, Finance, IT, and Logistics teams to support regional business objectives.\n* Provide guidance, coaching, and development support to team members, promoting accountability and continuous improvement.\n\n**What kind of profile are we looking for?**\n--------------------------------------------\n\n* Bachelor's degree in Engineering, Supply Chain Management, Business Administration, Finance, Data Analytics, Management Information Systems, or a related field.\n* MBA or equivalent postgraduate qualification is considered an advantage.\n* 4-7 years of experience in Supply Chain, Logistics, Operations, or related business functions.\n* Experience within FMCG, manufacturing, or large-scale industrial operations is preferred.\n* Strong understanding of logistics cost structures, budgeting, financial forecasting, and operational performance management.\n* Experience managing logistics KPIs, performance dashboards, and continuous improvement initiatives.\n* Advanced proficiency in Microsoft Excel, PowerPoint, and Power BI.\n* Strong knowledge of SAP and digital data platforms.\n* Familiarity with AI-powered productivity tools, such as Microsoft Copilot, is an advantage.\n* Fluent in English; Arabic or Portuguese is considered an advantage.\n* Willingness to travel regionally based on business requirements.\n\n**What competencies are key to this role?**\n-------------------------------------------\n\n* Strong analytical and problem-solving capabilities.\n* Excellent financial and operational business acumen.\n* Strong leadership, coaching, and team development skills.\n* Effective communication and stakeholder ",
-   "search_term": "power bi"
-  },
-  {
-   "site": "indeed",
-   "title": "Full Stack Developer",
-   "company": "Centennial Finance",
-   "location": "Dubai, DU, United Arab Emirates",
-   "date_posted": "2026-12-18",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "job_level": null,
-   "job_url": "https://ae.indeed.com/viewjob?jk=ca2c255dc081f749",
-   "job_url_direct": null,
-   "description": "Job Description\n\nCentennial Finance is looking for a skilled Full-Stack Developer to manage, maintain, and develop our existing CRM platform, including web applications, mobile applications, cloud servers, databases, and AI-powered automation.\n\nThe selected candidate will take responsibility for the complete technical development and maintenance of the company's software ecosystem, including adding new features, improving existing functionalities, managing infrastructure, and implementing AI automation.\n\n**This is an existing application that requires continuous development, enhancement, and technical management.**\n\nKey Responsibilities\n\n**1. Web Application Development**\n\n* Maintain and develop the existing CRM/MIS application.\n* Develop frontend interfaces using React.js.\n* Develop backend services and APIs using Python.\n* Build new modules, dashboards, workflows, and reporting features.\n* Troubleshoot bugs and improve application performance.\n\n**2. Mobile Application Development**\n\n* Develop and maintain iOS and Android applications.\n* Integrate mobile applications with the existing CRM and backend APIs.\n* Manage mobile app updates, testing, and deployment.\n* Ensure smooth data synchronisation between web and mobile platforms.\n\n**3. Database Management**\n\n* Manage and maintain MongoDB databases.\n* Handle database design, optimisation, backups, and recovery.\n* Manage customer records, application details, notes, and documents.\n* Handle bulk Excel data imports and document migration.\n\n**4. AI & Automation Development**\n\n* Develop and integrate AI-powered features into the CRM.\n* Build automated workflows and intelligent notification systems.\n* Implement AI document reading and data extraction.\n* Develop AI-powered bank statement and financial document analysis.\n* Automate reporting, data processing, and customer follow-ups.\n* Integrate AI APIs and large language models (LLMs).\n\n**5. Server & Cloud Management**\n\n* Manage Ubuntu/Linux cloud servers.\n* Handle AWS or Oracle Cloud infrastructure.\n* Manage application deployment and server migration.\n* Configure server security, storage, backups, and monitoring.\n* Troubleshoot server and application performance issues.\n\n**6. API & Third-Party Integrations**\n\n* Develop and maintain REST APIs.\n* Integrate WhatsApp Business API, Meta, 3CX, email, and other services.\n* Manage third-party integrations and automated communication workflows.\n\n**7. Source Code & System Ownership**\n\n* Maintain complete application source code.\n* Manage Git/GitHub repositories and version control.\n* Maintain technical documentation.\n* Ensure all source code, databases, server configurations, and backups remain accessible to the company.\n\nRequired Technical Skills\n\n* React.js and JavaScript.\n* Python backend development.\n* MongoDB database management.\n* iOS and Android mobile application development.\n* Ubuntu/Linux server management.\n* AWS or Oracle Cloud infrastructure.\n* REST API development and integration.\n* Git and GitHub.\n* AI integration, LLMs, and workflow automation.\n\nPreferred Qualifications\n\n* 2–4 years of practical development experience or equivalent proven skills.\n* Experience with CRM, MIS, ERP, or financial software.\n* Experience with AI-powered applications and document processing.\n* Knowledge of mobile application frameworks such as React Native or Flutter.\n* Experience with cloud server migration, security, and backups.\n* Ability to independently manage and enhance an existing software platform.\n\nWha",
-   "search_term": "MIS"
-  },
-  {
-   "site": "indeed",
    "title": "AI & Odoo ERP Implementation Manager",
    "company": "KnackHR",
    "location": "Dubai, DU, United Arab Emirates",
@@ -861,16 +791,30 @@
   },
   {
    "site": "indeed",
-   "title": "Production Project Manager",
-   "company": "Deiz Auto general Repairing",
+   "title": "Sales Executive (Any Arab National)",
+   "company": "RoFo",
    "location": "Dubai, DU, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
-   "job_type": "fulltime",
+   "job_type": null,
    "job_level": null,
-   "job_url": "https://ae.indeed.com/viewjob?jk=d813f82a8fcd5697",
+   "job_url": "https://ae.indeed.com/viewjob?jk=da7b1b4af692225f",
    "job_url_direct": null,
-   "description": "We are looking for an experienced Production Project Manager to manage multiple projects related to automotive component development, manufacturing and custom vehicle projects.  \nThe role reports directly to the CEO.\n\n**Key Responsibilities**  \nManage multiple production projects, timelines and budgets.  \nImplement and optimize project management processes in Odoo 19.  \nCoordinate engineering, design, production, procurement and external contractors.  \nMonitor production capacity, resource allocation and project progress.  \nIdentify risks and prevent production delays.  \nDevelop SOPs, automate reporting and maintain accurate management dashboards.\n\n**Mandatory Requirements**  \nMinimum 3 years of experience in manufacturing.  \nMinimum 3 years of experience in production project management or a similar role.  \nAdvanced practical knowledge of Odoo ERP, preferably Odoo 19.  \nExperience implementing and optimizing ERP systems in manufacturing.  \nStrong understanding of production planning, resource management and supply chains.  \nProven ability to manage multiple complex projects simultaneously.  \nStrong analytical, organizational and leadership skills.  \nFluent English.\n\n**Preferred Qualifications**  \nExperience in automotive manufacturing.  \nExperience in custom or small-batch production.  \nEngineering or technical degree.  \nKnowledge of Lean Manufacturing and Six Sigma.  \nPMP or PRINCE2 certification.\n\nPay: From AED8,000.00 per month\n\nWork Location: In person",
+   "description": "**Key Roles and Responsibilities (Job Description)**\n\n* Identify and develop new business opportunities through prospecting, networking, and client referrals.\n* Build and maintain strong relationships with existing and potential customers.\n* Conduct client meetings and product demonstrations.\n* Prepare and submit quotations, proposals, and tender documents.\n* Negotiate commercial terms and close sales in line with company objectives.\n* Coordinate with internal departments to ensure timely project execution and customer satisfaction.\n* Achieve monthly and annual assigned targets and key performance indicators (KPIs).\n* Monitor market trends, competitor activities, and customer requirements.\n* Maintain accurate sales records, forecasts\n* Represent the company at exhibitions, conferences, and industry events when required.\n\n**Budget / Salary Range**\n\n* AED 4,000 - AED 6,000 per month (depending on experience and qualifications).\n* incentive/commission and other benefits as per company policy.\n\n**Required Years of Experience**\n\n* 0–5 years of sales experience, preferably in the automotive, fabrication, engineering, or technology sectors.\n* UAE market experience is preferred.\n\n**Preferred Nationality (if applicable)**\n\n* Open to all Arab nationalities.\n* Candidates currently residing in the UAE.\n\n**Required Technical Skills and Expertise**\n\n* Strong B2B/B2G sales skills.\n* Experience preparing commercial proposals and quotations.\n* Excellent negotiation and communication skills.\n* Proficiency in Microsoft Office (Excel, Word, PowerPoint).\n* Ability to understand technical products and solutions and present them effectively to customers.\n* Knowledge of UAE procurement and tendering processes is an advantage.\n* Valid UAE driving license is preferred.\n\n**Any Other Specific Requirements**\n\n* Strong interpersonal and presentation skills.\n* Self-motivated, target-driven, and able to work independently.\n* Excellent command of English (spoken and written); Arabic is an advantage.\n* Willingness to travel within the UAE and GCC as required.\n* High level of professionalism, integrity, and customer service orientation.\n* Excellent email etiquette.\n* Knowledge about Odoo will be an advantage\n* Experience in automotive vehicle upfitting, metal fabrication, defense, security, emergency vehicles, or industrial engineering solutions highly preferred.\n* Experience dealing with government and semi-government entities is highly preferred.\n* Reports to: Sales Manager.\n* Works closely with Design, Production, Procurement and Finance teams along with other departements as required\n\nPay: AED4,000.00 - AED6,000.00 per month\n\nWork Location: In person",
+   "search_term": "odoo"
+  },
+  {
+   "site": "indeed",
+   "title": "Sales Executive / Business Development Representative",
+   "company": "Ｖerge",
+   "location": "Dubai, DU, United Arab Emirates",
+   "date_posted": "2026-12-18",
+   "is_remote": false,
+   "job_type": null,
+   "job_level": null,
+   "job_url": "https://ae.indeed.com/viewjob?jk=56518e0663610835",
+   "job_url_direct": null,
+   "description": "**Job Title:** Sales Executive / Business Development Representative  \n**Company:** VERGE LLC  \n**Location:** Jumeirah 1, Dubai, UAE (with field visits across Dubai / UAE as needed)  \n**Working Hours:** Monday – Firday, 9:00 AM – 5:00 PM ( Saturday and Sunday Off)  \n**Salary:** AED 1,500 / month + Uncapped Commission\n\nAbout VERGE LLCVERGE LLC is a Dubai-based business solutions firm helping startups, SMEs, and enterprises grow in the UAE. We provide five core services under one roof:\n\n* Digital Marketing (Social Media, Email, Ads, Content Automation)\n* Accounting & Bookkeeping (QuickBooks, Zoho Books, Odoo, Oracle, P&L)\n* VAT & Corporate Registration / Filing\n* E-Commerce Platform Management (Amazon, Noon, Talabat, Smiles, Shopify, Etsy)\n* UAE Business Solutions (System Automation, POS, Custom Software)\n\n**Key Responsibilities**\n\n* Identify and reach out to prospective business owners, startups, and SMEs across the UAE (via cold calls, WhatsApp, email, and field visits).\n* Understand client needs and pitch relevant VERGE LLC services, from VAT/accounting to e-commerce and digital marketing.\n* Book and conduct consultations/meetings with decision-makers to close new service contracts.\n* Follow up on leads promptly and maintain an accurate pipeline of prospects and deals.\n* Meet and exceed monthly sales targets while building long-term client relationships.\n\n**Requirements**\n\n* Proven experience in B2B sales, business development, or corporate services in the UAE (experience selling accounting, marketing, VAT, or e-commerce services is a strong plus).\n* Excellent communication, negotiation, and presentation skills in English (Arabic, Hindi, or Urdu is an advantage).\n* Self-motivated, target-driven, and comfortable with outbound prospecting.\n* Valid UAE driving license / own car is a plus (if doing field sales).\n* Available to join immediately or on short notice.\n\n**Compensation & Benefits**\n\n* **Base Salary:** AED 1,500 per month\n* **Commission:** Attractive, performance-based commission on every closed deal\n* Opportunity to sell high-demand, recurring B2B services with strong growth potential\n\nHow to ApplySend your updated CV via WhatsApp or Email:\n\n* **Email:** info@vergellcuae.com\n* **WhatsApp:** +971 56 105 7652\n\nPay: From AED1,600.00 per month\n\nWork Location: In person",
    "search_term": "odoo"
   },
   {
@@ -889,16 +833,16 @@
   },
   {
    "site": "indeed",
-   "title": "Sales Executive (Any Arab National)",
-   "company": "RoFo",
+   "title": "Production Project Manager",
+   "company": "Deiz Auto general Repairing",
    "location": "Dubai, DU, United Arab Emirates",
    "date_posted": "2026-12-18",
    "is_remote": false,
-   "job_type": null,
+   "job_type": "fulltime",
    "job_level": null,
-   "job_url": "https://ae.indeed.com/viewjob?jk=da7b1b4af692225f",
+   "job_url": "https://ae.indeed.com/viewjob?jk=d813f82a8fcd5697",
    "job_url_direct": null,
-   "description": "**Key Roles and Responsibilities (Job Description)**\n\n* Identify and develop new business opportunities through prospecting, networking, and client referrals.\n* Build and maintain strong relationships with existing and potential customers.\n* Conduct client meetings and product demonstrations.\n* Prepare and submit quotations, proposals, and tender documents.\n* Negotiate commercial terms and close sales in line with company objectives.\n* Coordinate with internal departments to ensure timely project execution and customer satisfaction.\n* Achieve monthly and annual assigned targets and key performance indicators (KPIs).\n* Monitor market trends, competitor activities, and customer requirements.\n* Maintain accurate sales records, forecasts\n* Represent the company at exhibitions, conferences, and industry events when required.\n\n**Budget / Salary Range**\n\n* AED 4,000 - AED 6,000 per month (depending on experience and qualifications).\n* incentive/commission and other benefits as per company policy.\n\n**Required Years of Experience**\n\n* 0–5 years of sales experience, preferably in the automotive, fabrication, engineering, or technology sectors.\n* UAE market experience is preferred.\n\n**Preferred Nationality (if applicable)**\n\n* Open to all Arab nationalities.\n* Candidates currently residing in the UAE.\n\n**Required Technical Skills and Expertise**\n\n* Strong B2B/B2G sales skills.\n* Experience preparing commercial proposals and quotations.\n* Excellent negotiation and communication skills.\n* Proficiency in Microsoft Office (Excel, Word, PowerPoint).\n* Ability to understand technical products and solutions and present them effectively to customers.\n* Knowledge of UAE procurement and tendering processes is an advantage.\n* Valid UAE driving license is preferred.\n\n**Any Other Specific Requirements**\n\n* Strong interpersonal and presentation skills.\n* Self-motivated, target-driven, and able to work independently.\n* Excellent command of English (spoken and written); Arabic is an advantage.\n* Willingness to travel within the UAE and GCC as required.\n* High level of professionalism, integrity, and customer service orientation.\n* Excellent email etiquette.\n* Knowledge about Odoo will be an advantage\n* Experience in automotive vehicle upfitting, metal fabrication, defense, security, emergency vehicles, or industrial engineering solutions highly preferred.\n* Experience dealing with government and semi-government entities is highly preferred.\n* Reports to: Sales Manager.\n* Works closely with Design, Production, Procurement and Finance teams along with other departements as required\n\nPay: AED4,000.00 - AED6,000.00 per month\n\nWork Location: In person",
+   "description": "We are looking for an experienced Production Project Manager to manage multiple projects related to automotive component development, manufacturing and custom vehicle projects.  \nThe role reports directly to the CEO.\n\n**Key Responsibilities**  \nManage multiple production projects, timelines and budgets.  \nImplement and optimize project management processes in Odoo 19.  \nCoordinate engineering, design, production, procurement and external contractors.  \nMonitor production capacity, resource allocation and project progress.  \nIdentify risks and prevent production delays.  \nDevelop SOPs, automate reporting and maintain accurate management dashboards.\n\n**Mandatory Requirements**  \nMinimum 3 years of experience in manufacturing.  \nMinimum 3 years of experience in production project management or a similar role.  \nAdvanced practical knowledge of Odoo ERP, preferably Odoo 19.  \nExperience implementing and optimizing ERP systems in manufacturing.  \nStrong understanding of production planning, resource management and supply chains.  \nProven ability to manage multiple complex projects simultaneously.  \nStrong analytical, organizational and leadership skills.  \nFluent English.\n\n**Preferred Qualifications**  \nExperience in automotive manufacturing.  \nExperience in custom or small-batch production.  \nEngineering or technical degree.  \nKnowledge of Lean Manufacturing and Six Sigma.  \nPMP or PRINCE2 certification.\n\nPay: From AED8,000.00 per month\n\nWork Location: In person",
    "search_term": "odoo"
   },
   {
