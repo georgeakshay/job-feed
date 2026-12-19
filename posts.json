@@ -1,6 +1,6 @@
 {
  "found_before_age_filter": 0,
- "generated_at_utc": "2026-12-19T05:49:41+00:00",
+ "generated_at_utc": "2026-12-19T12:52:05+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
  "total": 0,
@@ -30,8 +30,7 @@
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -62,8 +61,7 @@
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
@@ -186,7 +184,8 @@
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
@@ -231,7 +230,8 @@
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
