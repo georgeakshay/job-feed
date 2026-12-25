@@ -1,6 +1,6 @@
 {
  "found_before_age_filter": 0,
- "generated_at_utc": "2026-12-25T07:06:30+00:00",
+ "generated_at_utc": "2026-12-25T16:03:29+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
  "total": 0,
@@ -14,8 +14,7 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "results": 19,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -45,7 +44,8 @@
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 18,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -75,7 +75,8 @@
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
@@ -90,7 +91,8 @@
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -151,7 +153,8 @@
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -182,8 +185,7 @@
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
@@ -198,8 +200,7 @@
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -214,7 +215,8 @@
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
@@ -244,8 +246,7 @@
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
