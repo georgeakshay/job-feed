@@ -1,10 +1,10 @@
 {
- "found_before_age_filter": 0,
- "generated_at_utc": "2026-12-25T16:03:29+00:00",
+ "found_before_age_filter": 27,
+ "generated_at_utc": "2026-12-25T21:43:45+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
- "total": 0,
- "with_email": 0,
+ "total": 3,
+ "with_email": 2,
  "search_log": [
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -14,12 +14,14 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 5
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 5
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -29,7 +31,8 @@
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -44,8 +47,8 @@
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "bing",
-   "results": 18,
-   "posts": 0
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -60,7 +63,8 @@
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
@@ -75,13 +79,13 @@
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 7
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -91,8 +95,8 @@
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -107,12 +111,14 @@
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 6
   },
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 6
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
@@ -122,13 +128,14 @@
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
@@ -138,7 +145,8 @@
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
@@ -153,8 +161,8 @@
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -169,8 +177,7 @@
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
@@ -190,7 +197,8 @@
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -200,7 +208,8 @@
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -215,8 +224,7 @@
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "bing",
-   "results": 20,
-   "posts": 0
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
@@ -236,7 +244,8 @@
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -246,12 +255,14 @@
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
@@ -261,7 +272,8 @@
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
@@ -291,12 +303,14 @@
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -306,13 +320,56 @@
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   }
  ],
- "posts": []
+ "posts": [
+  {
+   "linkedinUrl": "https://www.linkedin.com/posts/taomar_urgent-hiring-junior-business-analyst-share-7540711722500681728-54L2",
+   "search_title": "URGENT HIRING | JUNIOR BUSINESS ANALYST - LinkedIn",
+   "snippet": "Requirements: • Bachelor’s degree in Business Administration, Economics, Finance, IT or a related discipline. • Strong analytical and problem-solving abilities.",
+   "query": "linkedin.com/posts hiring business analyst dubai",
+   "engine": "bing",
+   "page_status": 200,
+   "postedAt": "2026-12-21T16:30:01.166Z",
+   "author": "Tamer Omar, MBA, PMP",
+   "content": "ð¦ðª URGENT HIRING | JUNIOR BUSINESS ANALYST | FRESH GRADUATES\n\nð Location: Dubai, United Arab Emirates\nð° Indicative Salary: AED 6,000â9,000 per month\nð Experience: 0â1 year\nð Open to all nationalities\n\nA leading UAE organisation is seeking a talented Junior Business Analyst to support business transformation, operational improvement and strategic decision-making.\n\nKey Responsibilities:\nâ¢ Analyse business data and operational performance.\nâ¢ Prepare reports and management dashboards.\nâ¢ Identify business process improvement opportunities.\nâ¢ Support strategic planning and transformation projects.\nâ¢ Conduct market and business research.\nâ¢ Coordinate with internal stakeholders.\n\nRequirements:\nâ¢ Bachelorâs degree in Business Administration, Economics, Finance, IT or a related discipline.\nâ¢ Strong analytical and problem-solving abilities.\nâ¢ Excellent communication and presentation skills.\nâ¢ Knowledge of Excel, Power BI or SQL is advantageous.\nâ¢ No prior UAE experience required.\n\nFresh graduates with strong analytical capabilities and an interest in business strategy are encouraged to apply.\n\nð© Interested candidates can share their CV at notifications@kultalent.com or via direct message.\n\nPlease note: Only shortlisted candidates will be contacted for the next stage of the recruitment process.",
+   "emails": [
+    "notifications@kultalent.com"
+   ]
+  },
+  {
+   "linkedinUrl": "https://www.linkedin.com/posts/jamal-ahmad-khan-ab1b1b207_hiring-urgenthiring-businessanalyst-share-7540256388187406336-0hS8",
+   "search_title": "Junior Business Analyst Job Dubai UAE Fresh Graduates - LinkedIn",
+   "snippet": "🇦🇪 URGENT HIRING | JUNIOR BUSINESS ANALYST | FRESH GRADUATES 📍 Location: Dubai, United Arab Emirates 💰 Indicative Salary: AED 6,000–9,000 per month 🎓 Experience: 0–1 year 🌍 ...",
+   "query": "linkedin.com/posts hiring business analyst dubai",
+   "engine": "bing",
+   "page_status": 200,
+   "postedAt": "2026-12-20T03:26:54.469Z",
+   "author": "Jamal Ahmad Khan",
+   "content": "🇦🇪 URGENT HIRING | JUNIOR BUSINESS ANALYST | FRESH GRADUATES\n\n📍 Location: Dubai, United Arab Emirates\n💰 Indicative Salary: AED 6,000–9,000 per month\n🎓 Experience: 0–1 year\n🌍 Open to all nationalities\n\nA leading UAE organisation is seeking a talented Junior Business Analyst to support business transformation, operational improvement and strategic decision-making.\n\nKey Responsibilities:\n• Analyse business data and operational performance.\n• Prepare reports and management dashboards.\n• Identify business process improvement opportunities.\n• Support strategic planning and transformation projects.\n• Conduct market and business research.\n• Coordinate with internal stakeholders.\n\nRequirements:\n• Bachelor’s degree in Business Administration, Economics, Finance, IT or a related discipline.\n• Strong analytical and problem-solving abilities.\n• Excellent communication and presentation skills.\n• Knowledge of Excel, Power BI or SQL is advantageous.\n• No prior UAE experience required.\n\nFresh graduates with strong analytical capabilities and an interest in business strategy are encouraged to apply.\n\n📩 Interested candidates can share their CV at notifications@kultalent.com or via direct message.\n\nPlease note: Only shortlisted candidates will be contacted for the next stage of the recruitment process.\n\nI encourage everyone to repost and help talented graduates begin their professional journey.\n\n🔔 FOLLOW JAMAL AHMAD KHAN\n\nFor daily UAE & GCC job opportunities, career guidance and recruitment updates.\n\n🔵 Facebook – Jamal Ahmad Khan\nhttps://lnkd.in/gEvgcsYD\n\n🔷 LinkedIn – Jamal Ahmad Khan\nhttps://lnkd.in/gXUjyyKH\n\n#Hiring #UrgentHiring #BusinessAnalyst #BusinessAnalysis #BusinessStrategy #FreshGraduates #DubaiJobs #UAEJobs #وظائف #تحليل_الأعمال #وظائف_دبي #حديثي_التخرج #فرص_عمل",
+   "emails": [
+    "notifications@kultalent.com"
+   ]
+  },
+  {
+   "linkedinUrl": "https://www.linkedin.com/posts/rashidnaseem_hiring-hiringalert-jobs-share-7540388795100082176-x-Vh",
+   "search_title": "Power BI Specialist Wanted in Dubai UAE - LinkedIn",
+   "snippet": "We Are Hiring – Power BI Specialist | Dubai, UAE An opportunity for an experienced Power BI Specialist to work on enterprise dashboards, reporting solutions, and business intelligence ...",
+   "query": "linkedin.com/posts hiring BI analyst dubai",
+   "engine": "bing",
+   "page_status": 200,
+   "postedAt": "2026-12-20T12:13:03.087Z",
+   "author": "Rashid Naseem",
+   "content": "We Are Hiring – Power BI Specialist | Dubai, UAE\nAn opportunity for an experienced Power BI Specialist to work on enterprise dashboards, reporting solutions, and business intelligence initiatives.\n📍 Location: Dubai, UAE\n💼 Experience: 7+ Years\nKey Responsibilities:\n- Design and maintain enterprise Power BI dashboards and reports.\n- Develop data models and advanced DAX calculations.\n- Integrate data from multiple sources.\n- Manage Power BI workspaces, gateways, refreshes, and security.\n- Optimize report performance and deliver accurate business insights.\n- Collaborate with stakeholders, engineering, and IT teams.\nRequirements:\n- Bachelor's degree in Computer Science, IT, Software Engineering, Information Systems, Data Science, Statistics, or related field.\n- Enterprise BI and complex Power BI implementation experience.\n- Strong skills in Power BI Desktop/Service, DAX, Power Query, SQL, data modeling, and ETL/ELT.\n- Knowledge of Excel, SSAS/Tabular, SSIS, and basic Python.\n- Agile/SDLC experience preferred.\nPreferred Certifications: Power BI, Microsoft Data Analyst, or ITIL.\nHow to Apply:\n🚫 Do NOT send CVs via LinkedIn DM\n✅ Click on the job link\n✅ Click Apply Now on the website\n📧 You will see the official HR email\n📩 Send your CV directly to: https://lnkd.in/dGwk8g35\nEmail Subject: Power_BI\n👉 For fast job updates, join our WhatsApp channel here:\nhttps://lnkd.in/dGnX7Ggc\n#Hiring #Hiringalert #Jobs #Careers #Recrenza #CareerGrowth #ProfessionalJobs",
+   "emails": []
+  }
+ ]
 }
