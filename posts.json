@@ -1,6 +1,6 @@
 {
- "found_before_age_filter": 30,
- "generated_at_utc": "2026-12-27T00:13:04+00:00",
+ "found_before_age_filter": 28,
+ "generated_at_utc": "2026-12-27T06:44:51+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
  "total": 3,
@@ -14,13 +14,13 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 3
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+hiring+business+analyst+dubai) > ope"
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -30,12 +30,14 @@
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -51,7 +53,8 @@
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
@@ -60,30 +63,30 @@
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
+   "engine": "bing",
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+hiring+power+bi+dubai) > operation t"
+  },
+  {
+   "query": "linkedin.com/posts hiring power bi dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring MIS executive dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
    "results": 7,
    "posts": 7
   },
   {
-   "query": "linkedin.com/posts hiring power bi dubai",
+   "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "bing",
    "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "yahoo",
-   "error": "No results found."
+   "posts": 7
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -110,42 +113,43 @@
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "bing",
+   "results": 19,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "yahoo",
    "results": 7,
    "posts": 6
   },
   {
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "duckduckgo",
    "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 0
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "bing",
    "results": 7,
    "posts": 1
   },
   {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "bing",
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+hiring+business+systems+analyst+duba"
+  },
+  {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "yahoo",
    "error": "No results found."
@@ -158,7 +162,7 @@
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+hiring+automation+analyst+dubai) > o"
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -174,8 +178,7 @@
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 2
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+business+analyst+UAE+send+CV+email) "
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
@@ -190,7 +193,7 @@
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
+   "results": 20,
    "posts": 2
   },
   {
@@ -207,7 +210,7 @@
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+BI+analyst+UAE+send+CV+email) > oper"
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -229,7 +232,8 @@
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
@@ -239,12 +243,13 @@
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+MIS+executive+UAE+send+CV+email) > o"
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -254,7 +259,7 @@
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+reporting+analyst+UAE+send+CV+email)"
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -271,13 +276,13 @@
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "bing",
    "results": 7,
-   "posts": 3
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "yahoo",
    "results": 7,
-   "posts": 3
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
@@ -287,7 +292,8 @@
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
@@ -302,14 +308,12 @@
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 2
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+business+systems+analyst+UAE+send+CV"
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -332,9 +336,9 @@
   {
    "linkedinUrl": "https://www.linkedin.com/posts/taomar_urgent-hiring-junior-business-analyst-share-7540711722500681728-54L2",
    "search_title": "URGENT HIRING | JUNIOR BUSINESS ANALYST - LinkedIn",
-   "snippet": "🇦🇪 URGENT HIRING | JUNIOR BUSINESS ANALYST | FRESH GRADUATES 📍 Location: Dubai, United Arab Emirates 💰 Indicative Salary: AED 6,000–9,000 per month 🎓 Experience: 0–1 year 🌍 ...",
+   "snippet": "Requirements: • Bachelor’s degree in Business Administration, Economics, Finance, IT or a related discipline. • Strong analytical and problem-solving abilities.",
    "query": "linkedin.com/posts hiring business analyst dubai",
-   "engine": "bing",
+   "engine": "yahoo",
    "page_status": 200,
    "postedAt": "2026-12-21T16:30:01.189Z",
    "author": "Tamer Omar, MBA, PMP",
@@ -356,17 +360,17 @@
    "emails": []
   },
   {
-   "linkedinUrl": "https://www.linkedin.com/posts/jamal-ahmad-khan-ab1b1b207_hiring-urgenthiring-businessanalyst-share-7540256388187406336-0hS8",
-   "search_title": "Junior Business Analyst Job Dubai UAE Fresh Graduates - LinkedIn",
-   "snippet": "🇦🇪 URGENT HIRING | JUNIOR BUSINESS ANALYST | FRESH GRADUATES 📍 Location: Dubai, United Arab Emirates 💰 Indicative Salary: AED 6,000–9,000 per month 🎓 Experience: 0–1 year 🌍 ...",
-   "query": "linkedin.com/posts hiring BI analyst dubai",
-   "engine": "bing",
+   "linkedinUrl": "https://www.linkedin.com/posts/hiring-accountant-dubaijobs-share-7541792771117072384-SUOc",
+   "search_title": "#hiring #accountant #dubaijobs #uaejobs #accountingjobs #odoo ...",
+   "snippet": "📢 We're Hiring: Accountant | Dubai (Barsha Heights, TECOM) Manazel Properties is looking for an Accountant to join our team. This is a full-time, on-site role. 🔹 What you'll do • Handle ...",
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "yahoo",
    "page_status": 200,
-   "postedAt": "2026-12-20T03:26:54.469Z",
-   "author": "Jamal Ahmad Khan",
-   "content": "🇦🇪 URGENT HIRING | JUNIOR BUSINESS ANALYST | FRESH GRADUATES\n\n📍 Location: Dubai, United Arab Emirates\n💰 Indicative Salary: AED 6,000–9,000 per month\n🎓 Experience: 0–1 year\n🌍 Open to all nationalities\n\nA leading UAE organisation is seeking a talented Junior Business Analyst to support business transformation, operational improvement and strategic decision-making.\n\nKey Responsibilities:\n• Analyse business data and operational performance.\n• Prepare reports and management dashboards.\n• Identify business process improvement opportunities.\n• Support strategic planning and transformation projects.\n• Conduct market and business research.\n• Coordinate with internal stakeholders.\n\nRequirements:\n• Bachelor’s degree in Business Administration, Economics, Finance, IT or a related discipline.\n• Strong analytical and problem-solving abilities.\n• Excellent communication and presentation skills.\n• Knowledge of Excel, Power BI or SQL is advantageous.\n• No prior UAE experience required.\n\nFresh graduates with strong analytical capabilities and an interest in business strategy are encouraged to apply.\n\n📩 Interested candidates can share their CV at notifications@kultalent.com or via direct message.\n\nPlease note: Only shortlisted candidates will be contacted for the next stage of the recruitment process.\n\nI encourage everyone to repost and help talented graduates begin their professional journey.\n\n🔔 FOLLOW JAMAL AHMAD KHAN\n\nFor daily UAE & GCC job opportunities, career guidance and recruitment updates.\n\n🔵 Facebook – Jamal Ahmad Khan\nhttps://lnkd.in/gEvgcsYD\n\n🔷 LinkedIn – Jamal Ahmad Khan\nhttps://lnkd.in/gXUjyyKH\n\n#Hiring #UrgentHiring #BusinessAnalyst #BusinessAnalysis #BusinessStrategy #FreshGraduates #DubaiJobs #UAEJobs #وظائف #تحليل_الأعمال #وظائف_دبي #حديثي_التخرج #فرص_عمل",
+   "postedAt": "2026-12-24T09:11:56.670Z",
+   "author": "Manazel Properties",
+   "content": "📢 We're Hiring: Accountant | Dubai (Barsha Heights, TECOM)\n\nManazel Properties is looking for an Accountant to join our team. This is a full-time, on-site role.\n\n🔹 What you'll do\n• Handle day-to-day accounting, journal entries and the general ledger\n• Record rent collections and bank transfers, and match them to the correct customer\n• Manage post-dated cheques (PDC): entries, deposits and returned cheques\n• Manage payables, receivables, bank reconciliations and cash flow\n• Prepare financial statements and reports, and assist with audits\n\n🔹 What we're looking for\n• Bachelor's degree in Accounting, Finance or a related field\n• 2–4 years of accounting experience in the UAE\n• Good knowledge of ERP systems (especially Odoo) and MS Excel\n• Understanding of UAE tax regulations and accounting standards\n• Real estate or property management experience is a plus\n• Currently based in the UAE; immediate joiners preferred\n\n🔹 What we offer\n• Competitive salary\n• Employment visa\n• Health insurance\n\n📩 To apply, send your CV to info@manazelproperties.ae with the subject \"Accountant – Dubai\".\n\nKnow someone suitable? Tag them or share this post.\n\n#Hiring #Accountant #DubaiJobs #UAEJobs #AccountingJobs #Odoo #RealEstate",
    "emails": [
-    "notifications@kultalent.com"
+    "info@manazelproperties.ae"
    ]
   }
  ]
