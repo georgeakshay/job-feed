@@ -1,10 +1,10 @@
 {
- "found_before_age_filter": 33,
- "generated_at_utc": "2026-12-28T07:33:27+00:00",
+ "found_before_age_filter": 16,
+ "generated_at_utc": "2026-12-28T19:36:09+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
- "total": 5,
- "with_email": 3,
+ "total": 1,
+ "with_email": 0,
  "search_log": [
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -14,8 +14,7 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 5
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+hiring+business+analyst+dubai) > ope"
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
@@ -25,13 +24,12 @@
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "DecodeError: DecodeError('error decoding response body > request or response body error > error sending request > connec"
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 0
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+hiring+data+analyst+dubai) > operati"
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -41,7 +39,7 @@
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -58,72 +56,71 @@
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 6
+   "results": 20,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 6
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "yahoo",
-   "results": 7,
+   "results": 20,
    "posts": 2
   },
   {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
+   "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "yahoo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts hiring odoo dubai",
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
-   "query": "linkedin.com/posts hiring odoo dubai",
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "bing",
    "results": 20,
-   "posts": 5
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "duckduckgo",
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+  },
+  {
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "bing",
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 6
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
@@ -134,78 +131,75 @@
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "bing",
    "results": 7,
-   "posts": 1
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 1
-  },
-  {
-   "query": "linkedin.com/posts hiring automation analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring automation analyst dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring automation analyst dubai",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 1
-  },
-  {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "bing",
-   "results": 20,
    "posts": 0
   },
   {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "duckduckgo",
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "bing",
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+hiring+business+systems+analyst+duba"
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring automation analyst dubai",
+   "engine": "duckduckgo",
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+  },
+  {
+   "query": "linkedin.com/posts hiring automation analyst dubai",
+   "engine": "bing",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts hiring automation analyst dubai",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+  },
+  {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "bing",
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+business+analyst+UAE+send+CV+email) "
+  },
+  {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "bing",
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+data+analyst+UAE+send+CV+email) > op"
+  },
+  {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -221,22 +215,24 @@
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
@@ -253,149 +249,96 @@
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
+   "engine": "bing",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts reporting analyst UAE send CV email",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts odoo UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+  },
+  {
+   "query": "linkedin.com/posts odoo UAE send CV email",
+   "engine": "bing",
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+odoo+UAE+send+CV+email) > operation "
+  },
+  {
+   "query": "linkedin.com/posts odoo UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+  },
+  {
+   "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "bing",
    "results": 7,
    "posts": 1
   },
   {
-   "query": "linkedin.com/posts reporting analyst UAE send CV email",
+   "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts odoo UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts odoo UAE send CV email",
-   "engine": "bing",
    "results": 7,
-   "posts": 3
+   "posts": 1
   },
   {
-   "query": "linkedin.com/posts odoo UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   },
   {
-   "query": "linkedin.com/posts revenue analyst UAE send CV email",
+   "query": "linkedin.com/posts business systems analyst UAE send CV email",
+   "engine": "bing",
+   "error": "error sending request for url (https://www.mojeek.com/search?q=linkedin.com%2Fposts+business+systems+analyst+UAE+send+CV"
+  },
+  {
+   "query": "linkedin.com/posts business systems analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts automation analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
+  },
+  {
+   "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "bing",
    "results": 7,
    "posts": 1
   },
   {
-   "query": "linkedin.com/posts revenue analyst UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business systems analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business systems analyst UAE send CV email",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business systems analyst UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts automation analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts automation analyst UAE send CV email",
-   "engine": "bing",
-   "results": 7,
-   "posts": 2
-  },
-  {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   }
  ],
  "posts": [
   {
-   "linkedinUrl": "https://www.linkedin.com/posts/taomar_urgent-hiring-junior-business-analyst-share-7540711722500681728-54L2",
-   "search_title": "URGENT HIRING | JUNIOR BUSINESS ANALYST - LinkedIn",
-   "snippet": "Requirements: • Bachelor’s degree in Business Administration, Economics, Finance, IT or a related discipline. • Strong analytical and problem-solving abilities.",
-   "query": "linkedin.com/posts hiring business analyst dubai",
-   "engine": "bing",
-   "page_status": 200,
-   "postedAt": "2026-12-21T16:30:01.189Z",
-   "author": "Tamer Omar, MBA, PMP",
-   "content": "🇦🇪 URGENT HIRING | JUNIOR BUSINESS ANALYST | FRESH GRADUATES\n\n📍 Location: Dubai, United Arab Emirates\n💰 Indicative Salary: AED 6,000–9,000 per month\n🎓 Experience: 0–1 year\n🌍 Open to all nationalities\n\nA leading UAE organisation is seeking a talented Junior Business Analyst to support business transformation, operational improvement and strategic decision-making.\n\nKey Responsibilities:\n• Analyse business data and operational performance.\n• Prepare reports and management dashboards.\n• Identify business process improvement opportunities.\n• Support strategic planning and transformation projects.\n• Conduct market and business research.\n• Coordinate with internal stakeholders.\n\nRequirements:\n• Bachelor’s degree in Business Administration, Economics, Finance, IT or a related discipline.\n• Strong analytical and problem-solving abilities.\n• Excellent communication and presentation skills.\n• Knowledge of Excel, Power BI or SQL is advantageous.\n• No prior UAE experience required.\n\nFresh graduates with strong analytical capabilities and an interest in business strategy are encouraged to apply.\n\n📩 Interested candidates can share their CV at notifications@kultalent.com or via direct message.\n\nPlease note: Only shortlisted candidates will be contacted for the next stage of the recruitment process.",
-   "emails": [
-    "notifications@kultalent.com"
-   ]
-  },
-  {
-   "linkedinUrl": "https://www.linkedin.com/posts/mhassnainumar_businessanalyst-aviationit-dubaijobs-share-7542232643875278849-3UBA",
-   "search_title": "Senior Business Analyst Airline Operations Dubai UAE - LinkedIn",
-   "snippet": "🚨 Hiring Alert! - Senior Business Analyst (Airline Operations) | Dubai, United Arab Emirates Salary: AED 18,000 – AED 28,000 per month Apply Through: https://lnkd.in/d-deU__u 🔹 ...",
-   "query": "linkedin.com/posts hiring business analyst dubai",
-   "engine": "bing",
-   "page_status": 200,
-   "postedAt": "2026-12-25T14:19:50.369Z",
-   "author": "Muhammad Hassnain Umar",
-   "content": "ð¨ Hiring Alert! - Senior Business Analyst (Airline Operations) | Dubai, United Arab Emirates\nSalary: AED 18,000 â AED 28,000 per month\nApply Through: https://lnkd.in/d-deU__u\nð¹ Requirements:\n5â8+ years in Business Analysis/Product Ownership within airline operations (OCC/NCC, Crew/Disruption Management), SAFe Agile, Jira, and Azure DevOps.\nð£ Know someone who fits? Like, comment, or repost! #BusinessAnalyst #AviationIT #DubaiJobs\nDisclaimer: Public job listing shared strictly for informational use; I do not collect CVs or represent the company. Apply directly to the employer.",
-   "emails": []
-  },
-  {
-   "linkedinUrl": "https://www.linkedin.com/posts/hiring-accountant-dubaijobs-share-7541792771117072384-SUOc",
-   "search_title": "#hiring #accountant #dubaijobs #uaejobs #accountingjobs #odoo ...",
-   "snippet": "📢 We're Hiring: Accountant | Dubai (Barsha Heights, TECOM) Manazel Properties is looking for an Accountant to join our team. This is a full-time, on-site role. 🔹 What you'll do • Handle ...",
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "bing",
-   "page_status": 200,
-   "postedAt": "2026-12-24T09:11:56.670Z",
-   "author": "Manazel Properties",
-   "content": "📢 We're Hiring: Accountant | Dubai (Barsha Heights, TECOM)\n\nManazel Properties is looking for an Accountant to join our team. This is a full-time, on-site role.\n\n🔹 What you'll do\n• Handle day-to-day accounting, journal entries and the general ledger\n• Record rent collections and bank transfers, and match them to the correct customer\n• Manage post-dated cheques (PDC): entries, deposits and returned cheques\n• Manage payables, receivables, bank reconciliations and cash flow\n• Prepare financial statements and reports, and assist with audits\n\n🔹 What we're looking for\n• Bachelor's degree in Accounting, Finance or a related field\n• 2–4 years of accounting experience in the UAE\n• Good knowledge of ERP systems (especially Odoo) and MS Excel\n• Understanding of UAE tax regulations and accounting standards\n• Real estate or property management experience is a plus\n• Currently based in the UAE; immediate joiners preferred\n\n🔹 What we offer\n• Competitive salary\n• Employment visa\n• Health insurance\n\n📩 To apply, send your CV to info@manazelproperties.ae with the subject \"Accountant – Dubai\".\n\nKnow someone suitable? Tag them or share this post.\n\n#Hiring #Accountant #DubaiJobs #UAEJobs #AccountingJobs #Odoo #RealEstate",
-   "emails": [
-    "info@manazelproperties.ae"
-   ]
-  },
-  {
-   "linkedinUrl": "https://www.linkedin.com/posts/concord-stars-contracting_we-are-hiring-business-analyst-dubai-activity-7542102970243440640-Dd8j",
-   "search_title": "We are Hiring!! Business Analyst- (Dubai) We are seeking an ...",
-   "snippet": "Business Analyst- (Dubai) We are seeking an experienced Business Analyst with a minimum of 5 years’ UAE experience, preferably in the construction industry, to lead ERP and integrated business ...",
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "bing",
-   "page_status": 200,
-   "postedAt": "2026-12-25T05:44:33.602Z",
-   "author": "Concord Stars Contracting",
-   "content": "We are Hiring!!\n\nBusiness Analyst- (Dubai)\n\nWe are seeking an experienced Business Analyst with a minimum of 5 years’ UAE experience, preferably in the construction industry, to lead ERP and integrated business system implementation from scratch. A Bachelor’s degree in Business Administration, IT, Computer Science, or a related field is required.\nThe candidate will be responsible for analyzing business requirements, designing workflows, and implementing an integrated ERP system across all departments.\n\n- Analyze business processes and identify areas for improvement.\n- Gather departmental requirements and develop system specifications.\n- Lead end-to-end ERP implementation, from planning to deployment.\n- Integrate Finance, HR, Procurement, Projects, Equipment, Fleet, Stores, and Operations.\n- Coordinate with vendors, IT teams, and consultants.\n- Manage system testing, UAT, documentation, and user training.\n- Develop management reports and dashboards using Power BI/SQL.\n- Drive process automation and continuous system improvement.\n\n Desired Candidate:\n-Minimum 5 years of experience as a Business Analyst, preferably in construction, infrastructure, or equipment rental.\n- Proven hands-on experience in implementing ERP/business management systems from scratch.\n- Strong knowledge of business process analysis, system integration, and workflow automation.\n- Experience with ERP platforms, Power BI, SQL, and reporting tools is an advantage.\n- Excellent analytical, communication, and stakeholder management skills.\n\nNote: Candidates must have practical experience in end-to-end ERP implementation from requirement gathering and system design through deployment, preferably across multiple departments.\n\nInterested Candidates can send their CVs to recruitment@concordstars.com",
-   "emails": [
-    "recruitment@concordstars.com"
-   ]
-  },
-  {
-   "linkedinUrl": "https://www.linkedin.com/posts/rashidnaseem_senior-business-analyst-core-banking-activity-7542464375157059586--9oK",
-   "search_title": "Senior Business Analyst – Core Banking | Abu Dhabi, UAE ...",
-   "snippet": "How to Apply: 🚫 Do NOT send CVs via LinkedIn DM. Visit the job link on Recrenza. Click Apply Now on the website. 📧 You will see the official HR email. 📩 Send your updated CV directly to ...",
-   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "linkedinUrl": "https://www.linkedin.com/posts/rashidnaseem_hiring-hiringalert-jobs-share-7542773816293289984-8eaM",
+   "search_title": "IT Business Analyst – Core Banking Systems | Abu Dhabi, UAE ...",
+   "snippet": "How to Apply: 🚫 Do NOT send CVs via LinkedIn DM Visit the job link on Recrenza Click Apply Now on the website 📧 Find the official HR email 📩 Send your CV directly to: https://lnkd.in ...",
+   "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "yahoo",
    "page_status": 200,
-   "postedAt": "2026-12-26T05:40:39.248Z",
+   "postedAt": "2026-12-27T02:10:16.459Z",
    "author": "Rashid Naseem",
-   "content": "We Are Hiring – Business Analyst – Core Banking | Abu Dhabi, UAE\nFR Consultancy is looking for an experienced Business Analyst specializing in Core Banking.\n📍 Location: Abu Dhabi, UAE\n💼 Experience: 8+ Years\n⏳ Notice Period: Immediate to 30 Days\n🌍 Visa Sponsorship: Open\nKey Skills:\n• Core Banking\n• Business Analysis\n• RFP Process\n• Requirement Gathering\nRequirements:\n• 8+ years of relevant experience.\n• Strong knowledge of core banking systems.\n• Experience with RFP processes.\n• Strong analytical and communication skills.\n• Immediate to 30-day notice period preferred.\nHow to Apply:\n🚫 Do NOT send CVs via LinkedIn DM.\n✅ Visit the job link on Recrenza.\n✅ Click Apply Now on the website.\n📧 You will see the official HR email.\n📩 Send your updated CV directly to: https://lnkd.in/d3SKt8Cp\n👉 For fast job updates, join our WhatsApp channel here:\nhttps://lnkd.in/dGnX7Ggc\n#Hiring #Hiringalert #Jobs #Careers #Recrenza #CareerGrowth #ProfessionalJobs",
+   "content": "We Are Hiring – IT Business Analyst (Core Banking Systems) | Abu Dhabi, UAE\n📍 Location: Abu Dhabi, UAE\n💼 Experience: 5+ Years\n⏳ Notice Period: 0–30 Days\n🏦 Domain: Banking (Mandatory)\nUrgent requirement for an experienced IT Business Analyst specializing in Core Banking Systems for a banking client in Abu Dhabi.\nKey Requirements:\n• Minimum 5+ years of experience\n• Mandatory banking domain experience\n• Core Banking Systems and Business Analysis\n• Core Banking Data Migration\n• System Integration Support\n• Test Scenario Preparation and Defect Management\n• Core Banking Domain Expertise / SME Knowledge\n• Oracle FLEXCUBE / Credit Card experience\n⚠️ Strict Eligibility:\n• Banking domain experience is mandatory.\n• Notice period must be 0–30 days.\n• Minimum 5+ years of experience is required.\nHow to Apply:\n🚫 Do NOT send CVs via LinkedIn DM\n✅ Visit the job link on Recrenza\n✅ Click Apply Now on the website\n📧 Find the official HR email\n📩 Send your CV directly to: https://lnkd.in/duS9WyjC\n👉 For fast job updates, join our WhatsApp channel here:\nhttps://lnkd.in/dGnX7Ggc\n#Hiring #Hiringalert #Jobs #Careers #Recrenza #CareerGrowth #ProfessionalJobs",
    "emails": []
   }
  ]
