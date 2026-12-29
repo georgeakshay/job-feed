@@ -1,6 +1,6 @@
 {
- "found_before_age_filter": 25,
- "generated_at_utc": "2026-12-29T03:20:19+00:00",
+ "found_before_age_filter": 28,
+ "generated_at_utc": "2026-12-29T13:12:32+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
  "total": 2,
@@ -19,8 +19,7 @@
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -30,7 +29,8 @@
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -45,7 +45,8 @@
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -61,94 +62,94 @@
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 5
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "bing",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "yahoo",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "bing",
-   "results": 7,
-   "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts hiring reporting analyst dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "yahoo",
    "results": 7,
    "posts": 6
   },
   {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "duckduckgo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 0
+   "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "query": "linkedin.com/posts hiring MIS executive dubai",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
+   "engine": "bing",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts hiring reporting analyst dubai",
    "engine": "yahoo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "duckduckgo",
    "error": "No results found."
   },
   {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "bing",
+   "results": 7,
+   "posts": 6
+  },
+  {
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "yahoo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "bing",
    "results": 7,
    "posts": 1
   },
   {
+   "query": "linkedin.com/posts hiring revenue analyst dubai",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 1
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -163,7 +164,8 @@
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
@@ -172,29 +174,31 @@
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "bing",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts business analyst UAE send CV email",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "bing",
    "results": 7,
    "posts": 2
   },
   {
+   "query": "linkedin.com/posts business analyst UAE send CV email",
+   "engine": "yahoo",
+   "results": 7,
+   "posts": 2
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "engine": "bing",
+   "error": "No results found."
+  },
+  {
    "query": "linkedin.com/posts data analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
@@ -236,12 +240,14 @@
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts MIS executive UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -257,7 +263,7 @@
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "yahoo",
    "results": 7,
-   "posts": 2
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
@@ -267,13 +273,13 @@
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
@@ -299,8 +305,7 @@
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
@@ -316,14 +321,12 @@
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   }
  ],
  "posts": [
@@ -331,7 +334,7 @@
    "linkedinUrl": "https://www.linkedin.com/posts/sameershaikbasha_data-analyst-v-group-is-looking-for-a-data-activity-7541709792894136320-xijn",
    "search_title": "Data Analyst Job Dubai V Group - LinkedIn",
    "snippet": "Data Analyst V Group is looking for a Data Analyst to turn data from across our businesses into clear reports and useful insights, covering perfumes, mobiles and electronics, flowers, technical ...",
-   "query": "linkedin.com/posts data analyst UAE send CV email",
+   "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "bing",
    "page_status": 200,
    "postedAt": "2026-12-24T03:42:12.816Z",
@@ -346,7 +349,7 @@
    "search_title": "IT Business Analyst – Core Banking Systems | Abu Dhabi, UAE ...",
    "snippet": "How to Apply: 🚫 Do NOT send CVs via LinkedIn DM Visit the job link on Recrenza Click Apply Now on the website 📧 Find the official HR email 📩 Send your CV directly to: https://lnkd.in ...",
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
-   "engine": "bing",
+   "engine": "yahoo",
    "page_status": 200,
    "postedAt": "2026-12-27T02:10:16.459Z",
    "author": "Rashid Naseem",
