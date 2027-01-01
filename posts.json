@@ -1,25 +1,28 @@
 {
- "found_before_age_filter": 24,
- "generated_at_utc": "2027-01-01T07:46:31+00:00",
+ "found_before_age_filter": 26,
+ "generated_at_utc": "2027-01-01T17:01:02+00:00",
  "source": "duckduckgo",
  "max_age_days": 7,
- "total": 3,
- "with_email": 1,
+ "total": 4,
+ "with_email": 0,
  "search_log": [
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "duckduckgo",
-   "error": "No results found."
+   "results": 10,
+   "posts": 3
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 5
   },
   {
    "query": "linkedin.com/posts hiring business analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 5
   },
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
@@ -35,7 +38,8 @@
   {
    "query": "linkedin.com/posts hiring data analyst dubai",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 0
   },
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
@@ -45,15 +49,15 @@
   {
    "query": "linkedin.com/posts hiring BI analyst dubai",
    "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring BI analyst dubai",
+   "engine": "yahoo",
    "results": 7,
    "posts": 2
   },
   {
-   "query": "linkedin.com/posts hiring BI analyst dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "duckduckgo",
    "error": "No results found."
@@ -61,8 +65,7 @@
   {
    "query": "linkedin.com/posts hiring power bi dubai",
    "engine": "bing",
-   "results": 7,
-   "posts": 6
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring power bi dubai",
@@ -77,13 +80,13 @@
   {
    "query": "linkedin.com/posts hiring MIS executive dubai",
    "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring MIS executive dubai",
+   "engine": "yahoo",
    "results": 7,
    "posts": 2
-  },
-  {
-   "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "yahoo",
-   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring reporting analyst dubai",
@@ -108,15 +111,15 @@
   {
    "query": "linkedin.com/posts hiring odoo dubai",
    "engine": "bing",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring odoo dubai",
+   "engine": "yahoo",
    "results": 7,
    "posts": 5
   },
   {
-   "query": "linkedin.com/posts hiring odoo dubai",
-   "engine": "yahoo",
-   "error": "No results found."
-  },
-  {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "duckduckgo",
    "error": "No results found."
@@ -129,25 +132,24 @@
   {
    "query": "linkedin.com/posts hiring revenue analyst dubai",
    "engine": "yahoo",
+   "results": 7,
+   "posts": 0
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "duckduckgo",
+   "error": "No results found."
+  },
+  {
+   "query": "linkedin.com/posts hiring business systems analyst dubai",
+   "engine": "bing",
    "results": 7,
    "posts": 2
   },
   {
    "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "duckduckgo",
-   "error": "No results found."
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
-   "engine": "bing",
-   "results": 7,
-   "posts": 1
-  },
-  {
-   "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 1
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
@@ -162,8 +164,7 @@
   {
    "query": "linkedin.com/posts hiring automation analyst dubai",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 1
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
@@ -173,12 +174,14 @@
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts business analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts data analyst UAE send CV email",
@@ -208,7 +211,8 @@
   {
    "query": "linkedin.com/posts BI analyst UAE send CV email",
    "engine": "yahoo",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts power bi UAE send CV email",
@@ -252,7 +256,7 @@
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
    "engine": "bing",
    "results": 7,
-   "posts": 1
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts reporting analyst UAE send CV email",
@@ -273,8 +277,7 @@
   {
    "query": "linkedin.com/posts odoo UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
@@ -284,14 +287,12 @@
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "bing",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts revenue analyst UAE send CV email",
    "engine": "yahoo",
-   "results": 7,
-   "posts": 2
+   "error": "No results found."
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
@@ -301,13 +302,14 @@
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
    "engine": "yahoo",
    "results": 7,
-   "posts": 1
+   "posts": 2
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -317,7 +319,8 @@
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
    "engine": "bing",
-   "error": "No results found."
+   "results": 7,
+   "posts": 1
   },
   {
    "query": "linkedin.com/posts automation analyst UAE send CV email",
@@ -327,11 +330,22 @@
  ],
  "posts": [
   {
+   "linkedinUrl": "https://www.linkedin.com/posts/edgar-dunn-&-company_job-business-analyst-dubai-at-edgar-dunn-activity-7488889953490350080-Uz4y",
+   "search_title": "Job: Business Analyst- Dubai at Edgar, Dunn & Company - LinkedIn",
+   "snippet": "Job: Business Analyst- Dubai at Edgar, Dunn & Company edgardunn.com 2 4,944 followers",
+   "query": "linkedin.com/posts hiring business analyst dubai",
+   "engine": "bing",
+   "page_status": 200,
+   "content": "500 million+ members | Manage your professional identity. Build and engage with your professional network. Access knowledge, insights and opportunities.",
+   "author": "Sign Up | LinkedIn",
+   "emails": []
+  },
+  {
    "linkedinUrl": "https://www.linkedin.com/posts/job-openings2_we-are-looking-for-a-mis-executive-to-join-activity-7543978377326522368-L_uB",
    "search_title": "We are looking for a MIS Executive to join our team in Dubai ...",
    "snippet": "We are looking for a MIS Executive to join our team in Dubai. 📍 Location: Dubai, UAE 💼 Job Type: Full-Time | On-Site 💰 Salary: Up to AED 3,000 – 4,000/month (depending on experience ...",
    "query": "linkedin.com/posts hiring MIS executive dubai",
-   "engine": "bing",
+   "engine": "yahoo",
    "page_status": 200,
    "postedAt": "2026-12-30T09:56:45.494Z",
    "author": "Job Openings",
@@ -345,23 +359,20 @@
    "query": "linkedin.com/posts hiring business systems analyst dubai",
    "engine": "bing",
    "page_status": 200,
-   "postedAt": "2026-12-25T13:04:53.294Z",
-   "author": "Jamal Ahmad Khan",
-   "content": "🇦🇪 HIRING | JUNIOR BUSINESS ANALYST | DUBAI, UAE\n\nAn exciting opportunity with a UAE technology and business solutions company.\n\n📍 Location: Dubai, UAE\n💼 Experience: 0–1 year\n🎓 Fresh graduates welcome\n💰 Salary: To be discussed\n\nRequirements:\n▪️ Bachelor’s degree in Business Administration, IT, Computer Science or related discipline.\n▪️ Strong analytical and documentation skills.\n▪️ Basic understanding of business processes and ERP systems.\n▪️ Excellent communication skills.\n\n📩 Send your CV for consideration to notifications@kultalent.com\n\nSubject: Junior Business Analyst – Dubai\n\nOnly shortlisted candidates will be contacted. Employer eligibility requirements apply.\n\n🌐 https://kultalent.com\n📘 https://lnkd.in/gEvgcsYD\n📸 https://lnkd.in/dqKGGc58\n\n#Hiring #BusinessAnalyst #FreshGraduates #DubaiJobs #UAEJobs #وظائف #وظائف_دبي #حديثي_التخرج",
-   "emails": [
-    "notifications@kultalent.com"
-   ]
+   "content": "Login to LinkedIn to keep in touch with people you know, share ideas, and build your career.",
+   "author": "LinkedIn Login, Sign in | LinkedIn",
+   "emails": []
   },
   {
    "linkedinUrl": "https://www.linkedin.com/posts/rashidnaseem_hiring-hiringalert-jobs-share-7542773816293289984-8eaM",
    "search_title": "IT Business Analyst – Core Banking Systems | Abu Dhabi, UAE ...",
    "snippet": "How to Apply: 🚫 Do NOT send CVs via LinkedIn DM Visit the job link on Recrenza Click Apply Now on the website 📧 Find the official HR email 📩 Send your CV directly to: https://lnkd.in ...",
    "query": "linkedin.com/posts business systems analyst UAE send CV email",
-   "engine": "yahoo",
+   "engine": "bing",
    "page_status": 200,
-   "postedAt": "2026-12-27T02:10:16.459Z",
+   "postedAt": "2026-12-27T02:10:16.437Z",
    "author": "Rashid Naseem",
-   "content": "We Are Hiring – IT Business Analyst (Core Banking Systems) | Abu Dhabi, UAE\n📍 Location: Abu Dhabi, UAE\n💼 Experience: 5+ Years\n⏳ Notice Period: 0–30 Days\n🏦 Domain: Banking (Mandatory)\nUrgent requirement for an experienced IT Business Analyst specializing in Core Banking Systems for a banking client in Abu Dhabi.\nKey Requirements:\n• Minimum 5+ years of experience\n• Mandatory banking domain experience\n• Core Banking Systems and Business Analysis\n• Core Banking Data Migration\n• System Integration Support\n• Test Scenario Preparation and Defect Management\n• Core Banking Domain Expertise / SME Knowledge\n• Oracle FLEXCUBE / Credit Card experience\n⚠️ Strict Eligibility:\n• Banking domain experience is mandatory.\n• Notice period must be 0–30 days.\n• Minimum 5+ years of experience is required.\nHow to Apply:\n🚫 Do NOT send CVs via LinkedIn DM\n✅ Visit the job link on Recrenza\n✅ Click Apply Now on the website\n📧 Find the official HR email\n📩 Send your CV directly to: https://lnkd.in/duS9WyjC\n👉 For fast job updates, join our WhatsApp channel here:\nhttps://lnkd.in/dGnX7Ggc\n#Hiring #Hiringalert #Jobs #Careers #Recrenza #CareerGrowth #ProfessionalJobs",
+   "content": "We Are Hiring â IT Business Analyst (Core Banking Systems) | Abu Dhabi, UAE\nð Location: Abu Dhabi, UAE\nð¼ Experience: 5+ Years\nâ³ Notice Period: 0â30 Days\nð¦ Domain: Banking (Mandatory)\nUrgent requirement for an experienced IT Business Analyst specializing in Core Banking Systems for a banking client in Abu Dhabi.\nKey Requirements:\nâ¢ Minimum 5+ years of experience\nâ¢ Mandatory banking domain experience\nâ¢ Core Banking Systems and Business Analysis\nâ¢ Core Banking Data Migration\nâ¢ System Integration Support\nâ¢ Test Scenario Preparation and Defect Management\nâ¢ Core Banking Domain Expertise / SME Knowledge\nâ¢ Oracle FLEXCUBE / Credit Card experience\nâ ï¸ Strict Eligibility:\nâ¢ Banking domain experience is mandatory.\nâ¢ Notice period must be 0â30 days.\nâ¢ Minimum 5+ years of experience is required.\nHow to Apply:\nð« Do NOT send CVs via LinkedIn DM\nâ Visit the job link on Recrenza\nâ Click Apply Now on the website\nð§ Find the official HR email\nð© Send your CV directly to: https://lnkd.in/duS9WyjC\nð For fast job updates, join our WhatsApp channel here:\nhttps://lnkd.in/dGnX7Ggc\n#Hiring #Hiringalert #Jobs #Careers #Recrenza #CareerGrowth #ProfessionalJobs",
    "emails": []
   }
  ]
